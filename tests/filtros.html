@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pruebas de filtros | Memoria Tripera</title>
+  <style>
+    body { font: 16px/1.5 sans-serif; margin: 2rem auto; max-width: 70rem; padding: 0 1rem; }
+    li { margin: 0.35rem 0; }
+    .pass { color: #176b35; }
+    .fail { color: #a11; }
+    iframe { border: 1px solid #888; height: 30rem; margin-top: 1rem; width: 100%; }
+  </style>
+</head>
+<body>
+  <h1>Pruebas automáticas de filtros de biografías</h1>
+  <p id="test-status" role="status" aria-live="polite">Ejecutando pruebas…</p>
+  <ol id="test-results"></ol>
+  <iframe title="Página de biografías bajo prueba" src="../biografias.html"></iframe>
+  <script>
+    const iframe = document.querySelector('iframe');
+    const status = document.getElementById('test-status');
+    const results = document.getElementById('test-results');
+    const filterFields = {
+      'filtro-primarios': 'primarios',
+      'filtro-secundarios': 'secundarios',
+      'filtro-superiores': 'superiores',
+      'filtro-militancia': 'militancia',
+      'filtro-deporte': 'deporte',
+      'filtro-instituciones': 'instituciones',
+      'filtro-ccdd': 'ccdd'
+    };
+    const provinceLabels = {
+      'buenos-aires': 'Buenos Aires',
+      caba: 'CABA',
+      'san-luis': 'San Luis',
+      'santa-fe': 'Santa Fe',
+      tucuman: 'Tucumán',
+      cordoba: 'Córdoba'
+    };
+
+    function normalizar(valor) {
+      return (valor || '')
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, ' ')
+        .trim()
+        .replace(/\s+/g, ' ');
+    }
+
+    function categoriaVictima(valor) {
+      const categoria = normalizar(valor);
+      return ({
+        asesinado: 'asesinado',
+        asesinada: 'asesinado',
+        desaparecido: 'desaparecido',
+        desaparecida: 'desaparecido',
+        'detenido desaparecido': 'detenido desaparecido',
+        'detenida desaparecida': 'detenido desaparecido'
+      })[categoria] || categoria;
+    }
+
+    function registrar(nombre, correcto, detalle = '') {
+      const item = document.createElement('li');
+      item.className = correcto ? 'pass' : 'fail';
+      item.textContent = `${correcto ? 'OK' : 'FALLO'}: ${nombre}${detalle ? ` (${detalle})` : ''}`;
+      results.appendChild(item);
+      if (!correcto) throw new Error(item.textContent);
+    }
+
+    function idsVisibles(doc) {
+      return [...doc.querySelectorAll('.card-click')].map(link =>
+        new URL(link.href).searchParams.get('id')
+      ).sort();
+    }
+
+    function esperarCarga(doc) {
+      return new Promise((resolve, reject) => {
+        const limite = Date.now() + 15000;
+        const revisar = () => {
+          const grid = doc.getElementById('grid');
+          const estado = doc.getElementById('estado-resultados')?.textContent || '';
+          if (grid?.getAttribute('aria-busy') === 'false' && !estado.includes('Cargando')) return resolve();
+          if (Date.now() > limite) return reject(new Error('La grilla de biografías no terminó de cargar'));
+          setTimeout(revisar, 50);
+        };
+        revisar();
+      });
+    }
+
+    function limpiar(doc) {
+      doc.querySelector('.btn-reset').click();
+    }
+
+    function seleccionar(doc, id, valor) {
+      const select = doc.getElementById(id);
+      select.value = valor;
+      select.dispatchEvent(new Event('change', { bubbles: true }));
+    }
+
+    function idsEsperados(datos, id, valor) {
+      return datos.filter(item => {
+        if (id === 'filtro-nacimiento') {
+          const [provincia, lugar] = JSON.parse(valor);
+          return item.provincia.trim() === provincia && item.nacimiento.trim() === lugar;
+        }
+        if (id === 'filtro-persona') return item.id === valor;
+        if (id === 'filtro-ano') return String(item.ano) === valor;
+        if (id === 'filtro-victima') {
+          return categoriaVictima(item.tipo_victima) === categoriaVictima(valor);
+        }
+        const field = filterFields[id];
+        return Array.isArray(item[field]) &&
+          item[field].some(entry => normalizar(entry) === normalizar(valor));
+      }).map(item => item.id).sort();
+    }
+
+    async function ejecutarPruebas() {
+      if (iframe.contentWindow.location.href === 'about:blank') {
+        await new Promise(resolve => iframe.addEventListener('load', resolve, { once: true }));
+      }
+      const doc = iframe.contentDocument;
+      await esperarCarga(doc);
+      const [biografias, datosFiltros] = await Promise.all([
+        fetch('../biografias.json').then(response => response.json()),
+        fetch('../biografias_filtros.json').then(response => response.json())
+      ]);
+
+      registrar(
+        'La grilla contiene la misma cantidad de registros que el JSON original',
+        idsVisibles(doc).length === biografias.length
+      );
+      const idsOrdenados = [...biografias].sort((a, b) =>
+        a.nombre.trim().localeCompare(b.nombre.trim(), 'es', { sensitivity: 'base' })
+      ).map(item => item.id);
+      registrar(
+        'Las tarjetas respetan el orden alfabético y conservan los nombres originales',
+        JSON.stringify(idsVisibles(doc)) === JSON.stringify([...idsOrdenados].sort()) &&
+          [...doc.querySelectorAll('.card-click h3')].map(heading => heading.textContent.trim())
+            .join('|') === [...biografias].sort((a, b) =>
+              a.nombre.trim().localeCompare(b.nombre.trim(), 'es', { sensitivity: 'base' })
+            ).map(item => item.nombre.trim()).join('|')
+      );
+      const selectorPersonas = doc.getElementById('filtro-persona');
+      registrar(
+        'El selector permite encontrar las 75 biografías con enlaces HTML reales',
+        selectorPersonas.options.length - 1 === biografias.length &&
+          [...selectorPersonas.options].slice(1).every(option =>
+            biografias.some(persona => persona.id === option.value)
+          ) &&
+          [...doc.querySelectorAll('.card-click')].every(link => link.tagName === 'A')
+      );
+      const piovoso = [...doc.querySelectorAll('.card-click h3')]
+        .findIndex(heading => heading.textContent.includes('Piovoso Mengarelli'));
+      const anteriorPiovoso = [...doc.querySelectorAll('.card-click h3')][piovoso - 1];
+      registrar(
+        'Piovoso Mengarelli está ordenado alfabéticamente por su apellido',
+        piovoso > 0 &&
+          normalizar(anteriorPiovoso.textContent).localeCompare('piovoso mengarelli', 'es') < 0
+      );
+
+      const filterIds = [
+        'filtro-persona',
+        'filtro-nacimiento',
+        'filtro-ano',
+        ...Object.keys(filterFields),
+        'filtro-victima'
+      ];
+      const prioridadJurisdicciones = [
+        'Buenos Aires', 'CABA', 'San Luis', 'Santa Fe', 'Tucumán', 'Córdoba'
+      ];
+      const gruposNacimiento = [...doc.getElementById('filtro-nacimiento').querySelectorAll('optgroup')]
+        .map(group => group.label);
+      registrar(
+        'Las localidades se agrupan por jurisdicción en el orden prioritario solicitado',
+        JSON.stringify(gruposNacimiento) === JSON.stringify(
+          prioridadJurisdicciones.filter(label => gruposNacimiento.includes(label))
+        )
+      );
+      let checkedOptions = 0;
+      for (const id of filterIds) {
+        const select = doc.getElementById(id);
+        let expectedOptions;
+        let canonical = normalizar;
+        if (id === 'filtro-persona') {
+          expectedOptions = biografias.map(item => item.id);
+        } else if (id === 'filtro-nacimiento') {
+          expectedOptions = [...new Set(datosFiltros
+            .filter(item => provinceLabels[item.provincia] && item.nacimiento)
+            .map(item => JSON.stringify([item.provincia.trim(), item.nacimiento.trim()])))];
+        } else if (id === 'filtro-ano') {
+          expectedOptions = [...new Set(datosFiltros.map(item => String(item.ano)).filter(Boolean))];
+        } else if (id === 'filtro-victima') {
+          expectedOptions = [...new Set(datosFiltros.map(item =>
+            categoriaVictima(item.tipo_victima)
+          ).filter(Boolean))];
+          canonical = categoriaVictima;
+        } else {
+          const field = filterFields[id];
+          expectedOptions = [...new Set(datosFiltros.flatMap(item =>
+            Array.isArray(item[field]) ? item[field].map(normalizar).filter(Boolean) : []
+          ))];
+        }
+
+        const actualOptions = [...select.options].slice(1).map(option => option.value);
+        const actualKeys = actualOptions.map(canonical).sort();
+        const expectedKeys = expectedOptions.map(canonical).sort();
+        const optionsMatch = JSON.stringify(actualKeys) === JSON.stringify(expectedKeys);
+        registrar(`Opciones explícitas y completas en ${id}`, optionsMatch,
+          `${actualOptions.length} opciones`);
+        registrar(
+          `${id} utiliza las opciones definidas en los datos`,
+          id !== 'filtro-nacimiento' ||
+            [...select.querySelectorAll('optgroup')].every(group =>
+              Object.values(provinceLabels).includes(group.label)
+            )
+        );
+
+        for (const value of actualOptions) {
+          limpiar(doc);
+          seleccionar(doc, id, value);
+          const expectedIds = idsEsperados(datosFiltros, id, value);
+          const actualIds = idsVisibles(doc);
+          const exactMatch = JSON.stringify(actualIds) === JSON.stringify(expectedIds);
+          registrar(`Coincidencia exacta de ${id}: ${value}`, exactMatch,
+            `${actualIds.length} resultados calculados desde el JSON`);
+          const opcion = [...select.options].find(item => item.value === value);
+          const conteoVisible = Number(opcion.textContent.match(/\((\d+)\)$/)?.[1]);
+          registrar(`Conteo correcto para ${id}: ${value}`, conteoVisible === expectedIds.length);
+          checkedOptions++;
+        }
+      }
+
+      const deporte = doc.getElementById('filtro-deporte');
+      const deporteOpciones = [...deporte.options].map(option => normalizar(option.value));
+      const ccddOpciones = [...doc.getElementById('filtro-ccdd').options]
+        .map(option => normalizar(option.value));
+      const victimaOpciones = [...doc.getElementById('filtro-victima').options]
+        .map(option => normalizar(option.value));
+      registrar('UES solo aparece por militancia estructurada', !datosFiltros
+        .some(item => item.militancia.includes('UES')));
+      const opcionesMilitancia = [...doc.getElementById('filtro-militancia').options]
+        .slice(1)
+        .map(option => option.textContent.replace(/\s+\(\d+\)$/, ''));
+      registrar(
+        'Militancia se ordena alfabéticamente por su nombre visible completo',
+        JSON.stringify(opcionesMilitancia) === JSON.stringify([...opcionesMilitancia]
+          .sort((a, b) => a.localeCompare(b, 'es', { sensitivity: 'base' })))
+      );
+      registrar('Las categorías retiradas no aparecen en Militancia', [
+        'CADHU', 'Cine Peronista', 'ERP', 'FEP', 'FRP', 'GRA', 'IMP', 'LES',
+        'PRT Agrupación Cabral', 'PRT El Combatiente', 'Peronismo',
+        'Resistencia Peronista', 'Sectores Maoístas', 'Siloísta'
+      ].every(value => ![...doc.getElementById('filtro-militancia').options]
+        .some(option => normalizar(option.value) === normalizar(value))));
+      const asociacionesNoFiltrables = datosFiltros.flatMap(item =>
+        item.militancia_no_filtrable || []
+      ).map(normalizar);
+      registrar(
+        'Las asociaciones retiradas del selector se conservan como datos históricos',
+        ['CADHU', 'Cine Peronista', 'ERP', 'FEP', 'FRP', 'GRA', 'IMP', 'LES',
+          'PRT Agrupación Cabral', 'PRT El Combatiente', 'Peronismo',
+          'Resistencia Peronista', 'Sectores Maoístas']
+          .every(value => asociacionesNoFiltrables.includes(normalizar(value)))
+      );
+      registrar(
+        'FOLP se conserva en estudios y no en Militancia',
+        datosFiltros.some(item => (item.superiores || [])
+          .some(value => normalizar(value).includes('folp'))) &&
+          ![...doc.getElementById('filtro-militancia').options]
+            .some(option => normalizar(option.value) === 'folp')
+      );
+      registrar(
+        'Las tres asociaciones laborales migradas permanecen en Instituciones',
+        ['Delegado Petroquímica General Mosconi', 'Delegado fábrica SIAP',
+          'Delegado gremial frigorífico Swift'].every(value =>
+          datosFiltros.some(item => (item.instituciones || [])
+            .some(actual => normalizar(actual) === normalizar(value)))
+        )
+      );
+      registrar('La Plata no es una opción directa de CCD', !ccddOpciones.includes('la plata'));
+      registrar('Gimnasia no se infiere como deporte genérico', !deporteOpciones.includes('gimnasia'));
+      registrar('Esgrima no se infiere sin categoría explícita', !deporteOpciones.includes('esgrima'));
+      registrar('Secuestrado no se inventa como tipo de víctima', !victimaOpciones.includes('secuestrado'));
+
+      const organizacionConPrimarios = datosFiltros.find(item =>
+        (item.militancia || []).length && (item.primarios || []).length
+      );
+      const organizacion = organizacionConPrimarios.militancia[0];
+      const opcionPrimaria = organizacionConPrimarios.primarios[0];
+      limpiar(doc);
+      seleccionar(doc, 'filtro-militancia', organizacion);
+      seleccionar(doc, 'filtro-primarios', opcionPrimaria);
+      const interseccion = datosFiltros.filter(item =>
+        (item.militancia || []).some(value => normalizar(value) === normalizar(organizacion)) &&
+        (item.primarios || []).some(value =>
+          normalizar(value) === normalizar(opcionPrimaria)
+        )
+      ).map(item => item.id).sort();
+      registrar('Combinación de militancia y escuela', JSON.stringify(idsVisibles(doc)) === JSON.stringify(interseccion),
+        `${interseccion.length} coincidencias del conjunto real`);
+
+      const organizaciones = [...new Set(datosFiltros.flatMap(item => item.militancia || []))];
+      const centros = [...new Set(datosFiltros.flatMap(item => item.ccdd || []))];
+      const parSinCoincidencias = organizaciones.flatMap(organizacion =>
+        centros.map(ccd => [organizacion, ccd])
+      ).find(([organizacion, ccd]) => !datosFiltros.some(item =>
+          (item.militancia || []).some(value => normalizar(value) === normalizar(organizacion)) &&
+          (item.ccdd || []).some(value => normalizar(value) === normalizar(ccd))
+        ));
+      limpiar(doc);
+      seleccionar(doc, 'filtro-militancia', parSinCoincidencias[0]);
+      seleccionar(doc, 'filtro-ccdd', parSinCoincidencias[1]);
+      registrar(
+        'La combinación sin coincidencias muestra mensaje y oculta grilla',
+        idsVisibles(doc).length === 0 &&
+          doc.getElementById('grid').hidden &&
+          doc.getElementById('estado-resultados').textContent.includes('No se encontraron')
+      );
+
+      seleccionar(doc, 'filtro-persona', biografias[0].id);
+      limpiar(doc);
+      registrar(
+        'Reset limpia todos los filtros y restaura el contador',
+        [...doc.querySelectorAll('.sidebar select')].every(select => select.value === '') &&
+          idsVisibles(doc).length === biografias.length &&
+          doc.getElementById('estado-resultados').textContent ===
+            `${biografias.length} de ${biografias.length} biografías.`
+      );
+
+      const biografiaOriginal = biografias.find(item => item.id === 'alaye-dematti-carlos-esteban');
+      seleccionar(doc, 'filtro-persona', biografiaOriginal.id);
+      const enlaceDetalle = [...doc.querySelectorAll('.card-click')]
+        .find(link => new URL(link.href).searchParams.get('id') === biografiaOriginal.id);
+      registrar(
+        'La ficha conserva los filtros al volver y al navegar entre biografías',
+        Boolean(enlaceDetalle) &&
+          new URL(enlaceDetalle.href).searchParams.has('filtros') &&
+          enlaceDetalle.getAttribute('href').startsWith('detalle.html?id=')
+      );
+      registrar(
+        'El enlace abre la ficha individual y conserva el estado de filtros',
+        Boolean(enlaceDetalle) &&
+          new URL(enlaceDetalle.href).pathname.endsWith('/detalle.html') &&
+          new URL(enlaceDetalle.href).searchParams.get('id') === biografiaOriginal.id &&
+          new URL(enlaceDetalle.href).searchParams.get('filtros')
+            .includes(`persona=${biografiaOriginal.id}`)
+      );
+
+      status.textContent = `Todas las pruebas pasaron; ${checkedOptions} opciones fueron comprobadas individualmente.`;
+    }
+
+    ejecutarPruebas().catch(error => {
+      console.error(error);
+      status.textContent = `Las pruebas se interrumpieron: ${error.message}`;
+      status.className = 'fail';
+    });
+  </script>
+</body>
+</html>

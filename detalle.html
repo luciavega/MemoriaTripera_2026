@@ -3,61 +3,42 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Biografía</title>
+    <title>Biografía | Memoria Tripera</title>
+    <meta name="description" content="Consultá la biografía, fotografías y materiales vinculados a las historias de Memoria Tripera.">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Memoria Tripera">
+    <meta property="og:title" content="Biografía | Memoria Tripera">
+    <meta property="og:description" content="Consultá la biografía, fotografías y materiales vinculados a las historias de Memoria Tripera.">
+    <meta property="og:url" content="https://luciavega.github.io/MemoriaTripera_2026/detalle.html">
+    <meta property="og:image" content="https://luciavega.github.io/MemoriaTripera_2026/recursos/logo.png">
+    <meta property="og:image:alt" content="Escudo del Club de Gimnasia y Esgrima La Plata">
+    <link rel="icon" type="image/png" href="recursos/logo.png">
     <link rel="stylesheet" href="styles.css" />
     <script src="nav.js" defer></script>
+    <script src="youtube-lazy.js" defer></script>
     <script src="glosario.js"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400&display=swap" rel="stylesheet">
     <style>
-        /* Tooltip */
-        .tooltip {
-            font-weight: bold;
-            color: #242750;
-            position: relative;
-            cursor: pointer;
-        }
-
-        .tooltiptext {
-            visibility: hidden;
-            background-color: #333;
-            color: #fff;
-            text-align: center;
-            border-radius: 4px;
-            padding: 5px;
-            position: absolute;
-            z-index: 10;
-            bottom: 125%;
-            left: 50%;
-            transform: translateX(-50%);
-            opacity: 0;
-            transition: opacity 0.3s;
-            width: max-content;
-            max-width: 250px;
-        }
-
-        .tooltip:hover .tooltiptext {
-            visibility: visible;
-            opacity: 1;
-        }
-
-        /* BIO */
         .bio-header {
             margin: 2rem auto 0;
-            max-width: 90vw;
-            text-align: center;
+            width: min(100%, 72rem);
+            padding: 0 1rem;
+            text-align: left;
         }
 
         .bio-top {
             display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 2rem;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 1rem;
         }
 
         .bio-img {
-            max-width: 300px;
-            width: 100%;
+            display: block;
+            width: auto;
+            max-width: min(100%, 300px);
+            max-height: 280px;
             height: auto;
+            object-fit: contain;
         }
 
         .bio-info {
@@ -133,14 +114,13 @@
             background: rgba(255, 255, 255, 0.6);
         }
 
-        /* Responsive: título/subtítulo debajo de la imagen en móvil */
         @media (max-width: 768px) {
             .bio-top {
                 flex-direction: column;
-                align-items: center;
+                align-items: flex-start;
             }
             .bio-info {
-                text-align: center;
+                text-align: left;
             }
 
             .bio-nav {
@@ -166,7 +146,7 @@
     <img class="encabezado-rasgado" src="recursos/Header.svg" alt="" aria-hidden="true">
     <div class="contenido-header">
         <div class="logo">
-            <img src="recursos/logo2.png" alt="Logo">
+            <img src="recursos/optimizados/logo-500.png" alt="Memoria Tripera" width="500" height="132" fetchpriority="high">
         </div>
         <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Abrir menú de navegación">
             <span class="nav-toggle-label">Menú</span>
@@ -184,6 +164,8 @@
 </header>
 
 <main id="detalle-container">
+    <h1 id="detalle-status">Biografía</h1>
+    <p role="status" aria-live="polite">Cargando biografía…</p>
 </main>
 
 <dialog class="bio-image-dialog" id="bio-image-dialog" aria-label="Fotografía ampliada">
@@ -196,13 +178,20 @@
 <script>
 const params = new URLSearchParams(location.search);
 const id = params.get('id');
+const filtrosGuardados = params.get('filtros') || '';
 const visorFoto = document.getElementById('bio-image-dialog');
 const fotoCompleta = document.getElementById('bio-image-full');
+let fotoActivadora = null;
 
 document.getElementById('bio-image-close').addEventListener('click', () => visorFoto.close());
 visorFoto.addEventListener('click', event => {
     if (event.target === visorFoto) visorFoto.close();
 });
+visorFoto.addEventListener('cancel', event => {
+    event.preventDefault();
+    visorFoto.close();
+});
+visorFoto.addEventListener('close', () => fotoActivadora?.focus());
 document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && visorFoto.open) {
         event.preventDefault();
@@ -210,15 +199,39 @@ document.addEventListener('keydown', event => {
     }
 });
 
-function construirLinkNavegacion(persona, textoFallback) {
-    if (!persona) {
-        return `<span class="bio-nav-link" aria-disabled="true" role="link">${textoFallback}</span>`;
-    }
-
-    return `<a class="bio-nav-link" href="detalle.html?id=${encodeURIComponent(persona.id)}">${textoFallback}</a>`;
+function escaparHTML(valor) {
+    return String(valor).replace(/[&<>"']/g, caracter => ({
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        '"': '&quot;',
+        "'": '&#39;'
+    })[caracter]);
 }
 
-// Cargar aca los videos por ID. Si no hay src, no se renderiza nada
+function urlBiografias() {
+    const query = new URLSearchParams(filtrosGuardados).toString();
+    return `biografias.html${query ? `?${query}` : ''}`;
+}
+
+function urlDetalle(persona) {
+    const parametros = new URLSearchParams({ id: persona.id });
+    if (filtrosGuardados) parametros.set('filtros', new URLSearchParams(filtrosGuardados).toString());
+    return `detalle.html?${parametros.toString()}`;
+}
+
+function enlacesRetorno() {
+    return `<p><a class="bio-back-link" href="${urlBiografias()}">← Volver a biografías</a> <a class="bio-back-link" href="index.html">Ir al inicio</a></p>`;
+}
+
+function construirLinkNavegacion(persona, etiqueta) {
+    if (!persona) {
+        return `<span class="bio-nav-link" aria-disabled="true">${etiqueta}</span>`;
+    }
+
+    return `<a class="bio-nav-link" href="${urlDetalle(persona)}" aria-label="${etiqueta}: ${escaparHTML(persona.nombre)}">${etiqueta}<span class="bio-nav-name">${escaparHTML(persona.nombre)}</span></a>`;
+}
+
 const videosPorId = {
     'alaye-dematti-carlos-esteban': {
         src: 'https://www.youtube.com/embed/YyYmKBZ2qaM?list=PL5lB4sns5dJUWznzPadUoEehXe8pWdFSR',
@@ -474,76 +487,280 @@ const videosPorId = {
     }
 };
 
-fetch('biografias.json')
-  .then(r => r.json())
-  .then(personas => {
+Promise.all([
+  fetch('biografias.json').then(respuesta => {
+    if (!respuesta.ok) {
+      throw new Error(`No se pudieron cargar las biografías: HTTP ${respuesta.status}`);
+    }
+    return respuesta.json();
+  }),
+  fetch('biografias_fotos.json').then(respuesta => {
+    if (!respuesta.ok) {
+      throw new Error(`No se pudieron cargar las fotografías de archivo: HTTP ${respuesta.status}`);
+    }
+    return respuesta.json();
+  })
+])
+  .then(([personas, galerias]) => {
     const p = personas.find(x => x.id === id);
-        const indiceActual = personas.findIndex(x => x.id === id);
     if (!p) {
-      document.getElementById('detalle-container').innerHTML = '<p>Biografía no encontrada.</p>';
+      document.title = 'Biografía no encontrada | Memoria Tripera';
+      document.getElementById('detalle-container').innerHTML = `
+        <section class="bio-error" aria-labelledby="bio-error-title">
+          <h1 id="bio-error-title">Biografía no encontrada</h1>
+          <p>El enlace puede ser incorrecto o la ficha ya no está disponible.</p>
+          ${enlacesRetorno()}
+        </section>`;
       return;
     }
 
-        const biografiaAnterior = indiceActual > 0 ? personas[indiceActual - 1] : null;
-        const biografiaSiguiente = indiceActual < personas.length - 1 ? personas[indiceActual + 1] : null;
+    const listaOrdenada = [...personas].sort((a, b) =>
+      a.nombre.trim().localeCompare(b.nombre.trim(), 'es', { sensitivity: 'base' })
+    );
+    const indiceActual = listaOrdenada.findIndex(persona => persona.id === id);
+    const biografiaAnterior = indiceActual > 0 ? listaOrdenada[indiceActual - 1] : null;
+    const biografiaSiguiente = indiceActual < listaOrdenada.length - 1
+      ? listaOrdenada[indiceActual + 1]
+      : null;
 
-        const navHtml = `
+    const navHtml = `
             <nav class="bio-nav" aria-label="Navegación entre biografías">
-                ${construirLinkNavegacion(biografiaAnterior, 'Ver biografía anterior')}
-                ${construirLinkNavegacion(biografiaSiguiente, 'Ver siguiente biografía')}
+                ${construirLinkNavegacion(biografiaAnterior, '← Anterior')}
+                ${construirLinkNavegacion(biografiaSiguiente, 'Siguiente →')}
             </nav>
         `;
 
-        const video = videosPorId[p.id];
-        const videoHtml = video && video.src
+    const video = videosPorId[p.id];
+    const videoHtml = video && video.src
             ? `<section class="playlist-section">
-                    <iframe class="bio-video-embed" src="${video.src}" title="${video.title || p.nombre}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <div class="youtube-facade" data-youtube-url="${escaparHTML(video.src)}" data-youtube-title="${escaparHTML(video.title || p.nombre)}"></div>
                 </section>`
             : '';
-    
+
+    const fotoOriginal = p.foto.replace(/\\/g, '/');
+    const fotoGrande = /\.webp$/i.test(fotoOriginal)
+      ? fotoOriginal
+      : `fotos/optimizadas/${p.id}-1200.jpg`;
+    const fotosAdicionales = galerias.find(galeria => galeria.id === p.id)?.fotos || [];
+    const construirFiguraAdicional = foto => `
+      <figure class="bio-inline-photo">
+        <button
+          class="bio-extra-image-trigger"
+          type="button"
+          data-image-src="${escaparHTML(foto.detalle)}"
+          data-image-alt="${escaparHTML(foto.alt)}"
+          aria-label="Ampliar fotografía de archivo de ${escaparHTML(p.nombre)}"
+        >
+          <img
+            class="bio-extra-photo"
+            src="${escaparHTML(foto.miniatura)}"
+            alt="${escaparHTML(foto.alt)}"
+            width="${foto.ancho}"
+            height="${foto.alto}"
+            loading="lazy"
+            decoding="async"
+          >
+        </button>
+      </figure>`;
+    const construirCarrusel = fotos => `
+      <section
+        class="bio-carousel"
+        aria-label="Fotografías adicionales de ${escaparHTML(p.nombre)}"
+      >
+        <div
+          class="bio-carousel-stage"
+          role="group"
+          tabindex="0"
+          aria-label="Carrusel de ${fotos.length} fotografías adicionales"
+        >
+          <figure class="bio-inline-photo">
+            <button
+              class="bio-extra-image-trigger"
+              type="button"
+              data-image-src="${escaparHTML(fotos[0].detalle)}"
+              data-image-alt="${escaparHTML(fotos[0].alt)}"
+              aria-label="Ampliar fotografía de archivo de ${escaparHTML(p.nombre)}"
+            >
+              <img
+                class="bio-extra-photo"
+                src="${escaparHTML(fotos[0].miniatura)}"
+                alt="${escaparHTML(fotos[0].alt)}"
+                width="${fotos[0].ancho}"
+                height="${fotos[0].alto}"
+                loading="lazy"
+                decoding="async"
+              >
+            </button>
+          </figure>
+        </div>
+        <div class="bio-carousel-controls" aria-label="Controles de fotografías">
+          <button class="bio-carousel-previous" type="button" aria-label="Fotografía anterior" disabled>Anterior</button>
+          <span class="bio-carousel-position" aria-live="polite">1 de ${fotos.length}</span>
+          <button class="bio-carousel-next" type="button" aria-label="Fotografía siguiente"${fotos.length === 1 ? ' disabled' : ''}>Siguiente</button>
+        </div>
+      </section>`;
+    const construirTextoConFotos = (texto, fotos) => {
+      if (!fotos.length) {
+        return texto;
+      }
+
+      const parrafos = texto.split(/\r?\n\s*\r?\n/);
+      const posicion = Math.ceil(parrafos.length / 2);
+      const galeria = fotos.length === 1
+        ? construirFiguraAdicional(fotos[0])
+        : construirCarrusel(fotos);
+
+      const textoConParrafos = parrafos
+        .map((parrafo, indice) =>
+          `<p>${parrafo}</p>${indice + 1 === posicion ? galeria : ''}`
+        )
+        .join('\n\n');
+      return `<div class="bio-text-flow">${textoConParrafos}</div>`;
+    };
+    document.title = `${p.nombre} | Memoria Tripera`;
+    const descripcion = `${p.nombre}${p.subtitulo ? `: ${p.subtitulo}` : ''} | Memoria Tripera`;
+    document.querySelector('meta[name="description"]').content = descripcion;
+    document.querySelector('meta[property="og:title"]').content = document.title;
+    document.querySelector('meta[property="og:description"]').content = descripcion;
+    document.querySelector('meta[property="og:url"]').content = window.location.href;
+    document.querySelector('meta[property="og:image"]').content =
+      new URL(fotoGrande, window.location.href).href;
+
     document.getElementById('detalle-container').innerHTML = `
       <div class="bio-header">
         <div class="bio-top">
-          <img src="${p.foto}" alt="${p.nombre}" class="bio-img">
+          <button class="bio-image-trigger" type="button" aria-label="Ampliar fotografía de ${escaparHTML(p.nombre)}">
+            <img src="${fotoGrande}" alt="Retrato de ${escaparHTML(p.nombre)}" class="bio-img" decoding="async">
+          </button>
           <div class="bio-info">
-            <div id="bio-id"><strong>${p.nombre}</strong></div>
-            <div id="bio-subtitulo">${p.subtitulo || ''}</div>
+            <h1 id="bio-id">${escaparHTML(p.nombre)}</h1>
+            <div id="bio-subtitulo">${escaparHTML(p.subtitulo || '')}</div>
           </div>
         </div>
-        <div id="bio-texto">${p.texto}</div>
+        <div id="bio-texto">${construirTextoConFotos(p.texto, fotosAdicionales)}</div>
                 ${videoHtml}
             ${navHtml}
       </div>
     `;
 
-    const fotoBio = document.querySelector('.bio-img');
-    fotoBio.tabIndex = 0;
-    fotoBio.setAttribute('role', 'button');
-    fotoBio.setAttribute('aria-label', `Ampliar fotografía de ${p.nombre}`);
+    const fotoBio = document.querySelector('.bio-image-trigger');
     const abrirFoto = () => {
-        fotoCompleta.src = fotoBio.src;
-        fotoCompleta.alt = p.nombre;
+        fotoActivadora = fotoBio;
+        fotoCompleta.src = fotoGrande;
+        fotoCompleta.alt = `Fotografía de ${p.nombre}`;
         visorFoto.showModal();
         document.getElementById('bio-image-close').focus();
     };
     fotoBio.addEventListener('click', abrirFoto);
-    fotoBio.addEventListener('keydown', event => {
-        if (event.key === 'Enter' || event.key === ' ') {
-            event.preventDefault();
-            abrirFoto();
-        }
+
+    document.querySelectorAll('.bio-extra-image-trigger').forEach(activador => {
+      activador.addEventListener('click', () => {
+        fotoActivadora = activador;
+        fotoCompleta.src = activador.dataset.imageSrc;
+        fotoCompleta.alt = activador.dataset.imageAlt;
+        visorFoto.showModal();
+        document.getElementById('bio-image-close').focus();
+      });
     });
+
+    const carrusel = document.querySelector('.bio-carousel');
+    if (carrusel) {
+      const fotos = fotosAdicionales;
+      const etapa = carrusel.querySelector('.bio-carousel-stage');
+      const imagen = carrusel.querySelector('.bio-extra-photo');
+      const activador = carrusel.querySelector('.bio-extra-image-trigger');
+      const anterior = carrusel.querySelector('.bio-carousel-previous');
+      const siguiente = carrusel.querySelector('.bio-carousel-next');
+      const posicion = carrusel.querySelector('.bio-carousel-position');
+      let indice = 0;
+      let inicioToque = null;
+      let gestoDeslizado = false;
+
+      const mostrarFoto = nuevoIndice => {
+        indice = Math.max(0, Math.min(nuevoIndice, fotos.length - 1));
+        const foto = fotos[indice];
+        imagen.src = foto.miniatura;
+        imagen.alt = foto.alt;
+        imagen.width = foto.ancho;
+        imagen.height = foto.alto;
+        activador.dataset.imageSrc = foto.detalle;
+        activador.dataset.imageAlt = foto.alt;
+        activador.setAttribute(
+          'aria-label',
+          `Ampliar fotografía de archivo ${indice + 1} de ${fotos.length} de ${p.nombre}`
+        );
+        etapa.setAttribute('aria-label', `Fotografía ${indice + 1} de ${fotos.length}`);
+        posicion.textContent = `${indice + 1} de ${fotos.length}`;
+        anterior.disabled = indice === 0;
+        siguiente.disabled = indice === fotos.length - 1;
+      };
+
+      anterior.addEventListener('click', () => mostrarFoto(indice - 1));
+      siguiente.addEventListener('click', () => mostrarFoto(indice + 1));
+      etapa.addEventListener('keydown', event => {
+        if (event.key === 'ArrowLeft') {
+          event.preventDefault();
+          mostrarFoto(indice - 1);
+        } else if (event.key === 'ArrowRight') {
+          event.preventDefault();
+          mostrarFoto(indice + 1);
+        } else if (event.key === 'Home') {
+          event.preventDefault();
+          mostrarFoto(0);
+        } else if (event.key === 'End') {
+          event.preventDefault();
+          mostrarFoto(fotos.length - 1);
+        }
+      });
+      etapa.addEventListener('pointerdown', event => {
+        if (event.pointerType === 'touch' || event.pointerType === 'pen') {
+          inicioToque = { x: event.clientX, y: event.clientY };
+          gestoDeslizado = false;
+        }
+      });
+      etapa.addEventListener('pointerup', event => {
+        if (!inicioToque) {
+          return;
+        }
+        const diferenciaX = event.clientX - inicioToque.x;
+        const diferenciaY = event.clientY - inicioToque.y;
+        inicioToque = null;
+        if (Math.abs(diferenciaX) < 45 || Math.abs(diferenciaX) <= Math.abs(diferenciaY)) {
+          return;
+        }
+        gestoDeslizado = true;
+        mostrarFoto(indice + (diferenciaX < 0 ? 1 : -1));
+      });
+      etapa.addEventListener('pointercancel', () => {
+        inicioToque = null;
+      });
+      activador.addEventListener('click', event => {
+        if (gestoDeslizado) {
+          event.preventDefault();
+          event.stopImmediatePropagation();
+          gestoDeslizado = false;
+        }
+      }, true);
+    }
 
     aplicarGlosario();
   })
-  .catch(err => console.error(err));
+  .catch(err => {
+    console.error('Error al cargar la biografía:', err);
+    document.getElementById('detalle-container').innerHTML = `
+      <section class="bio-error" aria-labelledby="bio-error-title">
+        <h1 id="bio-error-title">No se pudo cargar la biografía</h1>
+        <p>Probá recargar la página.</p>
+        ${enlacesRetorno()}
+      </section>`;
+  });
 </script>
 
 <footer>
                                 <div class="footer-line"></div>
                                 <div class="footer-content">
-                                        <img src="recursos\ddhh.png" alt="Logo"
-                                                class="footer-logo" />
+                                        <img src="recursos/optimizados/ddhh-320.png" alt="Subcomisión de Derechos Humanos de Gimnasia"
+                                                class="footer-logo" width="320" height="320" loading="lazy" decoding="async" />
                                         <div class="social-icons">
                                                 <a href="https://www.instagram.com/subcomisionddhhcge/"
                                                         aria-label="Instagram"

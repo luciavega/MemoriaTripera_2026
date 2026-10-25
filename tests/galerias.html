@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pruebas de fotografías biográficas | Memoria Tripera</title>
+  <style>
+    body { font: 16px/1.5 sans-serif; margin: 2rem auto; max-width: 70rem; padding: 0 1rem; }
+    li { margin: 0.35rem 0; }
+    .pass { color: #176b35; }
+    .fail { color: #a11; }
+    iframe { border: 1px solid #888; height: 40rem; margin-top: 1rem; width: 100%; }
+  </style>
+</head>
+<body>
+  <h1>Pruebas de fotografías adicionales en biografías</h1>
+  <p id="test-status" role="status" aria-live="polite">Ejecutando pruebas…</p>
+  <ol id="test-results"></ol>
+  <iframe title="Ficha biográfica bajo prueba" src="../detalle.html"></iframe>
+  <script>
+    const iframe = document.querySelector('iframe');
+    const status = document.getElementById('test-status');
+    const results = document.getElementById('test-results');
+    const normalizar = value => (value || '').replace(/\s+/g, ' ').trim();
+    let passed = 0;
+    let failed = 0;
+
+    function registrar(nombre, correcto, detalle = '') {
+      const item = document.createElement('li');
+      item.className = correcto ? 'pass' : 'fail';
+      item.textContent = `${correcto ? 'OK' : 'FALLO'}: ${nombre}${detalle ? ` (${detalle})` : ''}`;
+      results.appendChild(item);
+      if (correcto) passed++;
+      else failed++;
+    }
+
+    async function esperarFicha() {
+      const deadline = Date.now() + 15000;
+      while (Date.now() < deadline) {
+        const doc = iframe.contentDocument;
+        if (doc?.getElementById('bio-texto')) return doc;
+        const error = doc?.querySelector('.bio-error h1');
+        if (error) throw new Error(error.textContent);
+        await new Promise(resolve => setTimeout(resolve, 50));
+      }
+      throw new Error('La ficha no terminó de cargar');
+    }
+
+    async function abrirFicha(persona) {
+      const carga = new Promise(resolve => iframe.addEventListener('load', resolve, { once: true }));
+      iframe.src = `../detalle.html?id=${encodeURIComponent(persona.id)}`;
+      await carga;
+      return esperarFicha();
+    }
+
+    async function comprobarRutas(urls) {
+      return Promise.all(urls.map(async url => {
+        const respuesta = await fetch(`../${url}`);
+        return respuesta.ok;
+      }));
+    }
+
+    async function ejecutarPruebas() {
+      const [biografias, galerias] = await Promise.all([
+        fetch('../biografias.json').then(response => {
+          if (!response.ok) throw new Error(`biografias.json: HTTP ${response.status}`);
+          return response.json();
+        }),
+        fetch('../biografias_fotos.json').then(response => {
+          if (!response.ok) throw new Error(`biografias_fotos.json: HTTP ${response.status}`);
+          return response.json();
+        })
+      ]);
+      const porId = new Map(galerias.map(galeria => [galeria.id, galeria.fotos]));
+      const personasSinFotosAdicionales = biografias.filter(persona => !porId.has(persona.id));
+      const personaConUnaAdicional = biografias.find(persona => porId.get(persona.id)?.length === 1);
+      const personaConDosAdicionales = biografias.find(persona => porId.get(persona.id)?.length === 2);
+      const personaConCincoOMasFotos = biografias.find(persona => porId.get(persona.id)?.length >= 4);
+
+      registrar('Hay un caso real de una sola foto', personasSinFotosAdicionales.length > 0);
+      registrar('Hay un caso real de dos fotos', Boolean(personaConUnaAdicional));
+      registrar('Hay un caso real de tres fotos', Boolean(personaConDosAdicionales));
+      registrar('Hay un caso real de cinco o más fotos', Boolean(personaConCincoOMasFotos));
+      if (!personasSinFotosAdicionales.length || !personaConUnaAdicional ||
+          !personaConDosAdicionales || !personaConCincoOMasFotos) {
+        throw new Error('Faltan casos reales para cubrir las cantidades solicitadas');
+      }
+
+      const longitudes = biografias.map(persona => ({
+        persona,
+        longitud: persona.texto.length
+      })).sort((a, b) => a.longitud - b.longitud);
+      const personaTextoCorto = longitudes[0].persona;
+      const personaTextoLargo = longitudes[longitudes.length - 1].persona;
+      const casos = [
+        { persona: personasSinFotosAdicionales[0], fotos: 0, carrusel: false, etiqueta: 'una foto total' },
+        { persona: personaConUnaAdicional, fotos: 1, carrusel: false, etiqueta: 'dos fotos totales' },
+        { persona: personaConDosAdicionales, fotos: 2, carrusel: true, etiqueta: 'tres fotos totales' },
+        { persona: personaConCincoOMasFotos, fotos: porId.get(personaConCincoOMasFotos.id).length, carrusel: true, etiqueta: 'cinco o más fotos totales' },
+        { persona: personaTextoCorto, fotos: porId.get(personaTextoCorto.id)?.length || 0, carrusel: (porId.get(personaTextoCorto.id)?.length || 0) > 1, etiqueta: 'texto más corto' },
+        { persona: personaTextoLargo, fotos: porId.get(personaTextoLargo.id)?.length || 0, carrusel: (porId.get(personaTextoLargo.id)?.length || 0) > 1, etiqueta: 'texto más largo' }
+      ];
+      let proboControlesDelCarrusel = false;
+
+      for (const caso of casos) {
+        const doc = await abrirFicha(caso.persona);
+        const mainImage = doc.querySelector('.bio-image-trigger img');
+        const expectedMain = /\.webp$/i.test(caso.persona.foto)
+          ? caso.persona.foto.replace(/\\/g, '/')
+          : `fotos/optimizadas/${caso.persona.id}-1200.jpg`;
+        registrar(
+          `La foto principal permanece en su sitio (${caso.etiqueta})`,
+          mainImage?.getAttribute('src') === expectedMain
+        );
+        registrar(
+          `El número de imágenes adicionales es correcto (${caso.etiqueta})`,
+          doc.querySelectorAll('.bio-extra-image-trigger').length === (caso.fotos ? 1 : 0)
+        );
+        registrar(
+          `La presentación se adapta al caso (${caso.etiqueta})`,
+          Boolean(doc.querySelector('.bio-carousel')) === caso.carrusel
+        );
+
+        const original = document.createElement('div');
+        original.innerHTML = caso.persona.texto;
+        const contenido = doc.getElementById('bio-texto').cloneNode(true);
+        contenido.querySelectorAll('.tooltiptext').forEach(tooltip => tooltip.remove());
+        contenido.querySelectorAll('.bio-carousel, .bio-inline-photo').forEach(element => element.remove());
+        registrar(
+          `El texto histórico se conserva (${caso.etiqueta})`,
+          normalizar(contenido.textContent) === normalizar(original.textContent)
+        );
+
+        const fotos = porId.get(caso.persona.id) || [];
+        const rutas = [expectedMain, ...fotos.flatMap(foto => [foto.miniatura, foto.detalle])];
+        const rutasCorrectas = await comprobarRutas(rutas);
+        registrar(
+          `Las rutas de imagen responden correctamente (${caso.etiqueta})`,
+          rutasCorrectas.every(Boolean),
+          `${rutasCorrectas.filter(Boolean).length}/${rutasCorrectas.length}`
+        );
+
+        const carrusel = doc.querySelector('.bio-carousel');
+        if (carrusel && !proboControlesDelCarrusel) {
+          const anterior = carrusel.querySelector('.bio-carousel-previous');
+          const siguiente = carrusel.querySelector('.bio-carousel-next');
+          const etapa = carrusel.querySelector('.bio-carousel-stage');
+          const posicion = carrusel.querySelector('.bio-carousel-position');
+          const activador = carrusel.querySelector('.bio-extra-image-trigger');
+          registrar('El carrusel inicia en el primer elemento y limita el retroceso',
+            anterior.disabled && posicion.textContent === `1 de ${fotos.length}`);
+          siguiente.click();
+          registrar('El control siguiente actualiza el contador',
+            posicion.textContent === `2 de ${fotos.length}`);
+          etapa.focus();
+          etapa.dispatchEvent(new KeyboardEvent('keydown', {
+            key: 'End',
+            bubbles: true
+          }));
+          registrar('El teclado puede avanzar hasta la última foto',
+            posicion.textContent === `${fotos.length} de ${fotos.length}` && siguiente.disabled);
+          etapa.dispatchEvent(new KeyboardEvent('keydown', {
+            key: 'Home',
+            bubbles: true
+          }));
+          registrar('La tecla Inicio vuelve a la primera foto',
+            posicion.textContent === `1 de ${fotos.length}` && anterior.disabled);
+
+          if (typeof PointerEvent === 'function') {
+            activador.dispatchEvent(new PointerEvent('pointerdown', {
+              bubbles: true, pointerType: 'touch', clientX: 180, clientY: 100
+            }));
+            activador.dispatchEvent(new PointerEvent('pointerup', {
+              bubbles: true, pointerType: 'touch', clientX: 100, clientY: 100
+            }));
+            activador.click();
+            registrar('El gesto táctil cambia de foto sin abrir accidentalmente el modal',
+              posicion.textContent === `2 de ${fotos.length}` &&
+                !doc.getElementById('bio-image-dialog').open);
+          }
+          activador.click();
+          const dialog = doc.getElementById('bio-image-dialog');
+          registrar('La ampliación abre la foto que se está mostrando',
+            dialog.open &&
+              dialog.querySelector('img').src ===
+                new URL(fotos[1].detalle, doc.location.href).href);
+          dialog.querySelector('.bio-image-close').click();
+          await new Promise(resolve => setTimeout(resolve, 50));
+          registrar('Al cerrar la ampliación vuelve el foco al control de la foto',
+            !dialog.open && doc.activeElement === activador);
+          proboControlesDelCarrusel = true;
+        }
+      }
+
+      registrar('Se ejercitaron los controles de un carrusel con varias fotos',
+        proboControlesDelCarrusel);
+
+      status.textContent = failed
+        ? `Pruebas finalizadas: ${passed} correctas y ${failed} fallidas.`
+        : `Todas las pruebas pasaron: ${passed} comprobaciones.`;
+      status.className = failed ? 'fail' : 'pass';
+    }
+
+    ejecutarPruebas().catch(error => {
+      console.error(error);
+      registrar('La suite terminó sin errores de ejecución', false, error.message);
+      status.textContent = `Las pruebas se interrumpieron: ${error.message}`;
+      status.className = 'fail';
+    });
+  </script>
+</body>
+</html>

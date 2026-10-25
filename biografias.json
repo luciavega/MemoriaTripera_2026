@@ -12,14 +12,14 @@
     "id": "amuchastegui-messina-gladys-mabel",
     "nombre": "Amuchástegui Messina, Gladys Mabel",
     "subtitulo": "Militante de la UES y la JP, hincha del Lobo y detenida-desaparecida en 1976",
-    "foto": "fotos\\Foto Amuchastegui-.jpg",
+    "foto": "fotos//Foto Amuchastegui-.jpg",
     "ano": "1955",
     "provincia": "buenos-aires",
     "texto": "Gladys Mabel Amuchástegui Messina nació el 15 de noviembre de 1955 en la ciudad de La Plata. Fue hija de Pilar Amuchástegui, trabajador del Ministerio de Acción Social, donde se desempeñó como chofer de micro, y de Angela Messina, quien trabajó en el lavadero de la Clínica “Mater Dei”, ubicada en calle 45 e/ 13 y 14 de nuestra ciudad. Tuvo seis hermanos: Silvia, José, Federico, Rosa, Mario y Marcelo. Con su familia vivió en el barrio La Loma, en la calle 36 e/ 22 y 23 N°1389.\n\nRealizó sus estudios primarios en el Colegio “Cristo Rey”, de calle 38 e/ 22 y 23 de nuestra ciudad, y el secundario en el turno noche del Colegio Nacional “Rafael Hernández” de la UNLP, donde comenzó su militancia en la UES. En paralelo trabajó, en la jornada diurna, como empleada doméstica en la casa del Dr. Luis Illanes.\n\nPor su tez blanca y su cabello morocho, le decían “Mafalda”, en alusión al personaje de la historieta de Quino. Su familia la recuerda como una persona muy cariñosa, siempre atenta y preocupada por los demás, sobre todo en su barrio, lugar donde militaba.\n\nEra hincha de Gimnasia y provenía de una familia muy vinculada al Club; uno de sus hermanos fue un histórico referente de la hinchada del Lobo, reconocido como “Loco Fierro”, Marcelo Amuchástegui.\n\nCuando terminó el secundario, trabajó en la Casa Beige, de diagonal 80 y esquina 48; a la vez, ingresó a militar en la JP, como ya lo hacían varios de sus hermanos.\n\nLa noche del 20 de agosto de 1976, cuando tenía 20 años, fue secuestrada en la vía pública mientras realizaba una pintada con otros compañeros. Gracias a testimonios de sobrevivientes en los juicios, se pudo saber que Gladys estuvo secuestrada en el CCDTyE “Destacamento de Arana”.\n\nSu familia nunca dejó de buscarla. Su madre, Ángela, fue una de las integrantes de la Asociación Madres de Plaza de Mayo.\n\nEn el año 2023, fue declarada “Socia Honoraria” del Club de Gimnasia y Esgrima La Plata. En ese mismo año, fue entregado a la familia el legajo reparado que da cuenta de su paso como estudiante del Colegio Nacional.\n\nEl 3 de junio de 2024, en el marco del 137 aniversario de Gimnasia, el Club le entregó a su familia una camiseta con el nombre de Gladys estampado.\n\nGladys aún continúa desaparecida.\n\nGladys Mabel Amuchástegui Messina, en Gimnasia ¡Presente, siempre!"  },
   {
     "id": "arrua-lavochnik-nestor-edgardo",
     "nombre": "Arrúa Lavochnik, Néstor Edgardo",
-    "foto": "fotos\\2) Arrúa Lavochnik, Néstor Edgardo.jpg",
+    "foto": "fotos//2) Arrúa Lavochnik, Néstor Edgardo.jpg",
     "ano": "1951",
     "provincia": "buenos-aires",
 "subtitulo": "Docente, militante de la JP, tripero y detenido-desaparecido en 1978",
@@ -27,7 +27,7 @@
   {
     "id": "attademo-abigail-armando",
     "nombre": "Attademo, Abigail Armando",
-    "foto": "fotos\\3) Attademo, Abigail Armando.jpeg",
+    "foto": "fotos//3) Attademo, Abigail Armando.jpeg",
     "ano": "1948",
     "provincia": "buenos-aires",
 "subtitulo": "Deportista del Club, militante del ERP y detenido-desaparecido en 1976",
@@ -35,7 +35,7 @@
   {
     "id": "axat-demarchi-rodolfo-jorge",
     "nombre": "Axat Demarchi, Rodolfo Jorge",
-    "foto": "fotos\\Foto Axat.jpg",
+    "foto": "fotos//Foto Axat.jpg",
     "ano": "1947",
     "provincia": "buenos-aires",
 "subtitulo": "Rugbier, militante de Montoneros y detenido-desaparecido en 1977",
@@ -43,7 +43,7 @@
   {
     "id": "bacchini-gomila-hector-federico",
     "nombre": "Bacchini Gomila, Héctor Federico",
-    "foto": "fotos\\Foto Bacchini.jpg",
+    "foto": "fotos//Foto Bacchini.jpg",
     "ano": "1937",
     "provincia": "caba",
 "subtitulo": "Sacerdote, músico y organista platense, víctima del terrorismo de Estado",
@@ -52,7 +52,7 @@
   {
     "id": "balut-gianini-pablo-alberto",
     "nombre": "Balut Gianini, Pablo Alberto",
-    "foto": "fotos\\Foto Balut.jpg",
+    "foto": "fotos//Foto Balut.jpg",
     "ano": "1952",
     "provincia": "buenos-aires",
     "subtitulo": "Rugbier del La Plata Rugby Club, militante del PCML, hincha del Lobo, detenido-desaparecido en 1977",
@@ -61,7 +61,7 @@
   {
     "id": "benitez-mallada-pedro-ramon",
     "nombre": "Benítez Mallada, Pedro Ramón",
-    "foto": "fotos\\4) Benítez Mallada, Pedro Ramón.jpg",
+    "foto": "fotos//4) Benítez Mallada, Pedro Ramón.jpg",
     "ano": "1937",
     "provincia": "santa-fe",
  "subtitulo": "Delegado obrero, trabajador de YPF e hincha del Lobo, secuestrado y asesinado en 1975",
@@ -70,7 +70,7 @@
   {
     "id": "benitez-reguera-julio-fabian",
     "nombre": "Benítez Reguera, Julio Fabián",
-    "foto": "fotos\\Foto Benitez.jpg",
+    "foto": "fotos//Foto Benitez.jpg",
     "ano": "1949",
     "provincia": "buenos-aires",
 
@@ -80,7 +80,7 @@
   {
     "id": "bossio-urriza-alberto-oscar",
     "nombre": "Bossio Urriza, Alberto Oscar",
-    "foto": "Biografias\\Bossio, Alberto\\Imagen de WhatsApp 2025-10-15 a las 10.50.19_9f82a259.jpg",
+    "foto": "Biografias//Bossio, Alberto//Imagen de WhatsApp 2025-10-15 a las 10.50.19_9f82a259.jpg",
     "ano": "1942",
     "provincia": "buenos-aires",
 "subtitulo": "Médico, militante y docente, víctima del terrorismo de Estado",
@@ -89,7 +89,7 @@
   {
     "id": "brawerman-zeff-alfredo-oscar",
     "nombre": "Brawerman Zeff, Alfredo Oscar",
-    "foto": "fotos\\5) Brawerman-Zeff,-Alfredo-Oscar.jpg",
+    "foto": "fotos//5) Brawerman-Zeff,-Alfredo-Oscar.jpg",
     "ano": "1954",
     "provincia": "buenos-aires",
 "subtitulo": "Médico, docente universitario, militante montonero e hincha del Lobo, desaparecido en 1976",
@@ -98,7 +98,7 @@
   {
     "id": "carrera-tomatti-eduardo",
     "nombre": "Carrera Tomatti, Eduardo",
-    "foto": "fotos\\6) Carrera Tomatti, Eduardo.jpeg",
+    "foto": "fotos//6) Carrera Tomatti, Eduardo.jpeg",
     "ano": "1951",
     "provincia": "buenos-aires",
 "subtitulo": "Estudiante de Educación Física, rugbier, militante de la JP e hincha fanático del Lobo, desaparecido en 1977",
@@ -107,7 +107,7 @@
   {
     "id": "carrera-tomatti-ricardo-raul",
     "nombre": "Carrera Tomatti, Ricardo Raúl",
-    "foto": "fotos\\7) Carrera Tomatti, Ricardo Raúl.jpeg",
+    "foto": "fotos//7) Carrera Tomatti, Ricardo Raúl.jpeg",
     "ano": "1949",
     "provincia": "buenos-aires",
    "subtitulo": "Obrero, rugbier y militante del Movimiento Siloísta asesinado en 1975",
@@ -116,7 +116,7 @@
   {
     "id": "ciancio-alegre-luis-alberto",
     "nombre": "Ciancio Alegre, Luis Alberto",
-    "foto": "fotos\\Foto Ciancio.jpg",
+    "foto": "fotos//Foto Ciancio.jpg",
     "ano": "1951",
     "provincia": "buenos-aires",
 "subtitulo": "Futbolista de Gimnasia, ingeniero en formación y militante del PCML, secuestrado y asesinado en 1976",
@@ -125,7 +125,7 @@
   {
     "id": "cena-campanaro-jorge-nestor",
     "nombre": "Cena Campañaro, Jorge Néstor",
-    "foto": "fotos\\Foto Cena.jpg",
+    "foto": "fotos//Foto Cena.jpg",
     "ano": "1950",
     "provincia": "buenos-aires",
 "subtitulo": "Técnico químico, delegado fabril y militante del PCML, asesinado en 1976",
@@ -134,7 +134,7 @@
   {
     "id": "corsiglia-daniele-hugo-arnaldo",
     "nombre": "Corsiglia Daniele, Hugo Arnaldo",
-    "foto": "fotos\\Foto Corsiglia.jpg",
+    "foto": "fotos//Foto Corsiglia.jpg",
     "ano": "1950",
     "provincia": "buenos-aires",
 "subtitulo": "Arquitecto en formación, basquetbolista y dirigente de las FAL “22 de Agosto”, desaparecido en 1977",
@@ -143,7 +143,7 @@
   {
     "id": "delicostas-echarri-jorge-ruben",
     "nombre": "Delicostas Echarri, Jorge Rubén",
-    "foto": "fotos\\Foto Delicostas-.jpg",
+    "foto": "fotos//Foto Delicostas-.jpg",
     "ano": "1947",
     "provincia": "buenos-aires",
 "subtitulo": "Arquitecto en formación, ex preso político y militante del PCML, asesinado en 1976",
@@ -152,7 +152,7 @@
   {
     "id": "de-livano-jorge-corina",
     "nombre": "De Livano Jorge, Corina",
-    "foto": "fotos\\Foto De Livano.jpg",
+    "foto": "fotos//Foto De Livano.jpg",
     "ano": "1955",
     "provincia": "buenos-aires",
  "subtitulo": "Voleibolista de Gimnasia, estudiante de Economía y militante de la JP y Montoneros, asesinada en 1977",
@@ -161,7 +161,7 @@
   {
     "id": "de-marco-busciacco-ambrosio-francisco",
     "nombre": "De Marco Busciacco, Ambrosio Francisco",
-    "foto": "fotos\\8) De Marco Busciacco, Ambrosio Francisco.jpg",
+    "foto": "fotos//8) De Marco Busciacco, Ambrosio Francisco.jpg",
     "ano": "1954",
     "provincia": "buenos-aires",
 "subtitulo": "Estudiante de Medicina, militante de la JP y secuestrado en 1976 junto a su compañera",
@@ -170,7 +170,7 @@
   {
     "id": "del-buono-alba-rosa-estela",
     "nombre": "Del Buono Alba, Rosa Estela",
-    "foto": "fotos\\9) Del Buono Alba, Rosa Estela.jpg",
+    "foto": "fotos//9) Del Buono Alba, Rosa Estela.jpg",
     "ano": "1954",
     "provincia": "buenos-aires",
 "subtitulo": "Estudiante de Psicología, militante de la JP y Montoneros, asesinada en 1976 junto a su compañero",
@@ -179,7 +179,7 @@
   {
     "id": "di-bastiano-curcio-guillermo-ruben",
     "nombre": "Di Bastiano Curcio, Guillermo Rubén",
-    "foto": "fotos\\10) Di Bastiano Curcio, Guillermo Rúben.jpeg",
+    "foto": "fotos//10) Di Bastiano Curcio, Guillermo Rúben.jpeg",
     "ano": "1954",
     "provincia": "buenos-aires",
 "subtitulo": "Guillermo Rubén Di Bastiano Curcio (1954–1977)",
@@ -188,7 +188,7 @@
   {
     "id": "di-giacinti-torrillas-julio-cesar",
     "nombre": "Di Giacinti Torrillas, Julio César",
-    "foto": "fotos\\11) Di Giacinti Torrillas, Julio César.jpeg",
+    "foto": "fotos//11) Di Giacinti Torrillas, Julio César.jpeg",
     "ano": "1954",
     "provincia": "buenos-aires",
 "subtitulo": "Julio César Di Giacinti Torrillas (1954–1978)",
@@ -197,7 +197,7 @@
   {
     "id": "disalvo-di-francesco-pedro-alfredo",
     "nombre": "Disalvo Di Francesco, Pedro Alfredo",
-    "foto": "fotos\\Foto Disalvo.JPG",
+    "foto": "fotos//Foto Disalvo.JPG",
     "ano": "1955",
     "provincia": "buenos-aires",
  "subtitulo": "Pedro Alfredo Disalvo Di Francesco (1955–desaparecido en 1977)",
@@ -206,7 +206,7 @@
   {
     "id": "falcone-mendez-maria-claudia",
     "nombre": "Falcone Méndez, María Claudia",
-    "foto": "fotos\\Foto Falcone.jpg",
+    "foto": "fotos//Foto Falcone.jpg",
     "ano": "1960",
     "provincia": "buenos-aires",
     "subtitulo": "Estudiante, artista y militante de la UES, secuestrada en la Noche de los Lápices",
@@ -215,7 +215,7 @@
   {
     "id": "fonseca-cuenca-nestor-narciso",
     "nombre": "Fonseca Cuenca, Néstor Narciso",
-    "foto": "fotos\\12) Fonseca Cuenca, Néstor Narciso.jpg",
+    "foto": "fotos//12) Fonseca Cuenca, Néstor Narciso.jpg",
     "ano": "1940",
     "provincia": "buenos-aires",
 "subtitulo": "Néstor Narciso Fonseca Cuenca (1940–1978)",
@@ -224,7 +224,7 @@
   {
     "id": "fueyo-pedraza-roberto-rene",
     "nombre": "Fueyo Pedraza, Roberto René",
-    "foto": "fotos\\13) Fueyo Pedraza, Roberto René.jpg",
+    "foto": "fotos//13) Fueyo Pedraza, Roberto René.jpg",
     "ano": "1954",
     "provincia": "buenos-aires",
  "subtitulo": "Roberto René Fueyo Pedraza (1954–desaparecido en 1976)",
@@ -233,7 +233,7 @@
   {
     "id": "giglio-valli-carlos-alberto",
     "nombre": "Giglio Valli, Carlos Alberto",
-    "foto": "fotos\\14) Giglio Valli, Carlos Alberto.jpg",
+    "foto": "fotos//14) Giglio Valli, Carlos Alberto.jpg",
     "ano": "1942",
     "provincia": "buenos-aires",
 "subtitulo": "Carlos Alberto Giglio Valli (1942–desaparecido en 1976)",
@@ -242,7 +242,7 @@
   {
     "id": "guadix-vignau-gervasio-martin",
     "nombre": "Guadix Vignau, Gervasio Martín",
-    "foto": "fotos\\15) Guadix Vignau, Gervasio Martín.jpg",
+    "foto": "fotos//15) Guadix Vignau, Gervasio Martín.jpg",
     "ano": "1954",
     "provincia": "buenos-aires",
  "subtitulo": "Gervasio Martín Guadix Vignau (1954–1980)",
@@ -251,7 +251,7 @@
   {
     "id": "guzner-lorenzo-ana-maria",
     "nombre": "Guzner Lorenzo, Ana María",
-    "foto": "fotos\\16) Guzner Lorenzo, Ana María.jpg",
+    "foto": "fotos//16) Guzner Lorenzo, Ana María.jpg",
     "ano": "1941",
     "provincia": "buenos-aires",
  "subtitulo": "Bibliotecaria, militante del PST y tripera; víctima de la Masacre de La Plata en 1975",
@@ -260,7 +260,7 @@
 {
   "id": "itzigsohn-naymark-matilde",
   "nombre": "Itzigsohn Naymark, Matilde",
-  "foto": "fotos\\Foto Itzigsohn_.jpg",
+  "foto": "fotos//Foto Itzigsohn_.jpg",
   "ano": "1949",
   "provincia": "buenos-aires",
   "subtitulo": "Física, delegada gremial y tripera desde la infancia; desaparecida en 1977",
@@ -269,7 +269,7 @@
   {
     "id": "jauregui-juan-martin",
     "nombre": "Jauregui, Juan Martín",
-    "foto": "fotos\\17) Jauregui, Juan Martín.jpg",
+    "foto": "fotos//17) Jauregui, Juan Martín.jpg",
     "ano": "1933",
     "provincia": "buenos-aires",
 "subtitulo": "Obrero vial, militante peronista y tripero; asesinado tras resistir el asedio a su casa en 1975",
@@ -278,7 +278,7 @@
   {
     "id": "lara-perez-guillermo-antonio",
     "nombre": "Lara Pérez, Guillermo Antonio",
-    "foto": "fotos\\18) Lara Pérez, Guillermo Antonio.jpg",
+    "foto": "fotos//18) Lara Pérez, Guillermo Antonio.jpg",
     "ano": "1949",
     "provincia": "caba",
  "subtitulo": "Sociólogo en formación, fotógrafo y militante del PCML; asesinada en 1977",
@@ -296,7 +296,7 @@
   {
     "id": "logiurato-alvarez-haroldo-santos",
     "nombre": "Logiurato Álvarez, Haroldo Santos",
-    "foto": "fotos\\Foto Logiurato Haroldo.png",
+    "foto": "fotos//Foto Logiurato Haroldo.png",
     "ano": "1933",
     "provincia": "buenos-aires",
 "subtitulo": "Dirigente sindical, militante peronista y tripero; desaparecido en la masacre de Marcos Paz en 1977",
@@ -305,7 +305,7 @@
   {
     "id": "logiurato-alvarez-luis-maria",
     "nombre": "Logiurato Álvarez, Luis María",
-    "foto": "fotos\\Foto Logiurato Luis María_.jpg",
+    "foto": "fotos//Foto Logiurato Luis María_.jpg",
     "ano": "1938",
     "provincia": "buenos-aires",
 "subtitulo": "Comerciante, militante político y tripero apasionado; desaparecido en la masacre de Marcos Paz en 1977",
@@ -314,7 +314,7 @@
   {
     "id": "logiurato-diaz-fabian-haroldo",
     "nombre": "Logiurato Díaz, Fabián Haroldo",
-    "foto": "fotos\\Foto Logiurato Fabián_.jpg",
+    "foto": "fotos//Foto Logiurato Fabián_.jpg",
     "ano": "1960",
     "provincia": "buenos-aires",
 "subtitulo": "Estudiante, dibujante y tripero; desaparecido a los 16 años en la masacre de Marcos Paz en 1977",
@@ -323,7 +323,7 @@
   {
     "id": "lopez-muntaner-francisco-bartolome",
     "nombre": "López Muntaner, Francisco Bartolomé",
-    "foto": "fotos\\Foto Lopez Muntaner.jpg",
+    "foto": "fotos//Foto Lopez Muntaner.jpg",
     "ano": "1960",
     "provincia": "buenos-aires",
   "subtitulo": "Estudiante de Bellas Artes, militante de la UES e hincha de Gimnasia; desaparecido en la Noche de los Lápices en 1976",
@@ -332,7 +332,7 @@
   {
     "id": "loyola-gonzalez-de-paz-luisa-mabel",
     "nombre": "Loyola González de Paz, Luisa Mabel",
-    "foto": "fotos\\19) Loyola González de Paz, Luisa Mabel.jpg",
+    "foto": "fotos//19) Loyola González de Paz, Luisa Mabel.jpg",
     "ano": "1947",
     "provincia": "buenos-aires",
 "subtitulo": "Trabajadora, militante del PCML e hincha de Gimnasia; desaparecida en 1977",
@@ -341,7 +341,7 @@
   {
     "id": "matamoros-lopez-julio-alberto",
     "nombre": "Matamoros López, Julio Alberto",
-    "foto": "fotos\\20) Matamoros López, Julio Alberto.jpg",
+    "foto": "fotos//20) Matamoros López, Julio Alberto.jpg",
     "ano": "1956",
     "provincia": "buenos-aires",
   "subtitulo": "Estudiante universitario, militante del PST y socio de Gimnasia; secuestrado y asesinado en 1977",
@@ -350,7 +350,7 @@
   {
     "id": "mendiburu-elicabe-moler-daniel-eduardo",
     "nombre": "Mendiburu Elicabe Moler, Daniel Eduardo",
-    "foto": "fotos\\Foto Mendiburu.jpg",
+    "foto": "fotos//Foto Mendiburu.jpg",
     "ano": "1951",
     "provincia": "buenos-aires",
 "subtitulo": "Estudiante universitario, militante de Montoneros y socio de Gimnasia; secuestrado y asesinado en 1976",
@@ -359,7 +359,7 @@
   {
     "id": "mucciolo-scipioni-irene-nelida",
     "nombre": "Mucciolo Scipioni, Irene Nélida",
-    "foto": "fotos\\mucciolo.png",
+    "foto": "fotos//mucciolo.png",
     "ano": "1956",
     "provincia": "caba",
 "subtitulo": "Estudiante y militante; secuestrada en 1978 y socio honoraria de Gimnasia",
@@ -368,7 +368,7 @@
   {
     "id": "munitis-orione-luis",
     "nombre": "Munitis Orione, Luis",
-    "foto": "fotos\\21) Munitis, Luis Orione.jpg",
+    "foto": "fotos//21) Munitis, Luis Orione.jpg",
     "ano": "1945",
     "provincia": "buenos-aires",
   "subtitulo": "Estudiante, militante y socio honorario; secuestrado en 1977",
@@ -377,7 +377,7 @@
   {
     "id": "noriega-beltrame-mario-luis",
     "nombre": "Noriega Beltrame, Mario Luis",
-    "foto": "fotos\\Foto Noriega-.jpg",
+    "foto": "fotos//Foto Noriega-.jpg",
     "ano": "1955",
     "provincia": "santa-fe",
 "subtitulo": "Estudiante, militante y socio honorario; asesinado en 1975",
@@ -386,7 +386,7 @@
   {
     "id": "ogando-gibello-gustavo-ruben",
     "nombre": "Ogando Gibello, Gustavo Rubén",
-    "foto": "fotos\\Foto Ogando.jpg",
+    "foto": "fotos//Foto Ogando.jpg",
     "ano": "1953",
     "provincia": "buenos-aires",
 "subtitulo": "Estudiante, militante y socio honorario; desaparecido en 1977",
@@ -395,7 +395,7 @@
   {
     "id": "pascua-cruz-otilio-julio",
     "nombre": "Pascua Cruz, Otilio Julio",
-    "foto": "fotos\\22) Pascua Cruz, Otilio Julio.jpg",
+    "foto": "fotos//22) Pascua Cruz, Otilio Julio.jpg",
     "ano": "1951",
     "provincia": "buenos-aires",
 "subtitulo": "Estudiante, militante y socio honorario; víctima de la represión en 1977",
@@ -404,7 +404,7 @@
   {
     "id": "pereira-rossi-biscayart-eduardo-daniel",
     "nombre": "Pereira Rossi Biscayart, Eduardo Daniel",
-    "foto": "fotos\\22) Pereira Rossi Biscayart, Eduardo Daniel.jpeg",
+    "foto": "fotos//22) Pereira Rossi Biscayart, Eduardo Daniel.jpeg",
     "ano": "1950",
     "provincia": "buenos-aires",
 "subtitulo": "Militante montonero, estudiante y socio honorario; víctima del terrorismo de Estado",
@@ -412,8 +412,8 @@
   },
   {
     "id": "piovoso-mengarelli-antonio-enrique",
-    "nombre": " Piovoso Mengarelli, Antonio Enrique",
-    "foto": "fotos\\Foto Piovoso_.jpg",
+    "nombre": "Piovoso Mengarelli, Antonio Enrique",
+    "foto": "fotos//Foto Piovoso_.jpg",
     "ano": "1953",
     "provincia": "buenos-aires",
 "subtitulo": "Futbolista, estudiante y víctima del terrorismo de Estado",
@@ -422,7 +422,7 @@
   {
     "id": "racero-pereda-daniel-alberto",
     "nombre": "Racero Pereda, Daniel Alberto",
-    "foto": "fotos\\Foto Racero.webp",
+    "foto": "fotos//Foto Racero.webp",
     "ano": "1958",
     "provincia": "buenos-aires",
 "subtitulo": "Estudiante secundario, militante y víctima del terrorismo de Estado",
@@ -431,7 +431,7 @@
   {
     "id": "rave-rivas-ricardo-arturo",
     "nombre": "Rave Rivas, Ricardo Arturo",
-    "foto": "fotos\\Foto Rave.jpg",
+    "foto": "fotos//Foto Rave.jpg",
     "ano": "1956",
     "provincia": "buenos-aires",
 "subtitulo": "Estudiante, militante y víctima del terrorismo de Estado",
@@ -440,7 +440,7 @@
   {
     "id": "raverta-gorostiague-maria-ines",
     "nombre": "Raverta Gorostiague, María Inés",
-    "foto": "fotos\\Foto Raverta.jpg",
+    "foto": "fotos//Foto Raverta.jpg",
     "ano": "1956",
     "provincia": "buenos-aires",
 "subtitulo": "Militante, docente y víctima del terrorismo de Estado",
@@ -449,7 +449,7 @@
   {
     "id": "revoledo-mario-horacio",
     "nombre": "Revoledo, Mario Horacio",
-    "foto": "fotos\\24) Revoledo, Mario Horacio.jpeg",
+    "foto": "fotos//24) Revoledo, Mario Horacio.jpeg",
     "ano": "1950",
     "provincia": "buenos-aires",
 "subtitulo": "Militante sindical y víctima del terrorismo de Estado",
@@ -458,7 +458,7 @@
   {
     "id": "rivelli-branda-horacio-omar",
     "nombre": "Rivelli Branda, Horacio Omar",
-    "foto": "fotos\\25) Rivelli Branda, Horacio Omar.jpg",
+    "foto": "fotos//25) Rivelli Branda, Horacio Omar.jpg",
     "ano": "1954",
     "provincia": "buenos-aires",
 "subtitulo": "Militante estudiantil y víctima del terrorismo de Estado",
@@ -467,7 +467,7 @@
   {
     "id": "rivelli-armendariz-roberto-abel",
     "nombre": "Rivelli Armendariz, Roberto Abel",
-    "foto": "fotos\\26) Rivelli Armendariz, Roberto Abel.jpeg",
+    "foto": "fotos//26) Rivelli Armendariz, Roberto Abel.jpeg",
     "ano": "1951",
     "provincia": "buenos-aires",
 "subtitulo": "Estudiante universitario y militante del FAS, víctima del terrorismo de Estado",
@@ -476,7 +476,7 @@
   {
     "id": "rocamora-perilli-roberto-antonio",
     "nombre": "Rocamora Perilli, Roberto Antonio",
-    "foto": "fotos\\27) Rocamora Perilli, Roberto Antonio.jpg",
+    "foto": "fotos//27) Rocamora Perilli, Roberto Antonio.jpg",
     "ano": "1955",
     "provincia": "buenos-aires",
 "subtitulo": "Estudiante y militante de la OCPO, víctima de la represión de la CNU",
@@ -485,7 +485,7 @@
   {
     "id": "rodriguez-ceballos-justo-gregorio",
     "nombre": "Rodríguez Ceballos, Justo Gregorio",
-    "foto": "fotos\\28) Rodríguez Ceballos, Justo Gregorio.jpg",
+    "foto": "fotos//28) Rodríguez Ceballos, Justo Gregorio.jpg",
     "ano": "1952",
     "provincia": "san-luis",
 "subtitulo": "Hincha de Gimnasia y víctima de la represión en Barrio Savoia",
@@ -494,7 +494,7 @@
   {
     "id": "rusconi-lencina-enrique-oscar",
     "nombre": "Rusconi Lencina, Enrique Oscar",
-    "foto": "fotos\\29) Rusconi Lencina, Enrique Oscar.jpg",
+    "foto": "fotos//29) Rusconi Lencina, Enrique Oscar.jpg",
     "ano": "1946",
     "provincia": "buenos-aires",
  "subtitulo": "Hincha de Gimnasia y trabajador no docente víctima de la represión",
@@ -503,7 +503,7 @@
   {
     "id": "sanchez-santillan-miguel-benancio",
     "nombre": "Sánchez Santillán, Miguel Benancio",
-    "foto": "fotos\\Foto Sánchez opción 1.jpg",
+    "foto": "fotos//Foto Sánchez opción 1.jpg",
     "ano": "1952",
     "provincia": "tucuman",
 "subtitulo": "Atleta, poeta y militante, víctima del terrorismo de Estado",
@@ -512,7 +512,7 @@
   {
     "id": "scaccheri-butler-jose-alberto",
     "nombre": "Scaccheri Butler, José Alberto",
-    "foto": "fotos\\30) Scaccheri Butler, José Alberto.jpg",
+    "foto": "fotos//30) Scaccheri Butler, José Alberto.jpg",
     "ano": "1951",
     "provincia": "buenos-aires",
 "subtitulo": "Padre, militante y víctima del terrorismo de Estado",
@@ -521,7 +521,7 @@
   {
     "id": "tello-biscayart-pablo-daniel",
     "nombre": "Tello Biscayart, Pablo Daniel",
-    "foto": "fotos\\31) Tello Biscayart, Pablo Daniel.jpeg",
+    "foto": "fotos//31) Tello Biscayart, Pablo Daniel.jpeg",
     "ano": "1949",
     "provincia": "buenos-aires",
 "subtitulo": "Arquitecto, militante y trabajador desaparecido",
@@ -530,7 +530,7 @@
   {
     "id": "tello-biscayart-rafael-arnaldo",
     "nombre": "Tello Biscayart, Rafael Arnaldo",
-    "foto": "fotos\\32) Tello Biscayart, Rafael Arnaldo.jpg",
+    "foto": "fotos//32) Tello Biscayart, Rafael Arnaldo.jpg",
     "ano": "1952",
     "provincia": "buenos-aires",
 "subtitulo": "Estudiante, militante y trabajador desaparecido",
@@ -539,7 +539,7 @@
   {
     "id": "tierno-franco-patricio-blas",
     "nombre": "Tierno Franco, Patricio Blas",
-    "foto": "fotos\\33) Tierno Franco, Patricio Blas.jpg",
+    "foto": "fotos//33) Tierno Franco, Patricio Blas.jpg",
     "ano": "1952",
     "provincia": "buenos-aires",
 "subtitulo": "Estudiante, militante y víctima de la dictadura",
@@ -548,7 +548,7 @@
   {
     "id": "torres-ferrer-millan-luis-eduardo",
     "nombre": "Torres Ferrer Millán, Luis Eduardo",
-    "foto": "fotos\\Foto Torres Ferrer.jpg",
+    "foto": "fotos//Foto Torres Ferrer.jpg",
     "ano": "1945",
     "provincia": "buenos-aires",
 "subtitulo": "Militante y trabajador, víctima del terrorismo de Estado",
@@ -557,7 +557,7 @@
   {
     "id": "zuppa-rapacini-nestor-oscar",
     "nombre": "Zuppa Rapacini, Néstor Oscar",
-    "foto": "fotos\\34) Zuppa Rapacini, Néstor Oscar.jpg",
+    "foto": "fotos//34) Zuppa Rapacini, Néstor Oscar.jpg",
     "ano": "1944",
     "provincia": "buenos-aires",
 "subtitulo": "Estudiante, militante y trabajador, víctima del terrorismo de Estado",

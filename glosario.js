@@ -1,4 +1,3 @@
-// glosario.js
 const glosario = {
   "AAA": "Alianza Anticomunista Argentina",
   "ACNUR": "Alto Comisionado de las Naciones Unidas para los Refugiados",
@@ -63,33 +62,36 @@ const glosario = {
 
 function aplicarGlosario() {
     const body = document.body;
+    let identificadorTooltip = 0;
     const clavesGlosario = Object.keys(glosario)
         .sort((a, b) => b.length - a.length)
         .map(clave => clave.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
     const regexGlosario = new RegExp(`\\b(${clavesGlosario.join('|')})\\b`, 'g');
 
+    function crearExplicacion(sigla) {
+        const tooltipId = `sigla-explicacion-${identificadorTooltip++}`;
+        return `<button class="sigla-tooltip" type="button" aria-controls="${tooltipId}" aria-describedby="${tooltipId}" aria-expanded="false"><abbr>${sigla}</abbr><span class="tooltiptext" id="${tooltipId}" role="tooltip" hidden>${glosario[sigla]}</span></button>`;
+    }
+
     function recorrerNodo(nodo) {
-        if (nodo.nodeType === 3) { // Nodo de texto
-            if (nodo.parentElement && nodo.parentElement.closest('.tooltip, .tooltiptext, script, style')) {
+        if (nodo.nodeType === 3) {
+            if (nodo.parentElement && nodo.parentElement.closest('a, button, abbr, .tooltiptext, script, style')) {
                 return;
             }
 
-            let texto = nodo.nodeValue;
-
-            // Reemplazar siglas del glosario en una sola pasada.
-            texto = texto.replace(regexGlosario, (sigla) => {
-                return `<span class="tooltip">${sigla}<span class="tooltiptext">${glosario[sigla]}</span></span>`;
-            });
-
-            // Reemplazar la frase especial "Gimnasia ¡Presente, siempre!"
-            const fraseEspecial = "Gimnasia ¡Presente, siempre!";
-            const regexFrase = new RegExp(fraseEspecial, "g");
-            texto = texto.replace(regexFrase, `<span class="tooltip">${fraseEspecial}</span>`);
-
-            if (texto !== nodo.nodeValue) {
-                const wrapper = document.createElement('span');
-                wrapper.innerHTML = texto;
-                nodo.replaceWith(wrapper);
+            const coincidencias = [...nodo.nodeValue.matchAll(regexGlosario)];
+            if (coincidencias.length) {
+                const fragmento = document.createDocumentFragment();
+                let inicio = 0;
+                coincidencias.forEach(coincidencia => {
+                    fragmento.append(nodo.ownerDocument.createTextNode(nodo.nodeValue.slice(inicio, coincidencia.index)));
+                    const plantilla = document.createElement('template');
+                    plantilla.innerHTML = crearExplicacion(coincidencia[0]);
+                    fragmento.append(plantilla.content);
+                    inicio = coincidencia.index + coincidencia[0].length;
+                });
+                fragmento.append(nodo.ownerDocument.createTextNode(nodo.nodeValue.slice(inicio)));
+                nodo.replaceWith(fragmento);
             }
         } else {
             nodo.childNodes.forEach(nodoHijo => recorrerNodo(nodoHijo));
@@ -97,4 +99,42 @@ function aplicarGlosario() {
     }
 
     recorrerNodo(body);
+
+    body.addEventListener('click', event => {
+        const sigla = event.target.closest('.sigla-tooltip');
+        if (!sigla) {
+            body.querySelectorAll('.sigla-tooltip[aria-expanded="true"]').forEach(cerrarExplicacion);
+            return;
+        }
+
+        const estabaAbierta = sigla.getAttribute('aria-expanded') === 'true';
+        body.querySelectorAll('.sigla-tooltip[aria-expanded="true"]').forEach(cerrarExplicacion);
+        if (!estabaAbierta) abrirExplicacion(sigla);
+    });
+
+    body.addEventListener('keydown', event => {
+        const sigla = event.target.closest('.sigla-tooltip');
+        if (!sigla) return;
+
+        if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            if (sigla.getAttribute('aria-expanded') === 'true') {
+                cerrarExplicacion(sigla);
+            } else {
+                abrirExplicacion(sigla);
+            }
+        } else if (event.key === 'Escape' && sigla.getAttribute('aria-expanded') === 'true') {
+            cerrarExplicacion(sigla);
+        }
+    });
+}
+
+function abrirExplicacion(sigla) {
+    sigla.setAttribute('aria-expanded', 'true');
+    sigla.querySelector('.tooltiptext').hidden = false;
+}
+
+function cerrarExplicacion(sigla) {
+    sigla.setAttribute('aria-expanded', 'false');
+    sigla.querySelector('.tooltiptext').hidden = true;
 }
