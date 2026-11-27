@@ -155,9 +155,11 @@
         <nav class="navbar" id="primary-navigation" aria-label="Navegación principal">
             <ul>
                 <li><a href="index.html">Inicio</a></li>
-                <li><a href="biografias.html">Biografías</a></li>
-                <li><a href="notas.html">Malvinas</a></li>
                 <li><a href="nosotros.html">¿Quiénes somos?</a></li>
+                <li><a href="biografias.html" aria-current="true">Biografías</a></li>
+                <li><a href="notas.html">Malvinas</a></li>
+                <li><a href="notas-web.html">Notas</a></li>
+                <li><a href="colaboradores.html">Colaboradores</a></li>
             </ul>
         </nav>
     </div>
@@ -230,6 +232,85 @@ function construirLinkNavegacion(persona, etiqueta) {
     }
 
     return `<a class="bio-nav-link" href="${urlDetalle(persona)}" aria-label="${etiqueta}: ${escaparHTML(persona.nombre)}">${etiqueta}<span class="bio-nav-name">${escaparHTML(persona.nombre)}</span></a>`;
+}
+
+function activarCompartirBiografia(persona, url) {
+    const dialogo = document.getElementById('bio-share-dialog');
+    const estado = dialogo.querySelector('[role="status"]');
+    const campo = dialogo.querySelector('input');
+    const copiar = dialogo.querySelector('[data-copy-share]');
+    const instagram = dialogo.querySelector('[data-instagram-share]');
+    const accesoInstagram = dialogo.querySelector('[data-instagram-inbox]');
+    let botonActivador;
+    const mensaje = `Conocé la historia de ${persona.nombre} en Memoria Tripera, un proyecto de reconstrucción de la memoria colectiva del Club de Gimnasia y Esgrima La Plata.`;
+    const contenido = `${mensaje}\n\n${url}`;
+    const datos = { title: `${persona.nombre} | Memoria Tripera`, text: mensaje, url };
+    const destinos = {
+        whatsapp: `https://wa.me/?text=${encodeURIComponent(contenido)}`,
+        facebook: `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`,
+        telegram: `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(mensaje)}`,
+        x: `https://twitter.com/intent/tweet?url=${encodeURIComponent(url)}&text=${encodeURIComponent(mensaje)}`,
+        linkedin: `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`,
+        correo: `mailto:?subject=${encodeURIComponent(datos.title)}&body=${encodeURIComponent(contenido)}`
+    };
+
+    for (const [servicio, enlace] of Object.entries(destinos)) {
+        dialogo.querySelector(`[data-share-to="${servicio}"]`).href = enlace;
+    }
+
+    document.querySelectorAll('[data-share-biografia]').forEach(boton => {
+        boton.addEventListener('click', async () => {
+            if (navigator.share) {
+                try {
+                    await navigator.share(datos);
+                    return;
+                } catch (error) {
+                    if (error.name === 'AbortError') return;
+                }
+            }
+            campo.hidden = true;
+            accesoInstagram.hidden = true;
+            estado.textContent = '';
+            if (!dialogo.open) {
+                botonActivador = boton;
+                dialogo.showModal();
+            }
+        });
+    });
+
+    async function copiarEnlace(boton) {
+        const paraInstagram = boton === instagram;
+        accesoInstagram.hidden = !paraInstagram;
+        const confirmacion = paraInstagram ? 'Enlace copiado. Pegalo en un mensaje de Instagram.' : 'Enlace copiado.';
+        try {
+            await navigator.clipboard.writeText(url);
+            campo.hidden = true;
+            estado.textContent = confirmacion;
+        } catch {
+            campo.value = url;
+            campo.hidden = false;
+            campo.focus();
+            campo.select();
+            if (document.execCommand('copy')) {
+                boton.focus();
+                campo.hidden = true;
+                estado.textContent = confirmacion;
+            } else {
+                estado.textContent = 'Copiá el enlace seleccionado.';
+            }
+        }
+    }
+    copiar.addEventListener('click', () => copiarEnlace(copiar));
+    instagram.addEventListener('click', () => copiarEnlace(instagram));
+
+    dialogo.addEventListener('click', event => {
+        if (event.target === dialogo) dialogo.close();
+    });
+    dialogo.addEventListener('cancel', event => {
+        event.preventDefault();
+        dialogo.close();
+    });
+    dialogo.addEventListener('close', () => botonActivador?.focus({ preventScroll: true }));
 }
 
 const videosPorId = {
@@ -622,7 +703,10 @@ Promise.all([
     document.querySelector('meta[name="description"]').content = descripcion;
     document.querySelector('meta[property="og:title"]').content = document.title;
     document.querySelector('meta[property="og:description"]').content = descripcion;
-    document.querySelector('meta[property="og:url"]').content = window.location.href;
+    const metaUrl = document.querySelector('meta[property="og:url"]');
+    const urlPublica = new URL(metaUrl.content);
+    urlPublica.searchParams.set('id', p.id);
+    metaUrl.content = urlPublica.href;
     document.querySelector('meta[property="og:image"]').content =
       new URL(fotoGrande, window.location.href).href;
 
@@ -639,9 +723,43 @@ Promise.all([
         </div>
         <div id="bio-texto">${construirTextoConFotos(p.texto, fotosAdicionales)}</div>
                 ${videoHtml}
+        <section class="bio-share-editorial" aria-labelledby="bio-share-heading">
+          <h2 id="bio-share-heading">La memoria se construye colectivamente.</h2>
+          <p>Compartí esta historia para que siga llegando a más personas.</p>
+          <button class="boton-contacto" type="button" data-share-biografia>Compartir esta historia</button>
+        </section>
             ${navHtml}
       </div>
+      <button class="bio-share-floating" type="button" data-share-biografia aria-label="Compartir esta historia">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+          <path d="m8.7 10.5 6.6-3.8m-6.6 6.8 6.6 3.8"/>
+          <circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/>
+        </svg>
+      </button>
+      <dialog class="bio-share-dialog" id="bio-share-dialog" aria-labelledby="bio-share-dialog-title">
+        <div class="bio-share-panel">
+          <h2 id="bio-share-dialog-title">Compartir esta historia</h2>
+          <ul class="bio-share-options">
+            <li><a data-share-to="whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+            <li><button type="button" data-instagram-share>Instagram</button></li>
+            <li><a data-share-to="facebook" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+            <li><a data-share-to="telegram" target="_blank" rel="noopener noreferrer">Telegram</a></li>
+            <li><a data-share-to="x" target="_blank" rel="noopener noreferrer">X (Twitter)</a></li>
+            <li><a data-share-to="linkedin" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a data-share-to="correo">Correo electrónico</a></li>
+            <li><button type="button" data-copy-share>Copiar enlace</button></li>
+          </ul>
+          <input type="url" aria-label="Enlace de la biografía" readonly hidden>
+          <p class="bio-share-status" role="status"></p>
+          <div data-instagram-inbox hidden>
+            <a href="https://www.instagram.com/direct/inbox/" target="_blank" rel="noopener noreferrer">Abrir mensajes de Instagram</a>
+          </div>
+          <form method="dialog"><button type="submit" autofocus>Cerrar</button></form>
+        </div>
+      </dialog>
     `;
+
+    activarCompartirBiografia(p, urlPublica.href);
 
     const fotoBio = document.querySelector('.bio-image-trigger');
     const abrirFoto = () => {

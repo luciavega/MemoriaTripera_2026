@@ -1,16 +1,17 @@
 let personas = [];
 let filtros = {
   persona: '',
-  nacimiento: '',
-  ano: '',
-  primarios: '',
-  secundarios: '',
-  superiores: '',
-  militancia: '',
-  deporte: '',
-  instituciones: '',
-  ccdd: '',
-  victima: ''
+  nacimiento: [],
+  ano: [],
+  primarios: [],
+  secundarios: [],
+  superiores: [],
+  militancia: [],
+  deporte: [],
+  instituciones: [],
+  ccdd: [],
+  victima: [],
+  genero: []
 };
 
 const mapProvincias = {
@@ -59,7 +60,7 @@ function normalizarTextoFiltro(valor) {
   return (valor || '')
     .toString()
     .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[̀-ͯ]/g, '')
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, ' ')
     .trim()
@@ -115,18 +116,38 @@ function normalizarCategoriaVictima(valor) {
   return categorias[categoria] || categoria;
 }
 
+function extraerGenero(valor) {
+  const texto = normalizarTextoFiltro(valor);
+  if (texto.includes('detenida') || texto.includes('asesinada') || texto.includes('desaparecida')) {
+    return 'femenino';
+  }
+  if (texto.includes('detenido') || texto.includes('asesinado') || texto.includes('desaparecido')) {
+    return 'masculino';
+  }
+  return '';
+}
+
 function compararEnEspanol(a, b) {
   return collatorEspanol.compare(a.trim(), b.trim());
 }
 
-function coincideArray(persona, campo, valorFiltro) {
-  const valores = Array.isArray(persona[campo]) ? persona[campo] : [];
-  const buscado = normalizarTextoFiltro(valorFiltro);
-  return valores.some(valor => normalizarTextoFiltro(valor) === buscado);
+function coincideArray(persona, campo, valoresFiltro) {
+  if (!valoresFiltro.length) return true;
+  const valoresPersona = Array.isArray(persona[campo]) ? persona[campo] : [];
+  const normalizadosPersona = new Set(valoresPersona.map(v => normalizarTextoFiltro(v)));
+  return valoresFiltro.some(v => normalizadosPersona.has(normalizarTextoFiltro(v)));
 }
 
-function coincideVictima(persona, valorFiltro) {
-  return normalizarCategoriaVictima(persona.tipo_victima) === normalizarCategoriaVictima(valorFiltro);
+function coincideVictima(persona, valoresFiltro) {
+  if (!valoresFiltro.length) return true;
+  const categoriaPersona = normalizarCategoriaVictima(persona.tipo_victima);
+  return valoresFiltro.some(v => normalizarCategoriaVictima(v) === categoriaPersona);
+}
+
+function coincideGenero(persona, valoresFiltro) {
+  if (!valoresFiltro.length) return true;
+  const generoPersona = extraerGenero(persona.tipo_victima);
+  return valoresFiltro.some(v => v === generoPersona);
 }
 
 if (grid) {
@@ -186,17 +207,18 @@ function crearOpcionesDeArray(metadatos, campo) {
   });
   return Array.from(etiquetas, ([key, label]) => ({
     value: label,
-    label: `${label} (${conteos.get(key) || 0})`
+    label: label,
+    count: conteos.get(key) || 0
   }));
 }
 
 function inicializarFiltros(explicitData = [], personasConDatos = []) {
   const metadatos = Array.isArray(explicitData) ? explicitData : [];
-  poblarSelect('filtro-persona', personasConDatos.map(persona => ({
-    value: persona.id,
-    label: `${persona.nombre.trim()} (1)`
-  })), 'persona');
 
+  // Persona select (single select, no counter)
+  poblarSelectPersona(personasConDatos);
+
+  // Nacimiento (lugar de nacimiento con provincia)
   const localidadesPorProvincia = new Map();
   metadatos.forEach(item => {
     const provincia = typeof item.provincia === 'string' ? item.provincia.trim() : '';
@@ -221,22 +243,26 @@ function inicializarFiltros(explicitData = [], personasConDatos = []) {
       ).length;
       lugares.push({
         ...localidad,
-        label: `${localidad.label} (${count})`,
+        count,
         group: mapProvincias[provincia]
       });
     });
   });
-  poblarSelect('filtro-nacimiento', lugares, 'nacimiento');
+  poblarMultiselect('filtro-nacimiento', lugares, 'nacimiento');
 
+  // Año de nacimiento
   const conteosAno = new Map();
   metadatos.forEach(item => {
     if (item.ano) conteosAno.set(item.ano, (conteosAno.get(item.ano) || 0) + 1);
   });
-  poblarSelect('filtro-ano', Array.from(conteosAno, ([ano, count]) => ({
+  const anos = Array.from(conteosAno, ([ano, count]) => ({
     value: ano,
-    label: `${ano} (${count})`
-  })), 'ano', (a, b) => Number(a.value) - Number(b.value));
+    label: ano,
+    count
+  }));
+  poblarMultiselect('filtro-ano', anos, 'ano', (a, b) => Number(a.value) - Number(b.value));
 
+  // Campos array
   const campos = [
     ['filtro-primarios', 'primarios'],
     ['filtro-secundarios', 'secundarios'],
@@ -246,11 +272,12 @@ function inicializarFiltros(explicitData = [], personasConDatos = []) {
     ['filtro-instituciones', 'instituciones'],
     ['filtro-ccdd', 'ccdd']
   ];
-  campos.forEach(([selectId, campo]) => {
+  campos.forEach(([multiselectId, campo]) => {
     const opciones = crearOpcionesDeArray(metadatos, campo);
-    poblarSelect(selectId, opciones, campo);
+    poblarMultiselect(multiselectId, opciones, campo);
   });
 
+  // Condición de víctima
   const etiquetasVictima = {
     asesinado: 'Asesinado/a',
     desaparecido: 'Desaparecido/a',
@@ -268,72 +295,346 @@ function inicializarFiltros(explicitData = [], personasConDatos = []) {
     const categoria = normalizarCategoriaVictima(item.tipo_victima);
     conteosVictima.set(categoria, (conteosVictima.get(categoria) || 0) + 1);
   });
-  poblarSelect('filtro-victima', Array.from(victimas, ([value, label]) => ({
+  const victimasOpciones = Array.from(victimas, ([value, label]) => ({
     value,
-    label: `${label} (${conteosVictima.get(value) || 0})`
-  })), 'victima');
+    label,
+    count: conteosVictima.get(value) || 0
+  }));
+  poblarMultiselect('filtro-victima', victimasOpciones, 'victima');
+
+  // Género
+  const conteosGenero = new Map();
+  metadatos.forEach(item => {
+    if (!item.tipo_victima) return;
+    const genero = extraerGenero(item.tipo_victima);
+    if (genero) {
+      conteosGenero.set(genero, (conteosGenero.get(genero) || 0) + 1);
+    }
+  });
+  const generosOpciones = Array.from(conteosGenero, ([value, count]) => ({
+    value,
+    label: value === 'femenino' ? 'Femenino' : 'Masculino',
+    count
+  }));
+  poblarMultiselect('filtro-genero', generosOpciones, 'genero');
 }
 
-function poblarSelect(selectId, opciones, filterKey, comparador = null) {
-  const select = document.getElementById(selectId);
+function poblarSelectPersona(personasConDatos) {
+  const select = document.getElementById('filtro-persona');
   if (!select) return;
-  const listaOpciones = opciones
-    .filter(opcion => opcion.value && opcion.label.trim());
-  if (comparador || !listaOpciones.some(opcion => opcion.group)) {
-    listaOpciones.sort(comparador || ((a, b) =>
-      compararEnEspanol(
-        a.label.replace(/\s+\(\d+\)$/, ''),
-        b.label.replace(/\s+\(\d+\)$/, '')
-      )
-    ));
-  }
+
+  const opciones = personasConDatos
+    .map(persona => ({
+      value: persona.id,
+      label: persona.nombre.trim()
+    }))
+    .sort((a, b) => compararEnEspanol(a.label, b.label));
+
   const placeholder = select.options[0];
   select.replaceChildren(placeholder);
-  const grupos = new Map();
-  listaOpciones.forEach(opcion => {
+  opciones.forEach(opcion => {
     const option = document.createElement('option');
     option.value = opcion.value;
     option.textContent = opcion.label;
+    select.appendChild(option);
+  });
+
+  select.dataset.filterKey = 'persona';
+  select.disabled = opciones.length === 0;
+  if (select.disabled) placeholder.textContent = 'Sin datos';
+
+  select.addEventListener('change', () => {
+    filtros.persona = select.value;
+    aplicarFiltros();
+  });
+}
+
+function poblarMultiselect(multiselectId, opciones, filterKey, comparador = null) {
+  const multiselect = document.getElementById(multiselectId);
+  if (!multiselect) return;
+
+  const trigger = multiselect.querySelector('.multiselect-trigger');
+  const panel = multiselect.querySelector('.multiselect-panel');
+  const optionsList = multiselect.querySelector('.multiselect-options');
+  const placeholder = multiselect.querySelector('.multiselect-placeholder');
+  const searchInput = multiselect.querySelector('.multiselect-search input');
+
+  // Sort options
+  const listaOpciones = opciones
+    .filter(opcion => opcion.value && opcion.label.trim());
+
+  if (comparador || !listaOpciones.some(opcion => opcion.group)) {
+    listaOpciones.sort(comparador || ((a, b) =>
+      compararEnEspanol(a.label, b.label)
+    ));
+  }
+
+  // Render options
+  optionsList.innerHTML = '';
+  const grupos = new Map();
+  listaOpciones.forEach(opcion => {
+    const li = document.createElement('li');
+    li.className = 'multiselect-option';
+    li.dataset.value = opcion.value;
+    li.dataset.filterKey = filterKey;
+
+    const checkbox = document.createElement('input');
+    checkbox.type = 'checkbox';
+    checkbox.value = opcion.value;
+    checkbox.id = `${filterKey}-${opcion.value.replace(/[^a-z0-9]/gi, '-')}`;
+
+    const label = document.createElement('label');
+    label.htmlFor = checkbox.id;
+    label.textContent = opcion.label;
+
+    li.appendChild(checkbox);
+    li.appendChild(label);
+
     if (opcion.group) {
       if (!grupos.has(opcion.group)) {
-        const grupo = document.createElement('optgroup');
-        grupo.label = opcion.group;
+        const grupo = document.createElement('ul');
+        grupo.className = 'multiselect-optgroup';
+        const grupoLabel = document.createElement('li');
+        grupoLabel.className = 'multiselect-optgroup-label';
+        grupoLabel.textContent = opcion.group;
+        grupo.appendChild(grupoLabel);
         grupos.set(opcion.group, grupo);
-        select.appendChild(grupo);
+        optionsList.appendChild(grupo);
       }
-      grupos.get(opcion.group).appendChild(option);
+      grupos.get(opcion.group).appendChild(li);
     } else {
-      select.appendChild(option);
+      optionsList.appendChild(li);
     }
   });
 
-  select.dataset.filterKey = filterKey;
-  select.disabled = listaOpciones.length === 0;
-  if (select.disabled) placeholder.textContent = 'Sin datos estructurados';
+  multiselect.dataset.filterKey = filterKey;
+  trigger.disabled = listaOpciones.length === 0;
+  if (trigger.disabled) placeholder.textContent = 'Sin datos';
 
-  select.addEventListener('change', () => {
-    filtros[filterKey] = select.value;
-    aplicarFiltros();
+  // Event listeners
+  let isOpen = false;
+
+  function openPanel() {
+    if (trigger.disabled) return;
+    isOpen = true;
+    trigger.setAttribute('aria-expanded', 'true');
+    panel.hidden = false;
+    searchInput.focus();
+
+    // Prevent body scroll on mobile
+    if (window.innerWidth <= 900) {
+      document.body.style.overflow = 'hidden';
+      // Add a close button for mobile if it doesn't exist
+      if (!panel.querySelector('.multiselect-close')) {
+        const closeBtn = document.createElement('button');
+        closeBtn.className = 'multiselect-close';
+        closeBtn.type = 'button';
+        closeBtn.innerHTML = 'Listo';
+        closeBtn.addEventListener('click', closePanel);
+        panel.insertBefore(closeBtn, panel.firstChild);
+      }
+    }
+  }
+
+  function closePanel() {
+    isOpen = false;
+    trigger.setAttribute('aria-expanded', 'false');
+    panel.hidden = true;
+    searchInput.value = '';
+    filterOptions('');
+
+    // Restore body scroll
+    document.body.style.overflow = '';
+  }
+
+  trigger.addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (isOpen) closePanel();
+    else openPanel();
   });
+
+  // Close on outside click
+  document.addEventListener('click', (e) => {
+    if (isOpen && !multiselect.contains(e.target)) {
+      closePanel();
+    }
+  });
+
+  // Keyboard navigation
+  trigger.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      if (isOpen) closePanel();
+      else openPanel();
+    } else if (e.key === 'Escape') {
+      closePanel();
+    }
+  });
+
+  panel.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      closePanel();
+      trigger.focus();
+    }
+  });
+
+  // Search filter
+  function filterOptions(query) {
+    const normalizedQuery = normalizarTextoFiltro(query);
+    optionsList.querySelectorAll('.multiselect-option, .multiselect-optgroup').forEach(el => {
+      if (el.classList.contains('multiselect-optgroup-label')) return;
+      if (el.classList.contains('multiselect-optgroup')) {
+        const hasVisible = Array.from(el.querySelectorAll('.multiselect-option'))
+          .some(opt => opt.style.display !== 'none');
+        el.style.display = hasVisible ? '' : 'none';
+        return;
+      }
+      const label = el.querySelector('label');
+      const text = normalizarTextoFiltro(label.textContent);
+      const match = !normalizedQuery || text.includes(normalizedQuery);
+      el.style.display = match ? '' : 'none';
+    });
+  }
+
+  searchInput.addEventListener('input', (e) => {
+    filterOptions(e.target.value);
+  });
+
+  // Checkbox changes
+  optionsList.addEventListener('change', (e) => {
+    if (e.target.type === 'checkbox') {
+      const li = e.target.closest('.multiselect-option');
+      const value = li.dataset.value;
+      const selected = e.target.checked;
+
+      li.dataset.selected = selected;
+
+      if (selected) {
+        if (!filtros[filterKey].includes(value)) {
+          filtros[filterKey].push(value);
+        }
+      } else {
+        filtros[filterKey] = filtros[filterKey].filter(v => v !== value);
+      }
+
+      updateTriggerDisplay(multiselect, filterKey);
+      aplicarFiltros();
+    }
+  });
+
+  // Initialize trigger display
+  updateTriggerDisplay(multiselect, filterKey);
+}
+
+function updateTriggerDisplay(multiselect, filterKey) {
+  const trigger = multiselect.querySelector('.multiselect-trigger');
+  const placeholder = multiselect.querySelector('.multiselect-placeholder');
+  const countEl = trigger.querySelector('.multiselect-count');
+
+  const selectedValues = filtros[filterKey] || [];
+  const count = selectedValues.length;
+
+  // Remove existing count badge (legacy)
+  if (countEl) countEl.remove();
+
+  if (count === 0) {
+    placeholder.textContent = '-- Todos --';
+    placeholder.style.display = 'inline';
+  } else {
+    placeholder.textContent = '';
+    placeholder.style.display = 'none';
+  }
+
+  // Add/update tags
+  let tagsContainer = trigger.querySelector('.multiselect-tags');
+  if (!tagsContainer) {
+    tagsContainer = document.createElement('div');
+    tagsContainer.className = 'multiselect-tags';
+    trigger.insertBefore(tagsContainer, trigger.querySelector('.multiselect-trigger-content'));
+  }
+  tagsContainer.innerHTML = '';
+
+  const optionsList = multiselect.querySelector('.multiselect-options');
+  selectedValues.forEach(value => {
+    const option = optionsList.querySelector(`[data-value="${CSS.escape(value)}"]`);
+    if (option) {
+      const label = option.querySelector('label').textContent;
+      const tag = document.createElement('span');
+      tag.className = 'multiselect-tag';
+      tag.innerHTML = `${escapeHtml(label)} <button type="button" aria-label="Quitar ${escapeHtml(label)}" tabindex="-1"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>`;
+
+      // Use event delegation on tagsContainer for reliable removal
+      tag.querySelector('button').addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        const checkbox = option.querySelector('input[type="checkbox"]');
+        if (checkbox && checkbox.checked) {
+          checkbox.checked = false;
+          checkbox.dispatchEvent(new Event('change', { bubbles: true }));
+        }
+      });
+
+      tagsContainer.appendChild(tag);
+    }
+  });
+}
+
+function escapeHtml(text) {
+  const div = document.createElement('div');
+  div.textContent = text;
+  return div.innerHTML;
 }
 
 function serializarFiltros() {
   const parametros = new URLSearchParams();
   Object.entries(filtros).forEach(([key, value]) => {
-    if (value) parametros.set(key, value);
+    if (Array.isArray(value)) {
+      if (value.length > 0) {
+        value.forEach(v => parametros.append(key, v));
+      }
+    } else if (value) {
+      parametros.set(key, value);
+    }
   });
   return parametros.toString();
 }
 
 function restaurarFiltrosDesdeUrl() {
   const parametros = new URLSearchParams(window.location.search);
-  Object.keys(filtros).forEach(key => {
+
+  // Restore single-value filters
+  ['persona'].forEach(key => {
     const valor = parametros.get(key);
-    if (valor === null) return;
-    const select = document.querySelector(`[data-filter-key="${key}"]`);
-    if (select && Array.from(select.options).some(option => option.value === valor)) {
-      filtros[key] = valor;
-      select.value = valor;
+    if (valor !== null) {
+      const select = document.querySelector(`[data-filter-key="${key}"]`);
+      if (select && Array.from(select.options).some(option => option.value === valor)) {
+        filtros[key] = valor;
+        select.value = valor;
+      }
+    }
+  });
+
+  // Restore multiselect filters
+  const multiselectKeys = ['nacimiento', 'ano', 'primarios', 'secundarios', 'superiores', 'militancia', 'deporte', 'instituciones', 'ccdd', 'victima', 'genero'];
+  multiselectKeys.forEach(key => {
+    const valores = parametros.getAll(key);
+    if (valores.length > 0) {
+      const multiselect = document.getElementById(`filtro-${key}`);
+      if (multiselect) {
+        const optionsList = multiselect.querySelector('.multiselect-options');
+        valores.forEach(valor => {
+          const option = optionsList.querySelector(`[data-value="${CSS.escape(valor)}"]`);
+          if (option) {
+            const checkbox = option.querySelector('input[type="checkbox"]');
+            checkbox.checked = true;
+            option.dataset.selected = 'true';
+            if (!filtros[key].includes(valor)) {
+              filtros[key].push(valor);
+            }
+          }
+        });
+        updateTriggerDisplay(multiselect, key);
+      }
     }
   });
 }
@@ -390,55 +691,57 @@ function aplicarFiltros() {
     resultado = resultado.filter(persona => persona.id === filtros.persona);
   }
 
-  if (filtros.nacimiento) {
-    let lugarSeleccionado;
-    try {
-      lugarSeleccionado = JSON.parse(filtros.nacimiento);
-    } catch (error) {
-      console.error('No se pudo interpretar el lugar de nacimiento seleccionado:', error);
-      lugarSeleccionado = null;
-    }
-    resultado = resultado.filter(persona =>
-      lugarSeleccionado &&
-      persona.provincia.trim() === lugarSeleccionado[0] &&
-      persona.nacimiento.trim() === lugarSeleccionado[1]
-    );
+  if (filtros.nacimiento.length > 0) {
+    resultado = resultado.filter(persona => {
+      return filtros.nacimiento.some(lugar => {
+        try {
+          const [provincia, nacimiento] = JSON.parse(lugar);
+          return persona.provincia.trim() === provincia && persona.nacimiento.trim() === nacimiento;
+        } catch (error) {
+          return false;
+        }
+      });
+    });
   }
 
-  if (filtros.ano) {
-    resultado = resultado.filter(persona => persona.ano === filtros.ano);
+  if (filtros.ano.length > 0) {
+    resultado = resultado.filter(persona => filtros.ano.includes(persona.ano));
   }
 
-  if (filtros.primarios) {
+  if (filtros.primarios.length > 0) {
     resultado = resultado.filter(p => coincideArray(p, 'primarios', filtros.primarios));
   }
 
-  if (filtros.secundarios) {
+  if (filtros.secundarios.length > 0) {
     resultado = resultado.filter(p => coincideArray(p, 'secundarios', filtros.secundarios));
   }
 
-  if (filtros.superiores) {
+  if (filtros.superiores.length > 0) {
     resultado = resultado.filter(p => coincideArray(p, 'superiores', filtros.superiores));
   }
 
-  if (filtros.militancia) {
+  if (filtros.militancia.length > 0) {
     resultado = resultado.filter(p => coincideArray(p, 'militancia', filtros.militancia));
   }
 
-  if (filtros.deporte) {
+  if (filtros.deporte.length > 0) {
     resultado = resultado.filter(p => coincideArray(p, 'deporte', filtros.deporte));
   }
 
-  if (filtros.instituciones) {
+  if (filtros.instituciones.length > 0) {
     resultado = resultado.filter(p => coincideArray(p, 'instituciones', filtros.instituciones));
   }
 
-  if (filtros.ccdd) {
+  if (filtros.ccdd.length > 0) {
     resultado = resultado.filter(p => coincideArray(p, 'ccdd', filtros.ccdd));
   }
 
-  if (filtros.victima) {
+  if (filtros.victima.length > 0) {
     resultado = resultado.filter(p => coincideVictima(p, filtros.victima));
+  }
+
+  if (filtros.genero.length > 0) {
+    resultado = resultado.filter(p => coincideGenero(p, filtros.genero));
   }
 
   render(resultado);
@@ -448,19 +751,34 @@ function aplicarFiltros() {
 botonReset.addEventListener('click', () => {
   filtros = {
     persona: '',
-    nacimiento: '',
-    ano: '',
-    primarios: '',
-    secundarios: '',
-    superiores: '',
-    militancia: '',
-    deporte: '',
-    instituciones: '',
-    ccdd: '',
-    victima: ''
+    nacimiento: [],
+    ano: [],
+    primarios: [],
+    secundarios: [],
+    superiores: [],
+    militancia: [],
+    deporte: [],
+    instituciones: [],
+    ccdd: [],
+    victima: [],
+    genero: []
   };
-  document.querySelectorAll('.sidebar select').forEach(select => {
-    select.value = '';
+
+  // Reset persona select
+  const selectPersona = document.getElementById('filtro-persona');
+  if (selectPersona) selectPersona.value = '';
+
+  // Reset all multiselects
+  document.querySelectorAll('.multiselect').forEach(multiselect => {
+    const filterKey = multiselect.dataset.filterKey;
+    const optionsList = multiselect.querySelector('.multiselect-options');
+    const checkboxes = optionsList.querySelectorAll('input[type="checkbox"]');
+    checkboxes.forEach(cb => {
+      cb.checked = false;
+      cb.closest('.multiselect-option').dataset.selected = 'false';
+    });
+    updateTriggerDisplay(multiselect, filterKey);
   });
+
   aplicarFiltros();
 });

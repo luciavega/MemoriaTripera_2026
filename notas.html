@@ -31,9 +31,11 @@
             <nav class="navbar" id="primary-navigation" aria-label="Navegación principal">
                 <ul>
                     <li><a href="index.html">Inicio</a></li>
+                    <li><a href="nosotros.html">¿Quiénes somos?</a></li>
                     <li><a href="biografias.html">Biografías</a></li>
                     <li><a href="notas.html" aria-current="page">Malvinas</a></li>
-                    <li><a href="nosotros.html">¿Quiénes somos?</a></li>
+                    <li><a href="notas-web.html">Notas</a></li>
+                    <li><a href="colaboradores.html">Colaboradores</a></li>
                 </ul>
             </nav>
         </div>
@@ -110,7 +112,7 @@ contenía la inscripción “Héroes de las Malvinas".<br><br>
     </p>
   </div>
 
-  <button class="boton-leer-mas" type="button" aria-controls="identidad-une" aria-expanded="false" onclick="toggleTexto(this)">Leer más</button>
+  <button class="boton-leer-mas" type="button" aria-controls="identidad-une" aria-expanded="false" onclick="toggleTexto(this)">Continuar leyendo</button>
 </section>
 
 
@@ -173,7 +175,7 @@ Magno).<br><br>
 
   </div>
 
-  <button class="boton-leer-mas" type="button" aria-controls="identidad-potencia" aria-expanded="false" onclick="toggleTexto(this)">Leer más</button>
+  <button class="boton-leer-mas" type="button" aria-controls="identidad-potencia" aria-expanded="false" onclick="toggleTexto(this)">Continuar leyendo</button>
 </section>
 
 
@@ -229,7 +231,7 @@ lo mismo, entonces hay una fusión terrible, se forma un grupo muy fuerte (...)<
 
   </div>
 
-  <button class="boton-leer-mas" type="button" aria-controls="identidad-moviliza" aria-expanded="false" onclick="toggleTexto(this)">Leer más</button>
+  <button class="boton-leer-mas" type="button" aria-controls="identidad-moviliza" aria-expanded="false" onclick="toggleTexto(this)">Continuar leyendo</button>
 </section>
 
 
@@ -238,7 +240,8 @@ lo mismo, entonces hay una fusión terrible, se forma un grupo muy fuerte (...)<
 <section class="cierre">
   <p class="texto-intro">
     La información aquí expuesta es parte del trabajo “Gimnasia y Malvinas: una identidad que
-    une, potencia y moviliza” (2025) de Agustín Bellido y Guadalupe Burtre. <br><br>
+    une, potencia y moviliza” (2025) de Agustín Bellido y Guadalupe Burtre.<br>
+    <a class="boton-contacto" href="https://sedici.unlp.edu.ar/handle/10915/197157" target="_blank" rel="noopener noreferrer">Leer el trabajo completo</a><br><br>
 
     Para estar al tanto de las actividades de la Filial de ex soldados combatientes de Malvinas
     del Club, seguilos en sus redes sociales:
@@ -327,7 +330,7 @@ function toggleTexto(btn) {
       div.style.maxHeight = "0px";
       div.classList.remove("active");
     });
-    btn.textContent = "Leer más";
+    btn.textContent = "Continuar leyendo";
     return;
   }
 
