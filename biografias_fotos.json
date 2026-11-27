@@ -1,5 +1,18 @@
 [
     {
+        "id":  "alaye-dematti-carlos-esteban",
+        "fotos":  [
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/alaye-dematti-carlos-esteban/foto-001-1200.jpg",
+                          "alto":  400,
+                          "origen":  "Biografias/Alaye, Carlos Esteban/Foto Alaye.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Alaye Dematti, Carlos Esteban.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/alaye-dematti-carlos-esteban/foto-001-600.jpg"
+                      }
+                  ]
+    },
+    {
         "id":  "amuchastegui-messina-gladys-mabel",
         "fotos":  [
                       {
@@ -145,8 +158,24 @@
                           "alto":  600,
                           "origen":  "Biografias/Axat, Rodolfo/axat2.jpg",
                           "alt":  "Fotografía de archivo asociada a la biografía de Axat Demarchi, Rodolfo Jorge.",
-                          "ancho":  335,
+                          "ancho":  397,
                           "miniatura":  "fotos/optimizadas/archivo/axat-demarchi-rodolfo-jorge/foto-002-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/axat-demarchi-rodolfo-jorge/foto-003-600.jpg",
+                          "alto":  452,
+                          "origen":  "Biografias/Axat, Rodolfo/Foto axat 3.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Axat Demarchi, Rodolfo Jorge.",
+                          "ancho":  365,
+                          "miniatura":  "fotos/optimizadas/archivo/axat-demarchi-rodolfo-jorge/foto-003-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/axat-demarchi-rodolfo-jorge/foto-004-600.jpg",
+                          "alto":  171,
+                          "origen":  "Biografias/Axat, Rodolfo/Foto Axat.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Axat Demarchi, Rodolfo Jorge.",
+                          "ancho":  292,
+                          "miniatura":  "fotos/optimizadas/archivo/axat-demarchi-rodolfo-jorge/foto-004-600.jpg"
                       }
                   ]
     },
@@ -296,6 +325,54 @@
                           "alt":  "Fotografía de archivo asociada a la biografía de Bacchini Gomila, Héctor Federico.",
                           "ancho":  337,
                           "miniatura":  "fotos/optimizadas/archivo/bacchini-gomila-hector-federico/foto-018-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/bacchini-gomila-hector-federico/foto-019-1200.jpg",
+                          "alto":  842,
+                          "origen":  "Biografias/Bacchini, Héctor Federico/z-PDF-convertidos/Escanear_13_06_2021_21_11_55.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Bacchini Gomila, Héctor Federico.",
+                          "ancho":  595,
+                          "miniatura":  "fotos/optimizadas/archivo/bacchini-gomila-hector-federico/foto-019-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/bacchini-gomila-hector-federico/foto-020-1200.jpg",
+                          "alto":  842,
+                          "origen":  "Biografias/Bacchini, Héctor Federico/z-PDF-convertidos/Escanear_13_06_2021_21_13_18.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Bacchini Gomila, Héctor Federico.",
+                          "ancho":  595,
+                          "miniatura":  "fotos/optimizadas/archivo/bacchini-gomila-hector-federico/foto-020-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/bacchini-gomila-hector-federico/foto-021-1200.jpg",
+                          "alto":  595,
+                          "origen":  "Biografias/Bacchini, Héctor Federico/z-PDF-convertidos/Escanear_13_06_2021_21_14_10.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Bacchini Gomila, Héctor Federico.",
+                          "ancho":  842,
+                          "miniatura":  "fotos/optimizadas/archivo/bacchini-gomila-hector-federico/foto-021-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/bacchini-gomila-hector-federico/foto-022-1200.jpg",
+                          "alto":  485,
+                          "origen":  "Biografias/Bacchini, Héctor Federico/z-PDF-convertidos/Escanear_13_06_2021_21_27_56.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Bacchini Gomila, Héctor Federico.",
+                          "ancho":  777,
+                          "miniatura":  "fotos/optimizadas/archivo/bacchini-gomila-hector-federico/foto-022-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/bacchini-gomila-hector-federico/foto-023-1200.jpg",
+                          "alto":  481,
+                          "origen":  "Biografias/Bacchini, Héctor Federico/z-PDF-convertidos/Escanear_13_06_2021_21_47_40.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Bacchini Gomila, Héctor Federico.",
+                          "ancho":  687,
+                          "miniatura":  "fotos/optimizadas/archivo/bacchini-gomila-hector-federico/foto-023-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/bacchini-gomila-hector-federico/foto-024-1200.jpg",
+                          "alto":  532,
+                          "origen":  "Biografias/Bacchini, Héctor Federico/z-PDF-convertidos/Escanear_13_06_2021_21_53_59.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Bacchini Gomila, Héctor Federico.",
+                          "ancho":  487,
+                          "miniatura":  "fotos/optimizadas/archivo/bacchini-gomila-hector-federico/foto-024-600.jpg"
                       }
                   ]
     },
