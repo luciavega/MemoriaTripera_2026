@@ -150,6 +150,27 @@ function coincideGenero(persona, valoresFiltro) {
   return valoresFiltro.some(v => v === generoPersona);
 }
 
+function coincideNacimiento(persona, valoresFiltro) {
+  return valoresFiltro.some(lugar => {
+    try {
+      const [provincia, nacimiento] = JSON.parse(lugar);
+      return persona.provincia === provincia && persona.nacimiento === nacimiento;
+    } catch {
+      return false;
+    }
+  });
+}
+
+const coincidencias = {
+  nacimiento: coincideNacimiento,
+  ano: (persona, valores) => valores.includes(persona.ano),
+  ...Object.fromEntries(camposArray.map(campo => [
+    campo, (persona, valores) => coincideArray(persona, campo, valores)
+  ])),
+  victima: coincideVictima,
+  genero: coincideGenero
+};
+
 if (grid) {
   grid.innerHTML = '';
 }
@@ -182,34 +203,15 @@ Promise.all([
       'No se pudieron cargar las biografías. Probá recargar la página.';
   });
 
-function contarOpcionesDeArray(metadatos, campo) {
-  const conteos = new Map();
-  metadatos.forEach(item => {
-    const vistos = new Set();
-    (Array.isArray(item[campo]) ? item[campo] : []).forEach(valor => {
-      const clave = normalizarTextoFiltro(valor);
-      if (!clave || vistos.has(clave)) return;
-      vistos.add(clave);
-      conteos.set(clave, (conteos.get(clave) || 0) + 1);
-    });
-  });
-  return conteos;
-}
-
 function crearOpcionesDeArray(metadatos, campo) {
   const etiquetas = new Map();
-  const conteos = contarOpcionesDeArray(metadatos, campo);
   metadatos.forEach(item => {
     (Array.isArray(item[campo]) ? item[campo] : []).forEach(valor => {
       const clave = normalizarTextoFiltro(valor);
       if (clave && !etiquetas.has(clave)) etiquetas.set(clave, valor.trim());
     });
   });
-  return Array.from(etiquetas, ([key, label]) => ({
-    value: label,
-    label: label,
-    count: conteos.get(key) || 0
-  }));
+  return Array.from(etiquetas.values(), label => ({ value: label, label }));
 }
 
 function inicializarFiltros(explicitData = [], personasConDatos = []) {
@@ -238,27 +240,16 @@ function inicializarFiltros(explicitData = [], personasConDatos = []) {
     const localidades = Array.from(localidadesPorProvincia.get(provincia)?.values() || [])
       .sort((a, b) => compararEnEspanol(a.label, b.label));
     localidades.forEach(localidad => {
-      const count = metadatos.filter(item =>
-        item.provincia.trim() === provincia && item.nacimiento.trim() === localidad.label
-      ).length;
-      lugares.push({
-        ...localidad,
-        count,
-        group: mapProvincias[provincia]
-      });
+      lugares.push({ ...localidad, group: mapProvincias[provincia] });
     });
   });
   poblarMultiselect('filtro-nacimiento', lugares, 'nacimiento');
 
   // Año de nacimiento
-  const conteosAno = new Map();
-  metadatos.forEach(item => {
-    if (item.ano) conteosAno.set(item.ano, (conteosAno.get(item.ano) || 0) + 1);
-  });
-  const anos = Array.from(conteosAno, ([ano, count]) => ({
+  const anosUnicos = new Set(metadatos.map(item => item.ano).filter(Boolean));
+  const anos = Array.from(anosUnicos, ano => ({
     value: ano,
-    label: ano,
-    count
+    label: ano
   }));
   poblarMultiselect('filtro-ano', anos, 'ano', (a, b) => Number(a.value) - Number(b.value));
 
@@ -289,32 +280,14 @@ function inicializarFiltros(explicitData = [], personasConDatos = []) {
     const categoria = normalizarCategoriaVictima(item.tipo_victima);
     victimas.set(categoria, etiquetasVictima[categoria] || item.tipo_victima);
   });
-  const conteosVictima = new Map();
-  metadatos.forEach(item => {
-    if (!item.tipo_victima) return;
-    const categoria = normalizarCategoriaVictima(item.tipo_victima);
-    conteosVictima.set(categoria, (conteosVictima.get(categoria) || 0) + 1);
-  });
-  const victimasOpciones = Array.from(victimas, ([value, label]) => ({
-    value,
-    label,
-    count: conteosVictima.get(value) || 0
-  }));
+  const victimasOpciones = Array.from(victimas, ([value, label]) => ({ value, label }));
   poblarMultiselect('filtro-victima', victimasOpciones, 'victima');
 
   // Género
-  const conteosGenero = new Map();
-  metadatos.forEach(item => {
-    if (!item.tipo_victima) return;
-    const genero = extraerGenero(item.tipo_victima);
-    if (genero) {
-      conteosGenero.set(genero, (conteosGenero.get(genero) || 0) + 1);
-    }
-  });
-  const generosOpciones = Array.from(conteosGenero, ([value, count]) => ({
+  const generos = new Set(metadatos.map(item => extraerGenero(item.tipo_victima)).filter(Boolean));
+  const generosOpciones = Array.from(generos, value => ({
     value,
-    label: value === 'femenino' ? 'Femenino' : 'Masculino',
-    count
+    label: value === 'femenino' ? 'Femenino' : 'Masculino'
   }));
   poblarMultiselect('filtro-genero', generosOpciones, 'genero');
 }
@@ -377,6 +350,7 @@ function poblarMultiselect(multiselectId, opciones, filterKey, comparador = null
     li.className = 'multiselect-option';
     li.dataset.value = opcion.value;
     li.dataset.filterKey = filterKey;
+    li.dataset.label = opcion.label;
 
     const checkbox = document.createElement('input');
     checkbox.type = 'checkbox';
@@ -489,8 +463,7 @@ function poblarMultiselect(multiselectId, opciones, filterKey, comparador = null
         el.style.display = hasVisible ? '' : 'none';
         return;
       }
-      const label = el.querySelector('label');
-      const text = normalizarTextoFiltro(label.textContent);
+      const text = normalizarTextoFiltro(el.dataset.label);
       const match = !normalizedQuery || text.includes(normalizedQuery);
       el.style.display = match ? '' : 'none';
     });
@@ -558,7 +531,7 @@ function updateTriggerDisplay(multiselect, filterKey) {
   selectedValues.forEach(value => {
     const option = optionsList.querySelector(`[data-value="${CSS.escape(value)}"]`);
     if (option) {
-      const label = option.querySelector('label').textContent;
+      const label = option.dataset.label;
       const tag = document.createElement('span');
       tag.className = 'multiselect-tag';
       tag.innerHTML = `${escapeHtml(label)} <button type="button" aria-label="Quitar ${escapeHtml(label)}" tabindex="-1"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>`;
@@ -684,67 +657,31 @@ function render(lista) {
     : `0 de ${personas.length} biografías. No se encontraron biografías con esos filtros.`;
 }
 
-function aplicarFiltros() {
-  let resultado = personas.slice();
+function filtrarPersonas(campoExcluido) {
+  const camposActivos = Object.keys(coincidencias).filter(campo =>
+    campo !== campoExcluido && filtros[campo].length > 0
+  );
+  return personas.filter(persona =>
+    (!filtros.persona || persona.id === filtros.persona) &&
+    camposActivos.every(campo => coincidencias[campo](persona, filtros[campo]))
+  );
+}
 
-  if (filtros.persona) {
-    resultado = resultado.filter(persona => persona.id === filtros.persona);
-  }
-
-  if (filtros.nacimiento.length > 0) {
-    resultado = resultado.filter(persona => {
-      return filtros.nacimiento.some(lugar => {
-        try {
-          const [provincia, nacimiento] = JSON.parse(lugar);
-          return persona.provincia.trim() === provincia && persona.nacimiento.trim() === nacimiento;
-        } catch (error) {
-          return false;
-        }
-      });
+function actualizarConteosDeOpciones() {
+  document.querySelectorAll('.multiselect[data-filter-key]').forEach(multiselect => {
+    const campo = multiselect.dataset.filterKey;
+    const candidatas = filtrarPersonas(campo);
+    multiselect.querySelectorAll('.multiselect-option').forEach(opcion => {
+      const valores = [opcion.dataset.value];
+      const cantidad = candidatas.filter(persona => coincidencias[campo](persona, valores)).length;
+      opcion.querySelector('label').textContent = `${opcion.dataset.label} (${cantidad})`;
     });
-  }
+  });
+}
 
-  if (filtros.ano.length > 0) {
-    resultado = resultado.filter(persona => filtros.ano.includes(persona.ano));
-  }
-
-  if (filtros.primarios.length > 0) {
-    resultado = resultado.filter(p => coincideArray(p, 'primarios', filtros.primarios));
-  }
-
-  if (filtros.secundarios.length > 0) {
-    resultado = resultado.filter(p => coincideArray(p, 'secundarios', filtros.secundarios));
-  }
-
-  if (filtros.superiores.length > 0) {
-    resultado = resultado.filter(p => coincideArray(p, 'superiores', filtros.superiores));
-  }
-
-  if (filtros.militancia.length > 0) {
-    resultado = resultado.filter(p => coincideArray(p, 'militancia', filtros.militancia));
-  }
-
-  if (filtros.deporte.length > 0) {
-    resultado = resultado.filter(p => coincideArray(p, 'deporte', filtros.deporte));
-  }
-
-  if (filtros.instituciones.length > 0) {
-    resultado = resultado.filter(p => coincideArray(p, 'instituciones', filtros.instituciones));
-  }
-
-  if (filtros.ccdd.length > 0) {
-    resultado = resultado.filter(p => coincideArray(p, 'ccdd', filtros.ccdd));
-  }
-
-  if (filtros.victima.length > 0) {
-    resultado = resultado.filter(p => coincideVictima(p, filtros.victima));
-  }
-
-  if (filtros.genero.length > 0) {
-    resultado = resultado.filter(p => coincideGenero(p, filtros.genero));
-  }
-
-  render(resultado);
+function aplicarFiltros() {
+  render(filtrarPersonas());
+  actualizarConteosDeOpciones();
   actualizarUrlFiltros();
 }
 

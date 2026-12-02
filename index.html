@@ -17,14 +17,16 @@
                 <link rel="stylesheet" href="styles.css">
                 <script src="nav.js" defer></script>
                 <script src="youtube-lazy.js" defer></script>
+                <script src="carrusel-biografias.js" defer></script>
         </head>
         <body>
                 <header class="encabezado">
                         <img class="encabezado-rasgado" src="recursos/Header.svg" alt="" aria-hidden="true">
                         <div class="contenido-header">
-                                <div class="logo">
-                                        <img src="recursos/optimizados/logo-500.png" alt="Memoria Tripera" width="500" height="132" fetchpriority="high">
-                                </div>
+                                <a class="logo" href="./index.html" aria-label="Memoria Tripera — Inicio">
+                                    <img src="./logo_club.png" alt="" width="244" height="374">
+                                    <span class="logo-nombre">Memoria<br>Tripera</span>
+                                </a>
                                 <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Abrir menú de navegación">
                                         <span class="nav-toggle-label">Menú</span>
                                         <span class="nav-toggle-lines" aria-hidden="true"><span></span><span></span><span></span></span>
@@ -32,7 +34,7 @@
                                 <nav class="navbar" id="primary-navigation" aria-label="Navegación principal">
                                         <ul>
                                                 <li><a href="index.html" aria-current="page">Inicio</a></li>
-                                                <li><a href="nosotros.html">¿Quiénes somos?</a></li>
+                                                <li><a href="nosotros.html">Nuestro trabajo</a></li>
                                                 <li><a href="biografias.html">Biografías</a></li>
                                                 <li><a href="notas.html">Malvinas</a></li>
                                                 <li><a href="notas-web.html">Notas</a></li>
@@ -49,7 +51,7 @@
                                         <p class="texto-intro texto-bienvenida">
                                                 Porque sabemos que el Club es parte de la identidad de cada tripera y tripero es que creemos que reconstruir el pasado reciente de nuestra institución y de nuestra ciudad es una acción fundamental de reparación histórica y de compromiso social. <br><br>
 Es una forma de preservar la memoria colectiva e institucional, que tiene como principio reconocer a quienes fueron víctimas del terrorismo de Estado y revalorizar a nuestros ex soldados combatientes de Malvinas, miembros de la primera y única filial conformada por soldados ex combatientes. <br><br>
-Si querés conocer más: <a href="nosotros.html">conocé nuestro origen y quiénes somos</a>.
+Si querés conocer más: <a href="nosotros.html">conocé nuestro trabajo</a>.
                                         </p>
 
                                         <div class="playlist-section">
@@ -63,33 +65,24 @@ Luego, en la sección <strong><a href="notas.html">“Malvinas”</a></strong>, 
 Queremos agregar que esta página estará en permanente construcción, por ello estamos a disposición para cualquier comentario y/o sugerencia que nos quieran hacer, ya que entendemos que el principio rector de todo este trabajo es que la memoria es, sobre todo, popular y colectiva.
                                         </p>
 
-                                        <div class="galeria">
-                                                <figure>
-                                                        <a href="detalle.html?id=alaye-dematti-carlos-esteban"><img src="fotos/optimizadas/alaye-dematti-carlos-esteban-600.jpg" alt="Retrato de Alaye Dematti, Carlos Esteban" width="600" height="600" loading="lazy" decoding="async"></a>
-                                                        <figcaption><a href="detalle.html?id=alaye-dematti-carlos-esteban">Alaye Dematti, Carlos Esteban</a></figcaption>
-                                                </figure>
-                                                <figure>
-                                                        <a href="detalle.html?id=loyola-gonzalez-de-paz-luisa-mabel"><img src="fotos/optimizadas/loyola-gonzalez-de-paz-luisa-mabel-600.jpg" alt="Retrato de Loyola González de Paz, Luisa Mabel" width="600" height="600" loading="lazy" decoding="async"></a>
-                                                        <figcaption><a href="detalle.html?id=loyola-gonzalez-de-paz-luisa-mabel">Loyola González de Paz, Luisa Mabel</a></figcaption>
-                                                </figure>
-                                                <figure>
-                                                        <a href="detalle.html?id=attademo-abigail-armando"><img src="fotos/optimizadas/attademo-abigail-armando-600.jpg" alt="Retrato de Attademo, Abigail Armando" width="600" height="600" loading="lazy" decoding="async"></a>
-                                                        <figcaption><a href="detalle.html?id=attademo-abigail-armando">Attademo, Abigail Armando</a></figcaption>
-                                                </figure>
-                                                <figure>
-                                                        <a href="detalle.html?id=del-buono-alba-rosa-estela"><img src="fotos/optimizadas/del-buono-alba-rosa-estela-600.jpg" alt="Retrato de Del Buono Alba, Rosa Estela" width="600" height="600" loading="lazy" decoding="async"></a>
-                                                        <figcaption><a href="detalle.html?id=del-buono-alba-rosa-estela">Del Buono Alba, Rosa Estela</a></figcaption>
-                                                </figure>
-                                                <figure>
-                                                        <a href="detalle.html?id=brawerman-zeff-alfredo-oscar"><img src="fotos/optimizadas/brawerman-zeff-alfredo-oscar-600.jpg" alt="Retrato de Brawerman Zeff, Alfredo Oscar" width="600" height="600" loading="lazy" decoding="async"></a>
-                                                        <figcaption><a href="detalle.html?id=brawerman-zeff-alfredo-oscar">Brawerman Zeff, Alfredo Oscar</a></figcaption>
-                                                </figure>
-                                                <figure>
-                                                        <a href="detalle.html?id=guzner-lorenzo-ana-maria"><img src="fotos/optimizadas/guzner-lorenzo-ana-maria-600.jpg" alt="Retrato de Guzner Lorenzo, Ana María" width="600" height="600" loading="lazy" decoding="async"></a>
-                                                        <figcaption><a href="detalle.html?id=guzner-lorenzo-ana-maria">Guzner Lorenzo, Ana María</a></figcaption>
-                                                </figure>
-
-                                        </div>
+                                        <section class="carrusel-biografias" aria-label="Retratos de las biografías">
+                                                <div class="carrusel-controles" hidden>
+                                                        <button type="button" data-carrusel-anterior aria-label="Ver biografías anteriores" aria-controls="retratos-inicio"><span aria-hidden="true">←</span></button>
+                                                        <button type="button" data-carrusel-siguiente aria-label="Ver biografías siguientes" aria-controls="retratos-inicio"><span aria-hidden="true">→</span></button>
+                                                </div>
+                                                <div class="galeria carrusel-retratos" id="retratos-inicio" role="group" aria-label="Retratos desplazables" tabindex="0" hidden></div>
+                                                <p class="carrusel-estado" role="status" hidden>Cargando biografías…</p>
+                                                <p class="carrusel-alternativa" hidden><a href="biografias.html">Ver todas las biografías</a></p>
+                                                <noscript><p><a href="biografias.html">Ver todas las biografías</a></p></noscript>
+                                                <template id="retrato-inicio">
+                                                        <a class="carrusel-tarjeta">
+                                                                <figure>
+                                                                        <img alt="" width="600" height="600" decoding="async">
+                                                                        <figcaption></figcaption>
+                                                                </figure>
+                                                        </a>
+                                                </template>
+                                        </section>
                                 </section>
                         </main>
 
@@ -98,8 +91,11 @@ Queremos agregar que esta página estará en permanente construcción, por ello 
                         <footer>
                                 <div class="footer-line"></div>
                                 <div class="footer-content">
-                                        <img src="recursos/optimizados/ddhh-320.png" alt="Subcomisión de Derechos Humanos de Gimnasia"
-                                                class="footer-logo" width="320" height="320" loading="lazy" decoding="async" />
+                                        <div class="footer-logos">
+                                            <img class="footer-logo" src="./logo_club.png" alt="Escudo del Club de Gimnasia y Esgrima La Plata" width="244" height="374" loading="lazy" decoding="async">
+                                            <img src="recursos/optimizados/ddhh-320.png" alt="Subcomisión de Derechos Humanos de Gimnasia"
+                                                    class="footer-logo" width="320" height="320" loading="lazy" decoding="async" />
+                                        </div>
                                         <div class="social-icons">
                                                 <a href="https://www.instagram.com/subcomisionddhhcge/"
                                                         aria-label="Instagram"
@@ -129,6 +125,16 @@ Queremos agregar que esta página estará en permanente construcción, por ello 
                                                                 <path
                                                                         d="M19.8 7.2a2.41 2.41 0 0 0-1.7-1.7C16.5 5 12 5 12 5s-4.5 0-6.1.5a2.41 2.41 0 0 0-1.7 1.7A25.42 25.42 0 0 0 4 12a25.42 25.42 0 0 0 .2 4.8 2.41 2.41 0 0 0 1.7 1.7c1.6.5 6.1.5 6.1.5s4.5 0 6.1-.5a2.41 2.41 0 0 0 1.7-1.7A25.42 25.42 0 0 0 20 12a25.42 25.42 0 0 0-.2-4.8zM10 15.5v-7l6 3.5-6 3.5z" />
                                                         </svg>
+                                                </a>
+                                                <a href="https://www.facebook.com/p/Subcomisi%C3%B3n-de-Derechos-Humanos-del-Club-de-Gimnasia-y-Esgrima-La-Plata-100086030976254/" aria-label="Facebook" class="icon facebook" target="_blank" rel="noopener noreferrer">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+                                                        <path d="M14 22v-9h3l.5-3H14V8c0-.9.3-1.5 1.6-1.5H18V3.8c-.5-.1-1.4-.3-2.6-.3C12.7 3.5 11 5.1 11 8v2H8v3h3v9z" />
+                                                    </svg>
+                                                </a>
+                                                <a href="https://x.com/subcoddhhcge" aria-label="X (Twitter)" class="icon x-twitter" target="_blank" rel="noopener noreferrer">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+                                                        <path d="M17.3 3H20l-5.9 6.8L21 21h-5.4l-4.2-6.7L5.5 21H2.8l6.9-7.9L3 3h5.5l3.8 6.1L17.3 3zM16.6 19h1.5L7.5 4.9H5.9z" />
+                                                    </svg>
                                                 </a>
                                         </div>
                                 </div>

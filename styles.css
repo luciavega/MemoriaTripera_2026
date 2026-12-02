@@ -1384,6 +1384,93 @@ summary:focus-visible {
   filter: saturate(1.08);
 }
 
+.carrusel-biografias {
+  container-type: inline-size;
+  margin-block-start: 2rem;
+}
+
+.carrusel-controles:not([hidden]) {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-block-end: 0.4rem;
+}
+
+.carrusel-controles button {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  background: var(--color-surface);
+  color: var(--color-primary);
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+.carrusel-controles button[aria-disabled="true"] {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.galeria.carrusel-retratos {
+  --tarjetas-visibles: 2;
+  --espacio-retratos: clamp(0.55rem, 1.2vw, 1rem);
+  grid-template-columns: none;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% + var(--espacio-retratos)) / var(--tarjetas-visibles) - var(--espacio-retratos));
+  gap: var(--espacio-retratos);
+  margin: 0;
+  padding-block: 0.3rem;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scroll-snap-type: x mandatory;
+}
+
+.carrusel-retratos[hidden] {
+  display: none;
+}
+
+.carrusel-tarjeta {
+  min-width: 0;
+  color: var(--color-primary);
+  text-decoration: none;
+  scroll-snap-align: start;
+}
+
+.carrusel-tarjeta:focus-visible {
+  outline-offset: -3px;
+}
+
+.carrusel-tarjeta img {
+  height: auto;
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-soft);
+}
+
+.carrusel-tarjeta:hover figcaption,
+.carrusel-tarjeta:focus-visible figcaption {
+  text-decoration: underline;
+}
+
+@container (min-width: 29rem) {
+  .galeria.carrusel-retratos { --tarjetas-visibles: 3; }
+}
+
+@container (min-width: 39rem) {
+  .galeria.carrusel-retratos { --tarjetas-visibles: 4; }
+}
+
+@container (min-width: 49rem) {
+  .galeria.carrusel-retratos { --tarjetas-visibles: 5; }
+}
+
+@container (min-width: 59rem) {
+  .galeria.carrusel-retratos { --tarjetas-visibles: 6; }
+}
+
 iframe,
 .bio-video-embed {
   display: block;
@@ -1414,6 +1501,11 @@ iframe,
   margin: 0.85rem auto 0;
   color: var(--color-muted);
   font-size: 0.95rem;
+}
+
+.logo-cpm {
+  display: block;
+  max-width: 100%;
 }
 
 .texto-desplegable {
@@ -1700,8 +1792,16 @@ footer {
 
 .footer-content {
   width: min(100%, var(--content-width));
+  flex-wrap: wrap;
   gap: 1.25rem;
   padding: 1.25rem var(--space-page);
+}
+
+.footer-logos {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: clamp(0.75rem, 2vw, 1.25rem);
 }
 
 .footer-logo {
@@ -1868,7 +1968,6 @@ footer {
   }
 
   .footer-content {
-    flex-direction: column;
     justify-content: center;
   }
 }
@@ -2930,11 +3029,31 @@ body {
 }
 
 .encabezado .logo {
-  display: none;
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 0.75rem;
+  color: inherit;
+  font: 400 clamp(1.75rem, 2.4vw, 2.5rem)/0.9 var(--font-display);
+  text-align: start;
+  text-decoration: none;
+}
+
+.encabezado .logo img {
+  width: auto;
+  height: 1.8em;
+  max-width: none;
+  margin: 0;
+}
+
+.logo-nombre {
+  padding-inline-start: 0.75rem;
+  border-inline-start: 1px solid rgba(255, 255, 255, 0.55);
 }
 
 .encabezado .contenido-header {
-  justify-content: flex-end;
+  flex-wrap: nowrap;
+  justify-content: space-between;
   transform: translateY(-1.175rem);
 }
 
@@ -3022,16 +3141,6 @@ body {
   line-height: 1;
 }
 
-@media (max-width: 900px) {
-  .encabezado .contenido-header {
-    justify-content: flex-end;
-  }
-
-  .encabezado .nav-toggle {
-    margin-left: auto;
-  }
-}
-
 @media (max-width: 600px) {
   body {
     background-attachment: fixed;
@@ -3063,6 +3172,7 @@ body {
 }
 
 @media (min-width: 901px) {
+  .encabezado,
   main {
     padding-inline: clamp(1.5rem, 5vw, 5rem);
   }
@@ -3080,23 +3190,17 @@ body {
 
   .encabezado .contenido-header {
     min-height: 3.5rem;
-    justify-content: space-between;
+    gap: 0.75rem;
     transform: none;
   }
 
   .encabezado .logo {
-    display: block;
-    flex: 0 1 auto;
-    min-width: 0;
+    gap: 0.5rem;
+    font-size: clamp(1.375rem, 4vw, 1.75rem);
   }
 
-  .encabezado .logo img {
-    height: clamp(2.4rem, 7vw, 3.5rem);
-    max-width: calc(100vw - 7rem);
-  }
-
-  .encabezado .nav-toggle {
-    margin-left: 0;
+  .logo-nombre {
+    padding-inline-start: 0.5rem;
   }
 }
 
