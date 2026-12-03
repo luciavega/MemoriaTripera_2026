@@ -566,7 +566,7 @@
   {
     "id": "cameira-perez-delgado-ana-maria",
     "nombre": "Cameira Pérez Delgado, Ana María",
-    "subtitulo": "Trabajadora social, militante del PCR e hincha de Gimnasia, asesinada en 1975",
+    "subtitulo": "Hincha de Gimnasia, militante del PCR, asesinada el 13 de mayo de 1975",
     "foto": "fotos/Cameria-Foto .png",
     "ano": "1943",
     "provincia": "buenos-aires",
@@ -575,7 +575,7 @@
   {
     "id": "fiora-chiodo-ruben-hector",
     "nombre": "Fiora Chiodo, Rubén Héctor",
-    "subtitulo": "Estudiante de Medicina, militante de Montoneros e hincha de Gimnasia, desaparecido en 1976",
+    "subtitulo": "Socio y deportista de Gimnasia, militante de Montoneros, detenido-desaparecido en 1976",
     "foto": "fotos/Foto-Fiora.jpg",
     "ano": "1951",
     "provincia": "buenos-aires",
@@ -584,7 +584,7 @@
   {
     "id": "herrera-paneci-ramon-alberto",
     "nombre": "Herrera Paneci, Ramón Alberto",
-    "subtitulo": "Trabajador del frigorífico Swift, militante peronista e hincha de Gimnasia, desaparecido en 1978",
+    "subtitulo": "Hincha de Gimnasia, militante de la JP, detenido-desaparecido en 1978",
     "foto": "fotos/Foto-Herrera.jpg",
     "ano": "1945",
     "provincia": "buenos-aires",
@@ -593,7 +593,7 @@
   {
     "id": "lavalle-casamiquela-hugo-anibal",
     "nombre": "Lavalle Casamiquela, Hugo Aníbal",
-    "subtitulo": "Rugbier, estudiante de Arquitectura y militante del PRT-ERP, asesinado en 1975",
+    "subtitulo": "Hincha de Gimnasia, militante del PRT-ERP, detenido-desaparecido en 1975",
     "foto": "fotos/LavalleFoto.jpeg",
     "ano": "1952",
     "provincia": "buenos-aires",
@@ -602,7 +602,7 @@
   {
     "id": "lopez-comendador-molina-luis-ignacio",
     "nombre": "López Comendador Molina, Luis Ignacio",
-    "subtitulo": "Estudiante de Veterinaria, militante de la JUP e hincha de Gimnasia, desaparecido en 1977",
+    "subtitulo": "Hincha de Gimnasia, militante de la JUP, detenido-desaparecido en 1977",
     "foto": "fotos/LopezComendador Foto .jpeg",
     "ano": "1954",
     "provincia": "buenos-aires",
@@ -611,7 +611,7 @@
   {
     "id": "lopez-mateos-carlos-alberto",
     "nombre": "López Mateos, Carlos Alberto",
-    "subtitulo": "Estudiante de Derecho, militante de Montoneros e hincha de Gimnasia, desaparecido en 1976",
+    "subtitulo": "Hincha de Gimnasia, militante de Montoneros, detenido-desaparecido en 1976",
     "foto": "fotos/Foto Carlos López Mateos.jpg",
     "ano": "1950",
     "provincia": "buenos-aires",
@@ -620,7 +620,7 @@
   {
     "id": "lopez-mateos-elsa-noemi",
     "nombre": "López Mateos, Elsa Noemí",
-    "subtitulo": "Docente, delegada gremial de CTERA e hincha de Gimnasia, desaparecida en 1976",
+    "subtitulo": "Hincha de Gimnasia, militante de CTERA, detenida-desaparecida en 1976",
     "foto": "fotos/Foto Elsa López Mateos.png",
     "ano": "1944",
     "provincia": "buenos-aires",
@@ -629,7 +629,7 @@
   {
     "id": "mateos-isabel-nelly",
     "nombre": "Mateos, Isabel Nelly",
-    "subtitulo": "Trabajadora del Instituto General San Martín e hincha de Gimnasia, desaparecida en 1976",
+    "subtitulo": "Hincha de Gimnasia, detenida-desaparecida en 1976",
     "foto": "fotos/Foto-Isabel-Mateos.jpg",
     "ano": "1923",
     "provincia": "buenos-aires",
@@ -638,7 +638,7 @@
   {
     "id": "rapaccini-castellini-omar-aldo",
     "nombre": "Rapaccini Castellini, Omar Aldo",
-    "subtitulo": "Trabajador municipal, militante gremial e hincha de Gimnasia, asesinado en 1976",
+    "subtitulo": "Socio de Gimnasia, militante de UPCN, asesinado en marzo de 1976",
     "foto": "fotos/RapacciniFoto.jpeg",
     "ano": "1938",
     "provincia": "buenos-aires",
@@ -647,7 +647,7 @@
   {
     "id": "salerno-hernandez-mario-enrique",
     "nombre": "Salerno Hernández, Mario Enrique",
-    "subtitulo": "Estudiante de Arquitectura, militante de Montoneros e hincha de Gimnasia, desaparecido en 1976",
+    "subtitulo": "Hincha de Gimnasia, militante de Montoneros, detenido-desaparecido en 1976",
     "foto": "fotos/Foto-Salerno.jpg",
     "ano": "1952",
     "provincia": "buenos-aires",
@@ -656,7 +656,7 @@
   {
     "id": "vega-ferretti-edda-elba",
     "nombre": "Vega Ferretti, Edda Elba",
-    "subtitulo": "Trabajadora del frigorífico Swift, delegada gremial e hincha de Gimnasia, desaparecida en 1977",
+    "subtitulo": "Hincha de Gimnasia, militante del PCML, detenida-desaparecida en 1977",
     "foto": "fotos/Foto-Edda-Vega.jpg",
     "ano": "1955",
     "provincia": "buenos-aires",
@@ -665,7 +665,7 @@
   {
     "id": "vega-ferretti-ricardo-osvaldo",
     "nombre": "Vega Ferretti, Ricardo Osvaldo",
-    "subtitulo": "Técnico químico, militante del PCML, socio e hincha de Gimnasia, desaparecido en 1978",
+    "subtitulo": "Socio de Gimnasia, militante del PCML, detenido-desaparecido en 1977",
     "foto": "fotos/Foto Ricardo Vega.jpg",
     "ano": "1951",
     "provincia": "buenos-aires",
