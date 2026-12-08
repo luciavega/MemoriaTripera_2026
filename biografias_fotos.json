@@ -93,14 +93,6 @@
                           "miniatura":  "fotos/optimizadas/archivo/attademo-abigail-armando/foto-001-600.jpg"
                       },
                       {
-                          "detalle":  "fotos/optimizadas/archivo/attademo-abigail-armando/foto-002-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Attademo, Abigail Armando/attademo 2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Attademo, Abigail Armando.",
-                          "ancho":  394,
-                          "miniatura":  "fotos/optimizadas/archivo/attademo-abigail-armando/foto-002-600.jpg"
-                      },
-                      {
                           "detalle":  "fotos/optimizadas/archivo/attademo-abigail-armando/foto-003-1200.jpg",
                           "alto":  450,
                           "origen":  "Biografias/Attademo, Abigail Armando/Attademo detras del que lleva la pelota.jpg",
@@ -115,30 +107,6 @@
                           "alt":  "Fotografía de archivo asociada a la biografía de Attademo, Abigail Armando.",
                           "ancho":  600,
                           "miniatura":  "fotos/optimizadas/archivo/attademo-abigail-armando/foto-004-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/attademo-abigail-armando/foto-005-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Attademo, Abigail Armando/El Dia 12 de mayo del 63.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Attademo, Abigail Armando.",
-                          "ancho":  592,
-                          "miniatura":  "fotos/optimizadas/archivo/attademo-abigail-armando/foto-005-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/attademo-abigail-armando/foto-006-1200.jpg",
-                          "alto":  378,
-                          "origen":  "Biografias/Attademo, Abigail Armando/IMG_20260228_221219_083.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Attademo, Abigail Armando.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/attademo-abigail-armando/foto-006-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/attademo-abigail-armando/foto-007-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Attademo, Abigail Armando/IMG_20260228_221237_333.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Attademo, Abigail Armando.",
-                          "ancho":  450,
-                          "miniatura":  "fotos/optimizadas/archivo/attademo-abigail-armando/foto-007-600.jpg"
                       }
                   ]
     },
@@ -392,14 +360,6 @@
     {
         "id":  "benitez-reguera-julio-fabian",
         "fotos":  [
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/benitez-reguera-julio-fabian/foto-001-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Benitez, Julio/benitez 1.jpeg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Benítez Reguera, Julio Fabián.",
-                          "ancho":  437,
-                          "miniatura":  "fotos/optimizadas/archivo/benitez-reguera-julio-fabian/foto-001-600.jpg"
-                      },
                       {
                           "detalle":  "fotos/optimizadas/archivo/benitez-reguera-julio-fabian/foto-002-1200.jpg",
                           "alto":  397,
@@ -768,14 +728,6 @@
                           "miniatura":  "fotos/optimizadas/archivo/ciancio-alegre-luis-alberto/foto-004-600.jpg"
                       },
                       {
-                          "detalle":  "fotos/optimizadas/archivo/ciancio-alegre-luis-alberto/foto-005-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Ciancio, Luis Alberto/fotociancio2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Ciancio Alegre, Luis Alberto.",
-                          "ancho":  585,
-                          "miniatura":  "fotos/optimizadas/archivo/ciancio-alegre-luis-alberto/foto-005-600.jpg"
-                      },
-                      {
                           "detalle":  "fotos/optimizadas/archivo/ciancio-alegre-luis-alberto/foto-006-1200.jpg",
                           "alto":  399,
                           "origen":  "Biografias/Ciancio, Luis Alberto/fotociancio3.jpg",
@@ -790,14 +742,6 @@
                           "alt":  "Fotografía de archivo asociada a la biografía de Ciancio Alegre, Luis Alberto.",
                           "ancho":  600,
                           "miniatura":  "fotos/optimizadas/archivo/ciancio-alegre-luis-alberto/foto-007-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/ciancio-alegre-luis-alberto/foto-008-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Ciancio, Luis Alberto/fotociancio5.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Ciancio Alegre, Luis Alberto.",
-                          "ancho":  423,
-                          "miniatura":  "fotos/optimizadas/archivo/ciancio-alegre-luis-alberto/foto-008-600.jpg"
                       }
                   ]
     },
@@ -896,86 +840,6 @@
                           "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
                           "ancho":  400,
                           "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-009-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-010-1200.jpg",
-                          "alto":  400,
-                          "origen":  "Biografias/De Livano, Corina/DSC_0014.JPG",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-010-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-011-1200.jpg",
-                          "alto":  400,
-                          "origen":  "Biografias/De Livano, Corina/DSC_0015.JPG",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-011-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-012-1200.jpg",
-                          "alto":  485,
-                          "origen":  "Biografias/De Livano, Corina/DSC_0016.JPG",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-012-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-013-1200.jpg",
-                          "alto":  400,
-                          "origen":  "Biografias/De Livano, Corina/DSC_0017.JPG",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-013-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-014-1200.jpg",
-                          "alto":  426,
-                          "origen":  "Biografias/De Livano, Corina/DSC_0022.JPG",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-014-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-015-1200.jpg",
-                          "alto":  488,
-                          "origen":  "Biografias/De Livano, Corina/DSC_0023.JPG",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-015-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-016-1200.jpg",
-                          "alto":  400,
-                          "origen":  "Biografias/De Livano, Corina/DSC_0034.JPG",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-016-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-017-1200.jpg",
-                          "alto":  413,
-                          "origen":  "Biografias/De Livano, Corina/DSC_0042.JPG",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-017-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-018-1200.jpg",
-                          "alto":  417,
-                          "origen":  "Biografias/De Livano, Corina/DSC_0046.JPG",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-018-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-019-1200.jpg",
-                          "alto":  464,
-                          "origen":  "Biografias/De Livano, Corina/DSC_0049.JPG",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-019-600.jpg"
                       },
                       {
                           "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-020-1200.jpg",
@@ -1291,30 +1155,6 @@
                           "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-015-600.jpg"
                       },
                       {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-016-1200.jpg",
-                          "alto":  450,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102154486.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-016-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-017-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102202748~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  454,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-017-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-018-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102212143.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  450,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-018-600.jpg"
-                      },
-                      {
                           "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-019-1200.jpg",
                           "alto":  600,
                           "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102229174.jpg",
@@ -1465,22 +1305,6 @@
                           "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
                           "ancho":  416,
                           "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-037-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-038-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20240919-WA0051.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  465,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-038-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-039-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20240919-WA0052.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  551,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-039-600.jpg"
                       },
                       {
                           "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-040-1200.jpg",
@@ -2013,14 +1837,6 @@
         "id":  "piovoso-mengarelli-antonio-enrique",
         "fotos":  [
                       {
-                          "detalle":  "fotos/optimizadas/archivo/piovoso-mengarelli-antonio-enrique/foto-001-1200.jpg",
-                          "alto":  445,
-                          "origen":  "Biografias/Piovoso, Antonio Enrique/piovoso edlp.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Piovoso Mengarelli, Antonio Enrique.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/piovoso-mengarelli-antonio-enrique/foto-001-600.jpg"
-                      },
-                      {
                           "detalle":  "fotos/optimizadas/archivo/piovoso-mengarelli-antonio-enrique/foto-002-1200.jpg",
                           "alto":  338,
                           "origen":  "Biografias/Piovoso, Antonio Enrique/Piovoso en Peñarol.jpg",
@@ -2216,14 +2032,6 @@
                           "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
                           "ancho":  600,
                           "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-020-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-021-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Raverta, María Inés/WhatsApp Image 2025-08-29 at 3.29.02 PM.jpeg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
-                          "ancho":  397,
-                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-021-600.jpg"
                       }
                   ]
     },

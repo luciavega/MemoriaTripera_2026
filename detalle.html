@@ -17,7 +17,42 @@
     <script src="nav.js" defer></script>
     <script src="youtube-lazy.js" defer></script>
     <script src="glosario.js"></script>
+    <script src="biografias.js" defer></script>
     <style>
+        .bio-layout {
+            width: min(calc(100% - 2 * var(--space-page)), 1360px);
+        }
+
+        .bio-resultados-laterales {
+            max-height: 16rem;
+            overflow: auto;
+            padding-left: 1.25rem;
+        }
+
+        .bio-resultados-laterales a {
+            color: var(--color-primary);
+        }
+
+        .bio-resultados-laterales [aria-current="page"] {
+            font-weight: 700;
+        }
+
+        #detalle-container .bio-text-flow > p {
+            margin: 0 0 1em;
+            white-space: pre-wrap;
+        }
+
+        #detalle-container #bio-texto mark {
+            padding: 0.05em 0.12em;
+            background: rgba(var(--color-primary-rgb), 0.12);
+            color: inherit;
+        }
+
+        #detalle-container .bio-img.bio-retrato-completo {
+            object-fit: contain;
+            object-position: center;
+        }
+
         .bio-header {
             margin: 2rem auto 0;
             width: min(100%, 72rem);
@@ -145,10 +180,10 @@
 <header class="encabezado">
     <img class="encabezado-rasgado" src="recursos/Header.svg" alt="" aria-hidden="true">
     <div class="contenido-header">
-        <a class="logo" href="./index.html" aria-label="Memoria Tripera — Inicio">
+        <div class="logo">
             <img src="./logo_club.png" alt="" width="244" height="374">
             <span class="logo-nombre">Memoria<br>Tripera</span>
-        </a>
+        </div>
         <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Abrir menú de navegación">
             <span class="nav-toggle-label">Menú</span>
             <span class="nav-toggle-lines" aria-hidden="true"><span></span><span></span><span></span></span>
@@ -166,9 +201,15 @@
     </div>
 </header>
 
-<main id="detalle-container">
-    <h1 id="detalle-status">Biografía</h1>
-    <p role="status" aria-live="polite">Cargando biografía…</p>
+<main class="contenedor-principal bio-layout">
+    <aside class="sidebar" data-filtros-biografias aria-label="Filtros de biografías">
+        <p id="estado-resultados" role="status" aria-live="polite">Cargando biografías…</p>
+        <ul class="bio-resultados-laterales" id="grid" aria-label="Resultados de biografías" aria-busy="true" hidden></ul>
+    </aside>
+    <div id="detalle-container">
+        <h1 id="detalle-status">Biografía</h1>
+        <p role="status" aria-live="polite">Cargando biografía…</p>
+    </div>
 </main>
 
 <dialog class="bio-image-dialog" id="bio-image-dialog" aria-label="Fotografía ampliada">
@@ -181,7 +222,6 @@
 <script>
 const params = new URLSearchParams(location.search);
 const id = params.get('id');
-const filtrosGuardados = params.get('filtros') || '';
 const visorFoto = document.getElementById('bio-image-dialog');
 const fotoCompleta = document.getElementById('bio-image-full');
 let fotoActivadora = null;
@@ -213,13 +253,14 @@ function escaparHTML(valor) {
 }
 
 function urlBiografias() {
-    const query = new URLSearchParams(filtrosGuardados).toString();
+    const query = new URLSearchParams(new URLSearchParams(location.search).get('filtros') || '').toString();
     return `biografias.html${query ? `?${query}` : ''}`;
 }
 
 function urlDetalle(persona) {
     const parametros = new URLSearchParams({ id: persona.id });
-    if (filtrosGuardados) parametros.set('filtros', new URLSearchParams(filtrosGuardados).toString());
+    const filtrosGuardados = new URLSearchParams(location.search).get('filtros');
+    if (filtrosGuardados) parametros.set('filtros', filtrosGuardados);
     return `detalle.html?${parametros.toString()}`;
 }
 
@@ -620,9 +661,9 @@ Promise.all([
             : '';
 
     const fotoOriginal = p.foto.replace(/\\/g, '/');
-    const fotoGrande = /\.webp$/i.test(fotoOriginal)
+    const fotoGrande = p.foto_bio || (/\.webp$/i.test(fotoOriginal)
       ? fotoOriginal
-      : `fotos/optimizadas/${p.id}-1200.jpg`;
+      : `fotos/optimizadas/${p.id}-1200.jpg`);
     const fotosAdicionales = galerias.find(galeria => galeria.id === p.id)?.fotos || [];
     const construirFiguraAdicional = foto => `
       <figure class="bio-inline-photo">
@@ -682,20 +723,17 @@ Promise.all([
         </div>
       </section>`;
     const construirTextoConFotos = (texto, fotos) => {
-      if (!fotos.length) {
-        return texto;
-      }
-
-      const parrafos = texto.split(/\r?\n\s*\r?\n/);
+      const parrafos = texto.trim().split(/(?:\s*<br\s*\/?>){2,}|\r?\n[ \t]*\r?\n+/i).filter(Boolean);
       const posicion = Math.ceil(parrafos.length / 2);
-      const galeria = fotos.length === 1
+      const galeria = fotos.length === 0 ? '' : fotos.length === 1
         ? construirFiguraAdicional(fotos[0])
         : construirCarrusel(fotos);
 
       const textoConParrafos = parrafos
-        .map((parrafo, indice) =>
-          `<p>${parrafo}</p>${indice + 1 === posicion ? galeria : ''}`
-        )
+        .map((parrafo, indice) => {
+          const destacado = parrafo.replace(/<strong>([^<]+)<\/strong>/gi, '<strong><mark>$1</mark></strong>');
+          return `<p>${destacado}</p>${indice + 1 === posicion ? galeria : ''}`;
+        })
         .join('\n\n');
       return `<div class="bio-text-flow">${textoConParrafos}</div>`;
     };
@@ -715,7 +753,7 @@ Promise.all([
       <div class="bio-header">
         <div class="bio-top">
           <button class="bio-image-trigger" type="button" aria-label="Ampliar fotografía de ${escaparHTML(p.nombre)}">
-            <img src="${fotoGrande}" alt="Retrato de ${escaparHTML(p.nombre)}" class="bio-img" decoding="async">
+            <img src="${escaparHTML(fotoGrande)}" alt="Retrato de ${escaparHTML(p.nombre)}" class="bio-img${p.retrato_completo ? ' bio-retrato-completo' : ''}" decoding="async">
           </button>
           <div class="bio-info">
             <h1 id="bio-id">${escaparHTML(p.nombre)}</h1>
