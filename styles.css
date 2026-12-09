@@ -1512,12 +1512,11 @@ iframe,
 
 .banner-institucional {
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 0.75rem;
+  gap: clamp(0.75rem, 2vw, 1.25rem);
   min-width: 0;
-  min-height: 10rem;
+  min-height: 11rem;
   padding: clamp(0.75rem, 2vw, 1.5rem);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-sm);
@@ -1526,10 +1525,22 @@ iframe,
 
 .banner-institucional img {
   display: block;
-  width: min(100%, 16rem);
-  height: 7rem;
+  width: min(100%, 18rem);
+  max-height: 7rem;
+  height: auto;
   margin-inline: auto;
   object-fit: contain;
+}
+
+.banner-coordinadora {
+  justify-content: flex-start;
+}
+
+.banner-institucional .logo-coordinadora {
+  flex: none;
+  width: 6rem;
+  height: 6rem;
+  margin: 0;
 }
 
 .banner-institucional .nombre-institucional {
@@ -1540,25 +1551,31 @@ iframe,
   line-height: 1.3;
   text-wrap: balance;
   overflow-wrap: anywhere;
-  text-align: center;
+  text-align: left;
 }
 
-@media (max-width: 480px) {
+@media (max-width: 767px) {
   .banners-institucionales {
+    grid-template-columns: minmax(0, 1fr);
     gap: 0.75rem;
   }
 
   .banner-institucional {
-    min-height: 8rem;
+    min-height: 9rem;
     padding: 0.65rem;
   }
 
   .banner-institucional img {
-    height: 5rem;
+    max-height: 6rem;
+  }
+
+  .banner-institucional .logo-coordinadora {
+    width: 4.5rem;
+    height: 4.5rem;
   }
 
   .banner-institucional .nombre-institucional {
-    font-size: 0.85rem;
+    font-size: 0.95rem;
   }
 }
 
