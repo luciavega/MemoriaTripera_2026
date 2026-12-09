@@ -47,10 +47,6 @@
             margin: 0;
         }
 
-        #detalle-container .bio-subtitulo-word {
-            white-space: pre-wrap;
-        }
-
         #detalle-container #bio-texto mark {
             padding: 0.05em 0.12em;
             background: rgba(var(--color-primary-rgb), 0.12);
@@ -99,6 +95,11 @@
         #bio-subtitulo {
             margin-top: 0.3rem;
             font-style: italic;
+            text-wrap: balance;
+        }
+
+        #bio-subtitulo .bio-subtitulo-unidad {
+            white-space: nowrap;
         }
 
         #bio-texto {
@@ -780,6 +781,10 @@ Promise.all([
     const titulo = document.createElement('template');
     titulo.innerHTML = p.titulo_bio ?? escaparHTML(p.nombre);
     const nombreVisible = titulo.content.textContent.replace(/^\s*\d+\)\s*/, '').trim();
+    const subtituloVisible = escaparHTML(p.subtitulo || '').replace(
+      /\p{L}+(?:-\p{L}+)+[,.;:]?|\b[A-Z]{2,}[,.]/gu,
+      '<span class="bio-subtitulo-unidad">$&</span>'
+    );
 
     document.title = `${p.nombre} | Memoria Tripera`;
     const descripcion = `${p.nombre}${p.subtitulo ? `: ${p.subtitulo}` : ''} | Memoria Tripera`;
@@ -801,7 +806,7 @@ Promise.all([
           </button>
           <div class="bio-info">
             <h1 id="bio-id">${escaparHTML(nombreVisible)}</h1>
-            <div id="bio-subtitulo"${p.titulo_bio ? ' class="bio-subtitulo-word"' : ''}>${p.subtitulo_bio ?? escaparHTML(p.subtitulo || '')}</div>
+            <div id="bio-subtitulo">${subtituloVisible}</div>
           </div>
         </div>
         <div id="bio-texto">${construirTextoConFotos(p.texto, fotosAdicionales, Boolean(p.titulo_bio))}</div>

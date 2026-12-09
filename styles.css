@@ -1530,6 +1530,13 @@ iframe,
   width: min(100%, 30rem);
 }
 
+.banner-institucional .logo-unlp,
+.banner-institucional .logo-ddhh-provincia {
+  width: min(100%, 18rem);
+  margin-inline: auto;
+  object-fit: contain;
+}
+
 .banner-institucional .logo-coordinadora {
   flex: none;
   width: clamp(3.5rem, 15vw, 5.75rem);
@@ -3155,13 +3162,23 @@ body {
   margin-inline: auto;
 }
 
+.camino-figura {
+  width: min(100%, 48rem);
+  margin: clamp(1.5rem, 4vw, 3rem) auto;
+}
+
 .camino-foto {
   display: block;
-  width: min(100%, 48rem);
+  width: 100%;
   height: auto;
-  margin: clamp(1.5rem, 4vw, 3rem) auto;
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-card);
+}
+
+.camino-figura figcaption {
+  margin-top: 0.85rem;
+  color: var(--color-muted);
+  font-size: 0.95rem;
 }
 
 .texto-intro .camino-enlace {

@@ -727,82 +727,66 @@
                   ]
     },
     {
-        "id":  "de-livano-jorge-corina",
-        "fotos":  [
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-003-1200.jpg",
-                          "alto":  400,
-                          "origen":  "Biografias/De Livano, Corina/bariloche 3.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-003-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-006-1200.jpg",
-                          "alto":  400,
-                          "origen":  "Biografias/De Livano, Corina/Bariloche 6.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-006-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-007-1200.jpg",
-                          "alto":  400,
-                          "origen":  "Biografias/De Livano, Corina/cartel.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-007-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-008-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/De Livano, Corina/Corina de Livano foto.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-008-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-009-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/De Livano, Corina/Demian.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  400,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-009-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-025-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/De Livano, Corina/Ficha de livano.jpeg",
-                          "alt":  "Ficha de socia de Corina De Livano Jorge.",
-                          "ancho":  385,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-025-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-026-1200.jpg",
-                          "alto":  407,
-                          "origen":  "Biografias/De Livano, Corina/Foto Corina.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-026-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-027-1200.jpg",
-                          "alto":  438,
-                          "origen":  "Biografias/De Livano, Corina/GEBA  Sede Jorge Newbery 1970 - Corina de Livano N18.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-027-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-028-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/De Livano, Corina/voley gimnasia 1971.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-028-600.jpg"
-                      }
-                  ]
-    },
+    "id":  "de-livano-jorge-corina",
+    "fotos":  [
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-003-1200.jpg",
+                      "alto":  400,
+                      "origen":  "Biografias/De Livano, Corina/bariloche 3.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-003-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-006-1200.jpg",
+                      "alto":  400,
+                      "origen":  "Biografias/De Livano, Corina/Bariloche 6.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-006-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-008-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/De Livano, Corina/Corina de Livano foto.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-008-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-025-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/De Livano, Corina/Ficha de livano.jpeg",
+                      "alt":  "Ficha de socia de Corina De Livano Jorge.",
+                      "ancho":  385,
+                      "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-025-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-026-1200.jpg",
+                      "alto":  407,
+                      "origen":  "Biografias/De Livano, Corina/Foto Corina.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-026-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-027-1200.jpg",
+                      "alto":  438,
+                      "origen":  "Biografias/De Livano, Corina/GEBA  Sede Jorge Newbery 1970 - Corina de Livano N18.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-027-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-028-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/De Livano, Corina/voley gimnasia 1971.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-028-600.jpg"
+                  }
+              ]
+},
     {
         "id":  "disalvo-di-francesco-pedro-alfredo",
         "fotos":  [
@@ -870,402 +854,346 @@
                   ]
     },
     {
-        "id":  "guadix-vignau-gervasio-martin",
-        "fotos":  [
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-001-1200.jpg",
-                          "alto":  451,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/36247865_10213910507694255_980079556620713984_n.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-001-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-002-1200.jpg",
-                          "alto":  450,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/36306551_10213911689123790_7465868842351198208_n.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-002-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-003-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/36329121_10213911690123815_3094562153386999808_n.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  447,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-003-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-004-1200.jpg",
-                          "alto":  385,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/Foto de Dolores.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-004-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-005-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/Foto de Luli 🌻.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  450,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-005-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-006-1200.jpg",
-                          "alto":  413,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/Foto de Luli.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-006-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-007-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201021_202712886.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  450,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-007-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-008-1200.jpg",
-                          "alto":  450,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_101813108.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-008-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-009-1200.jpg",
-                          "alto":  450,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_101824695~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-009-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-010-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_101909317_BURST001~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  545,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-010-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-011-1200.jpg",
-                          "alto":  450,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102019140.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-011-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-012-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102031216_BURST001~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  450,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-012-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-013-1200.jpg",
-                          "alto":  413,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102042917~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-013-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-014-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102058942.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  450,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-014-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-015-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102127246.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  450,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-015-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-019-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102229174.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  450,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-019-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-020-1200.jpg",
-                          "alto":  450,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102251380~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-020-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-021-1200.jpg",
-                          "alto":  253,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102317496~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-021-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-022-1200.jpg",
-                          "alto":  279,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102440272~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-022-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-023-1200.jpg",
-                          "alto":  450,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102451776~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-023-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-024-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102517369~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  282,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-024-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-026-1200.jpg",
-                          "alto":  450,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102840303~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-026-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-027-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_103019856~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  576,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-027-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-028-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_103652632.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  450,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-028-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-029-1200.jpg",
-                          "alto":  243,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_113214661~3.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-029-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-031-1200.jpg",
-                          "alto":  425,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/img189.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-031-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-032-1200.jpg",
-                          "alto":  414,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/img190.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-032-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-033-1200.jpg",
-                          "alto":  425,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/img193.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-033-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-034-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20201021-WA0012.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  390,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-034-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-035-1200.jpg",
-                          "alto":  450,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20201024-WA0012~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-035-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-036-1200.jpg",
-                          "alto":  450,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20201024-WA0013~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-036-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-037-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20240919-WA0020.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  416,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-037-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-040-1200.jpg",
-                          "alto":  450,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20240919-WA0086.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-040-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-041-1200.jpg",
-                          "alto":  384,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20240919-WA0087.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-041-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-043-1200.jpg",
-                          "alto":  450,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20240919-WA0109.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-043-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-044-1200.jpg",
-                          "alto":  450,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20240919-WA0110.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-044-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-045-1200.jpg",
-                          "alto":  450,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20240919-WA0111.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-045-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-046-1200.jpg",
-                          "alto":  450,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20240919-WA0113.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-046-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-047-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20240919-WA0114.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  450,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-047-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-048-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20240919-WA0115.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  337,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-048-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-049-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20240919-WA0116.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  501,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-049-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-050-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20240919-WA0117.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  494,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-050-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-051-600.jpg",
-                          "alto":  591,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20240919-WA0120.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  400,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-051-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-052-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20241021-WA0000.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  406,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-052-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-053-1200.jpg",
-                          "alto":  450,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20241021-WA0001.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-053-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-054-1200.jpg",
-                          "alto":  450,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20241109-WA0043.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-054-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-056-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20241109-WA0045.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  564,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-056-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-057-600.jpg",
-                          "alto":  269,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/thumbnail (2).jpeg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  400,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-057-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-058-600.jpg",
-                          "alto":  512,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/unnamed-1.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  357,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-058-600.jpg"
-                      }
-                  ]
-    },
+    "id":  "guadix-vignau-gervasio-martin",
+    "fotos":  [
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-001-1200.jpg",
+                      "alto":  451,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/36247865_10213910507694255_980079556620713984_n.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-001-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-002-1200.jpg",
+                      "alto":  450,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/36306551_10213911689123790_7465868842351198208_n.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-002-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-003-1200.jpg",
+                      "alto":  447,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/36329121_10213911690123815_3094562153386999808_n.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-003-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-004-1200.jpg",
+                      "alto":  385,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/Foto de Dolores.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-004-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-005-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/Foto de Luli 🌻.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  450,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-005-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-006-1200.jpg",
+                      "alto":  413,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/Foto de Luli.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-006-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-007-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201021_202712886.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  450,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-007-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-008-1200.jpg",
+                      "alto":  450,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_101813108.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-008-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-009-1200.jpg",
+                      "alto":  450,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_101824695~2.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-009-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-010-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_101909317_BURST001~2.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  545,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-010-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-012-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102031216_BURST001~2.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  450,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-012-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-013-1200.jpg",
+                      "alto":  413,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102042917~2.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-013-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-014-1200.jpg",
+                      "alto":  450,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102058942.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-014-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-015-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102127246.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  450,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-015-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-019-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102229174.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  450,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-019-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-020-1200.jpg",
+                      "alto":  450,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102251380~2.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-020-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-021-1200.jpg",
+                      "alto":  253,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102317496~2.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-021-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-022-1200.jpg",
+                      "alto":  279,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102440272~2.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-022-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-023-1200.jpg",
+                      "alto":  450,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102451776~2.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-023-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-024-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102517369~2.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  282,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-024-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-026-1200.jpg",
+                      "alto":  450,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102840303~2.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-026-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-027-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_103019856~2.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  576,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-027-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-029-1200.jpg",
+                      "alto":  243,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_113214661~3.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-029-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-031-1200.jpg",
+                      "alto":  425,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/img189.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-031-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-032-1200.jpg",
+                      "alto":  414,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/img190.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-032-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-033-1200.jpg",
+                      "alto":  425,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/img193.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-033-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-034-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20201021-WA0012.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  390,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-034-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-035-1200.jpg",
+                      "alto":  450,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20201024-WA0012~2.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-035-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-036-1200.jpg",
+                      "alto":  450,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20201024-WA0013~2.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-036-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-037-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20240919-WA0020.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  416,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-037-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-040-1200.jpg",
+                      "alto":  450,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20240919-WA0086.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-040-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-041-1200.jpg",
+                      "alto":  384,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20240919-WA0087.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-041-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-043-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20240919-WA0109.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  450,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-043-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-044-1200.jpg",
+                      "alto":  450,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20240919-WA0110.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-044-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-045-1200.jpg",
+                      "alto":  450,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20240919-WA0111.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-045-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-048-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20240919-WA0115.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  337,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-048-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-051-600.jpg",
+                      "alto":  591,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20240919-WA0120.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  400,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-051-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-052-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20241021-WA0000.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  406,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-052-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-053-1200.jpg",
+                      "alto":  450,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20241021-WA0001.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-053-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-056-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20241109-WA0045.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  564,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-056-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-057-600.jpg",
+                      "alto":  269,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/thumbnail (2).jpeg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  400,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-057-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-058-600.jpg",
+                      "alto":  512,
+                      "origen":  "Biografias/Guadix, Martin Gervasio/unnamed-1.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
+                      "ancho":  357,
+                      "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-058-600.jpg"
+                  }
+              ]
+},
     {
         "id":  "guzner-lorenzo-ana-maria",
         "fotos":  [
@@ -1381,82 +1309,58 @@
                   ]
     },
     {
-        "id":  "lopez-muntaner-francisco-bartolome",
-        "fotos":  [
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-002-1200.jpg",
-                          "alto":  338,
-                          "origen":  "Biografias/López Muntaner, Francisco Bartolomé/IMG_20220910_151926729_HDR.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de López Muntaner, Francisco Bartolomé.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-002-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-005-1200.jpg",
-                          "alto":  338,
-                          "origen":  "Biografias/López Muntaner, Francisco Bartolomé/IMG_20220910_152028065_HDR.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de López Muntaner, Francisco Bartolomé.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-005-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-007-1200.jpg",
-                          "alto":  338,
-                          "origen":  "Biografias/López Muntaner, Francisco Bartolomé/IMG_20220910_153317577.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de López Muntaner, Francisco Bartolomé.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-007-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-008-1200.jpg",
-                          "alto":  450,
-                          "origen":  "Biografias/López Muntaner, Francisco Bartolomé/IMG-20220901-WA0124.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de López Muntaner, Francisco Bartolomé.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-008-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-009-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/López Muntaner, Francisco Bartolomé/IMG-20220901-WA0125.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de López Muntaner, Francisco Bartolomé.",
-                          "ancho":  450,
-                          "miniatura":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-009-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-010-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/López Muntaner, Francisco Bartolomé/IMG-20220901-WA0126.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de López Muntaner, Francisco Bartolomé.",
-                          "ancho":  450,
-                          "miniatura":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-010-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-011-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/López Muntaner, Francisco Bartolomé/IMG-20220901-WA0127.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de López Muntaner, Francisco Bartolomé.",
-                          "ancho":  450,
-                          "miniatura":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-011-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-012-1200.jpg",
-                          "alto":  450,
-                          "origen":  "Biografias/López Muntaner, Francisco Bartolomé/IMG-20220909-WA0037.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de López Muntaner, Francisco Bartolomé.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-012-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-013-1200.jpg",
-                          "alto":  565,
-                          "origen":  "Biografias/López Muntaner, Francisco Bartolomé/lopez-muntaner01.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de López Muntaner, Francisco Bartolomé.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-013-600.jpg"
-                      }
-                  ]
-    },
+    "id":  "lopez-muntaner-francisco-bartolome",
+    "fotos":  [
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-008-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/López Muntaner, Francisco Bartolomé/IMG-20220901-WA0124.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de López Muntaner, Francisco Bartolomé.",
+                      "ancho":  450,
+                      "miniatura":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-008-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-009-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/López Muntaner, Francisco Bartolomé/IMG-20220901-WA0125.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de López Muntaner, Francisco Bartolomé.",
+                      "ancho":  450,
+                      "miniatura":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-009-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-010-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/López Muntaner, Francisco Bartolomé/IMG-20220901-WA0126.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de López Muntaner, Francisco Bartolomé.",
+                      "ancho":  450,
+                      "miniatura":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-010-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-011-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/López Muntaner, Francisco Bartolomé/IMG-20220901-WA0127.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de López Muntaner, Francisco Bartolomé.",
+                      "ancho":  450,
+                      "miniatura":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-011-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-012-1200.jpg",
+                      "alto":  450,
+                      "origen":  "Biografias/López Muntaner, Francisco Bartolomé/IMG-20220909-WA0037.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de López Muntaner, Francisco Bartolomé.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-012-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-013-1200.jpg",
+                      "alto":  565,
+                      "origen":  "Biografias/López Muntaner, Francisco Bartolomé/lopez-muntaner01.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de López Muntaner, Francisco Bartolomé.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-013-600.jpg"
+                  }
+              ]
+},
     {
         "id":  "loyola-gonzalez-de-paz-luisa-mabel",
         "fotos":  [
@@ -1600,154 +1504,122 @@
                   ]
     },
     {
-        "id":  "raverta-gorostiague-maria-ines",
-        "fotos":  [
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-001-1200.jpg",
-                          "alto":  410,
-                          "origen":  "Biografias/Raverta, María Inés/Casamiento de María Inés.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-001-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-002-1200.jpg",
-                          "alto":  428,
-                          "origen":  "Biografias/Raverta, María Inés/Con Liliana Goldenberg.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-002-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-003-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Raverta, María Inés/Despedida de la Argentina.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
-                          "ancho":  596,
-                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-003-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-004-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Raverta, María Inés/En Tolosa (España) 1.jpeg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
-                          "ancho":  398,
-                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-004-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-006-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Raverta, María Inés/En Tolosa (España) 3.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
-                          "ancho":  394,
-                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-006-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-007-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Raverta, María Inés/En Tolosa (España) 4.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
-                          "ancho":  401,
-                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-007-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-008-1200.jpg",
-                          "alto":  421,
-                          "origen":  "Biografias/Raverta, María Inés/Fernanda y María Inés_.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-008-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-009-1200.jpg",
-                          "alto":  417,
-                          "origen":  "Biografias/Raverta, María Inés/Los Molfino y Ana María.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-009-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-015-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Raverta, María Inés/WhatsApp Image 2025-08-29 at 3.22.49 PM.jpeg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
-                          "ancho":  398,
-                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-015-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-016-1200.jpg",
-                          "alto":  482,
-                          "origen":  "Biografias/Raverta, María Inés/WhatsApp Image 2025-08-29 at 3.23.59 PM.jpeg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-016-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-017-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Raverta, María Inés/WhatsApp Image 2025-08-29 at 3.25.02 PM.jpeg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
-                          "ancho":  410,
-                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-017-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-018-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Raverta, María Inés/WhatsApp Image 2025-08-29 at 3.25.29 PM.jpeg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
-                          "ancho":  442,
-                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-018-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-019-1200.jpg",
-                          "alto":  434,
-                          "origen":  "Biografias/Raverta, María Inés/WhatsApp Image 2025-08-29 at 3.26.40 PM.jpeg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-019-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-020-1200.jpg",
-                          "alto":  446,
-                          "origen":  "Biografias/Raverta, María Inés/WhatsApp Image 2025-08-29 at 3.28.36 PM.jpeg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-020-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/retrato-de-archivo-verificado-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Raverta, María Inés/archivo-revisado/Retrato de infancia de la ficha de María Inés Raverta.jpg",
-                          "alt":  "Retrato de infancia de María Inés Raverta Gorostiague conservado en su ficha de socia.",
-                          "ancho":  492,
-                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/retrato-de-archivo-verificado-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/pendiente-revisado-tolosa-02-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Raverta, María Inés/En Tolosa (España) 2.jpg",
-                          "alt":  "María Inés Raverta Gorostiague en Tolosa, España.",
-                          "ancho":  403,
-                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/pendiente-revisado-tolosa-02-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/pendiente-revisado-desaguadero-1980-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Raverta, María Inés/archivo-revisado/Raverta - Desaguadero 1980 - foto del PDF página 298.jpg",
-                          "alt":  "María Inés Raverta Gorostiague en Desaguadero, 1980. Fotografía reproducida en Muerte en el Pentagonito, página 298 del PDF.",
-                          "ancho":  249,
-                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/pendiente-revisado-desaguadero-1980-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/pendiente-revisado-retrato-en-libertad-600.jpg",
-                          "alto":  250,
-                          "origen":  "Biografias/Raverta, María Inés/archivo-revisado/Raverta - retrato en libertad - foto del PDF página 298.jpg",
-                          "alt":  "Retrato de María Inés Raverta Gorostiague en libertad. Fotografía reproducida en Muerte en el Pentagonito, página 298 del PDF.",
-                          "ancho":  206,
-                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/pendiente-revisado-retrato-en-libertad-600.jpg"
-                      }
-                  ]
-    },
+    "id":  "raverta-gorostiague-maria-ines",
+    "fotos":  [
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-001-1200.jpg",
+                      "alto":  410,
+                      "origen":  "Biografias/Raverta, María Inés/Casamiento de María Inés.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-001-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-002-1200.jpg",
+                      "alto":  428,
+                      "origen":  "Biografias/Raverta, María Inés/Con Liliana Goldenberg.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-002-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-004-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/Raverta, María Inés/En Tolosa (España) 1.jpeg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
+                      "ancho":  398,
+                      "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-004-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-006-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/Raverta, María Inés/En Tolosa (España) 3.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
+                      "ancho":  394,
+                      "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-006-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-007-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/Raverta, María Inés/En Tolosa (España) 4.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
+                      "ancho":  401,
+                      "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-007-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-008-1200.jpg",
+                      "alto":  421,
+                      "origen":  "Biografias/Raverta, María Inés/Fernanda y María Inés_.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-008-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-009-1200.jpg",
+                      "alto":  417,
+                      "origen":  "Biografias/Raverta, María Inés/Los Molfino y Ana María.jpg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-009-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-015-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/Raverta, María Inés/WhatsApp Image 2025-08-29 at 3.22.49 PM.jpeg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
+                      "ancho":  398,
+                      "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-015-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-016-1200.jpg",
+                      "alto":  482,
+                      "origen":  "Biografias/Raverta, María Inés/WhatsApp Image 2025-08-29 at 3.23.59 PM.jpeg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-016-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-018-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/Raverta, María Inés/WhatsApp Image 2025-08-29 at 3.25.29 PM.jpeg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
+                      "ancho":  442,
+                      "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-018-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-019-1200.jpg",
+                      "alto":  434,
+                      "origen":  "Biografias/Raverta, María Inés/WhatsApp Image 2025-08-29 at 3.26.40 PM.jpeg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-019-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-020-1200.jpg",
+                      "alto":  446,
+                      "origen":  "Biografias/Raverta, María Inés/WhatsApp Image 2025-08-29 at 3.28.36 PM.jpeg",
+                      "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
+                      "ancho":  600,
+                      "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-020-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/retrato-de-archivo-verificado-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/Raverta, María Inés/archivo-revisado/Retrato de infancia de la ficha de María Inés Raverta.jpg",
+                      "alt":  "Retrato de infancia de María Inés Raverta Gorostiague conservado en su ficha de socia.",
+                      "ancho":  492,
+                      "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/retrato-de-archivo-verificado-600.jpg"
+                  },
+                  {
+                      "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/pendiente-revisado-tolosa-02-1200.jpg",
+                      "alto":  600,
+                      "origen":  "Biografias/Raverta, María Inés/En Tolosa (España) 2.jpg",
+                      "alt":  "María Inés Raverta Gorostiague en Tolosa, España.",
+                      "ancho":  403,
+                      "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/pendiente-revisado-tolosa-02-600.jpg"
+                  }
+              ]
+},
     {
         "id":  "rivelli-branda-horacio-omar",
         "fotos":  [
@@ -2258,18 +2130,11 @@
                   ]
     },
     {
-        "id":  "salerno-hernandez-mario-enrique",
-        "fotos":  [
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/salerno-hernandez-mario-enrique/foto-revision-003-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Salerno, Mario Enrique/archivo-revisado/foto salerno.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Salerno Hernández, Mario Enrique.",
-                          "ancho":  418,
-                          "miniatura":  "fotos/optimizadas/archivo/salerno-hernandez-mario-enrique/foto-revision-003-600.jpg"
-                      }
-                  ]
-    },
+    "id":  "salerno-hernandez-mario-enrique",
+    "fotos":  [
+
+              ]
+},
     {
         "id":  "tello-biscayart-rafael-arnaldo",
         "fotos":  [

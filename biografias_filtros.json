@@ -263,7 +263,7 @@
         "id":  "bacchini-gomila-hector-federico",
         "nombre":  "Bacchini Gomila, Héctor Federico",
         "subtitulo":  "Sacerdote, músico y socio patrimonial del Club, detenido-desaparecido en 1976",
-        "foto":  "fotos/Foto Bacchini.jpg",
+        "foto":  "fotos//Foto Bacchini.jpg",
         "ano":  "1937",
         "provincia":  "caba",
         "nacimiento":  "CABA",
@@ -2288,54 +2288,56 @@
         "trabajo":  []
     },
     {
-        "id":  "raverta-gorostiague-maria-ines",
-        "nombre":  "Raverta Gorostiague, María Inés",
-        "subtitulo":  "Militante, docente y víctima del terrorismo de Estado",
-        "foto":  "fotos/Foto Raverta.jpg",
-        "ano":  "1956",
-        "provincia":  "buenos-aires",
-        "nacimiento":  "La Plata",
-        "primarios":  [
-            {
-                "label": "Colegio \"Nuestra Señora de la Misericordia\" (La Plata)",
-                "group": "PBA"
-            }
-        ],
-        "secundarios":  [
-            {
-                "label": "Colegio \"Nuestra Señora de la Misericordia\" (La Plata)",
-                "group": "PBA"
-            }
-        ],
-        "superiores":  [
+    "id":  "raverta-gorostiague-maria-ines",
+    "nombre":  "Raverta Gorostiague, María Inés",
+    "subtitulo":  "Militante, docente y víctima del terrorismo de Estado",
+    "foto":  "Biografias/Raverta, María Inés/Despedida de la Argentina.jpg",
+    "ano":  "1956",
+    "provincia":  "buenos-aires",
+    "nacimiento":  "La Plata",
+    "primarios":  [
+                      {
+                          "label":  "Colegio \"Nuestra Señora de la Misericordia\" (La Plata)",
+                          "group":  "PBA"
+                      }
+                  ],
+    "secundarios":  [
+                        {
+                            "label":  "Colegio \"Nuestra Señora de la Misericordia\" (La Plata)",
+                            "group":  "PBA"
+                        }
+                    ],
+    "superiores":  [
+
+                   ],
+    "militancia":  [
+                       "MAS",
+                       "UES",
+                       "Montoneros"
+                   ],
+    "ccdd":  [
+                 "Campo de Mayo (San Miguel)"
+             ],
+    "tipo_victima":  "Desaparecida",
+    "texto":  "María Inés Raverta Gorostiague, conocida como “la flaca Inés”, nació el 7 de abril de 1956 en La Plata. Hija de Elbio Argentino Raverta y Elvira María Gorostiague, tuvo dos hermanos, Horacio Elvio y Marta Beatríz. Vivió en la casa de la calle 3 e/ 34 y 35 N°120.\n\nRealizó sus estudios primarios y secundarios en el colegio de monjas “Nuestra Señora de la Misericordia”. Militó en el MAS durante el secundario, luego en la UES y posteriormente en Montoneros, siendo responsable del comando de comunicaciones y de logística de la organización.\n\nHincha de Gimnasia como su familia, jugó al voley en el Club entre 1970 y 1972. Estuvo en pareja con Mario Montoto, con quien se casó en 1975 y tuvo dos hijas: Fernanda (1976) y Ana María (1978). Trabajó como preceptora interina en el Liceo “Víctor Mercante” hasta su cierre e intervención.\n\nSu familia la recuerda como íntegra, solidaria, leal, sensible, divertida y deportista incluso en la manera de caminar.\n\nA los 21 años salió del país, y durante la llamada “Contraofensiva” se alojó en Lima, Perú, donde fue secuestrada el 12 de junio de 1980 a los 24 años. Estuvo detenida en los bungalows de Playa Hondable, utilizados como centro de torturas por militares peruanos y argentinos del Batallón 601. El 17 de junio fue trasladada a la frontera con Bolivia y luego llevada a Argentina, presumiblemente al CCDTyE “Campo de Mayo”.\n\nEn 2019 se le entregó a la familia el legajo reparado que da cuenta de su paso por el Liceo “Víctor Mercante”. En 2023, fue declarada Socia Honoraria del Club de Gimnasia y Esgrima La Plata.\n\nMaría Inés Raverta Gorostiague, en Gimnasia ¡Presente, siempre!",
+    "militancia_no_filtrable":  [
+
+                                ],
+    "genero":  "femenino",
+    "victima":  "1980 - Desaparición",
+    "gimnasia":  [
+                     "Hincha",
+                     "Socio/a",
+                     "Deportista - Voley"
+                 ],
+    "formo_parte_de":  [
 
                        ],
-        "militancia":  [
-            "MAS",
-            "UES",
-            "Montoneros"
-        ],
-        "ccdd":  [
-            "Campo de Mayo (San Miguel)"
-        ],
-        "tipo_victima":  "Desaparecida",
-        "texto":  "María Inés Raverta Gorostiague, conocida como “la flaca Inés”, nació el 7 de abril de 1956 en La Plata. Hija de Elbio Argentino Raverta y Elvira María Gorostiague, tuvo dos hermanos, Horacio Elvio y Marta Beatríz. Vivió en la casa de la calle 3 e/ 34 y 35 N°120.\n\nRealizó sus estudios primarios y secundarios en el colegio de monjas “Nuestra Señora de la Misericordia”. Militó en el MAS durante el secundario, luego en la UES y posteriormente en Montoneros, siendo responsable del comando de comunicaciones y de logística de la organización.\n\nHincha de Gimnasia como su familia, jugó al voley en el Club entre 1970 y 1972. Estuvo en pareja con Mario Montoto, con quien se casó en 1975 y tuvo dos hijas: Fernanda (1976) y Ana María (1978). Trabajó como preceptora interina en el Liceo “Víctor Mercante” hasta su cierre e intervención.\n\nSu familia la recuerda como íntegra, solidaria, leal, sensible, divertida y deportista incluso en la manera de caminar.\n\nA los 21 años salió del país, y durante la llamada “Contraofensiva” se alojó en Lima, Perú, donde fue secuestrada el 12 de junio de 1980 a los 24 años. Estuvo detenida en los bungalows de Playa Hondable, utilizados como centro de torturas por militares peruanos y argentinos del Batallón 601. El 17 de junio fue trasladada a la frontera con Bolivia y luego llevada a Argentina, presumiblemente al CCDTyE “Campo de Mayo”.\n\nEn 2019 se le entregó a la familia el legajo reparado que da cuenta de su paso por el Liceo “Víctor Mercante”. En 2023, fue declarada Socia Honoraria del Club de Gimnasia y Esgrima La Plata.\n\nMaría Inés Raverta Gorostiague, en Gimnasia ¡Presente, siempre!",
-        "militancia_no_filtrable":  [
-
-                                    ],
-        "genero":  "femenino",
-        "victima":  "1980 - Desaparición",
-        "gimnasia":  [
-            "Hincha",
-            "Socio/a",
-            "Deportista - Voley"
-        ],
-        "formo_parte_de":  [],
-        "trabajo":  [
-            "UNLP",
-            "Empleado/a de comercio"
-        ]
-    },
+    "trabajo":  [
+                    "UNLP",
+                    "Empleado/a de comercio"
+                ]
+},
     {
         "id":  "revoledo-mario-horacio",
         "nombre":  "Revoledo, Mario Horacio",
@@ -2702,7 +2704,7 @@
             "SIAP (La Plata)"
         ]
     },
-    {
+        {
         "id":  "tello-biscayart-pablo-daniel",
         "nombre":  "Tello Biscayart, Pablo Daniel",
         "subtitulo":  "Arquitecto, militante y trabajador desaparecido",
