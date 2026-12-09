@@ -36,8 +36,9 @@
             }
         ],
         "superiores":  [
-                           "Psicología UNLP"
-                       ],
+            "Humanidades (UNLP)",
+            "Psicología (UNLP)"
+        ],
         "militancia":  [
             "FJC",
             "UES",
@@ -53,11 +54,16 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1977",
+        "victima":  "1977 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Astillero Río Santiago (Ensenada)",
+            "Tornero"
+        ],
+        "nacimiento_planilla":  "Adolfo Alsina"
     },
     {
         "id":  "amuchastegui-messina-gladys-mabel",
@@ -95,11 +101,15 @@
 
                                     ],
         "genero":  "femenino",
-        "victima":  "DESAPARECIDO 1976",
+        "victima":  "1976 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Empleado/a doméstico/a",
+            "Empleado/a de comercio"
+        ]
     },
     {
         "id":  "arrua-lavochnik-nestor-edgardo",
@@ -117,8 +127,10 @@
             }
         ],
         "superiores":  [
-                           "Profesorado de Historia FaHCE"
-                       ],
+            "Magisterio (Normal N°1 “Mary O. Graham”)",
+            "Humanidades (UNLP)",
+            "Profesorado de Historia FaHCE"
+        ],
         "militancia":  [
             "JP"
         ],
@@ -131,12 +143,15 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1978",
+        "victima":  "1978 - Desaparición",
         "gimnasia":  [
             "Socio/a",
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Docencia (PBA)"
+        ]
     },
     {
         "id":  "attademo-abigail-armando",
@@ -159,9 +174,10 @@
             }
         ],
         "superiores":  [
-                           "Medicina FCM",
-                           "Zoología FCNyM"
-                       ],
+            "Naturales (UNLP)",
+            "Medicina (UNLP)",
+            "Zoología FCNyM"
+        ],
         "militancia":  [
             "PRT",
             "ERP"
@@ -176,7 +192,7 @@
                                         "ERP"
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1976",
+        "victima":  "1976 - Desaparición",
         "gimnasia":  [
             "Hincha",
             "Deportista - Pelota paleta",
@@ -184,6 +200,9 @@
         ],
         "formo_parte_de":  [
             "La Plata Rugby Club (Rugby)"
+        ],
+        "trabajo":  [
+            "Enfermero"
         ]
     },
     {
@@ -211,9 +230,10 @@
             }
         ],
         "superiores":  [
-                           "Medicina FCM",
-                           "Filosofía FaHCE"
-                       ],
+            "Humanidades (UNLP)",
+            "Medicina (UNLP)",
+            "Filosofía FaHCE"
+        ],
         "militancia":  [
             "FAR",
             "Montoneros",
@@ -228,12 +248,15 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1977",
+        "victima":  "1977 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
         "formo_parte_de":  [
             "La Plata Rugby Club (Rugby)"
+        ],
+        "trabajo":  [
+            "Frigorífico \"Swift\" (Berisso)"
         ]
     },
     {
@@ -252,10 +275,11 @@
             }
         ],
         "superiores":  [
-                           "Abadía de San Benito",
-                           "Conservatorio Gilardo Gilardi",
-                           "Composición y Órgano FDA"
-                       ],
+            "Artes (UNLP)",
+            "Abadia de San Benito (CABA)",
+            "Conservatorio de Música \"Gilardo Gilardi\" (La Plata)",
+            "Composición y Órgano FDA"
+        ],
         "militancia":  [],
         "ccdd":  [
             "Pozo de Arana (La Plata)",
@@ -267,13 +291,17 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "ASESINADO 1977",
+        "victima":  "1977 - Asesinato",
         "gimnasia":  [
             "Socio/a",
             "Socio/a patrimonial",
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Arquidiócesis de La Plata",
+            "Docencia (PBA)"
+        ]
     },
     {
         "id":  "balut-gianini-pablo-alberto",
@@ -314,12 +342,15 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "ASESINADO 1978",
+        "victima":  "1978 - Asesinato",
         "gimnasia":  [
             "Hincha"
         ],
         "formo_parte_de":  [
             "La Plata Rugby Club (Rugby)"
+        ],
+        "trabajo":  [
+            "Empleado/a de comercio"
         ]
     },
     {
@@ -343,12 +374,19 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "ASESINADO 1975",
+        "victima":  "1975 - Asesinato",
         "gimnasia":  [
             "Socio/a",
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Astillero Río Santiago (Ensenada)",
+            "Club Unión Vecinal (La Plata)",
+            "YPF (Ensenada)",
+            "Empleado de la construcción"
+        ],
+        "nacimiento_planilla":  "Santa Fe"
     },
     {
         "id":  "benitez-reguera-julio-fabian",
@@ -371,8 +409,8 @@
             }
         ],
         "superiores":  [
-                           "Arquitectura FAU"
-                       ],
+            "Arquitectura (UNLP)"
+        ],
         "militancia":  [
             "FAL22"
         ],
@@ -383,14 +421,15 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "ASESINADO 1977",
+        "victima":  "1977 - Asesinato",
         "gimnasia":  [
             "Hincha",
             "Deportista - Fútbol"
         ],
         "formo_parte_de":  [
             "Club Brandsen (La Plata) (Fútbol)"
-        ]
+        ],
+        "trabajo":  []
     },
     {
         "id":  "bossio-urriza-alberto-oscar",
@@ -413,8 +452,8 @@
             }
         ],
         "superiores":  [
-                           "Medicina FCM"
-                       ],
+            "Medicina (UNLP)"
+        ],
         "militancia":  [
             "Montoneros"
         ],
@@ -425,13 +464,19 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1976",
+        "victima":  "1976 - Desaparición",
         "gimnasia":  [
             "Socio/a",
             "Hincha",
             "Deportista - Atletismo"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "UNLP",
+            "Clinica del Este (La Plata)",
+            "Ministerio de Salud (PBA)",
+            "Municipalidad de La Plata"
+        ]
     },
     {
         "id":  "brawerman-zeff-alfredo-oscar",
@@ -454,8 +499,8 @@
             }
         ],
         "superiores":  [
-                           "Medicina"
-                       ],
+            "Económicas (UNLP)"
+        ],
         "militancia":  [
             "JUP"
         ],
@@ -468,7 +513,7 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1976",
+        "victima":  "1976 - Desaparición",
         "gimnasia":  [
             "Socio/a",
             "Hincha"
@@ -476,6 +521,12 @@
         "formo_parte_de":  [
             "Club de Ajedrez La Plata (Ajedrez)",
             "Max Nordau (La Plata)"
+        ],
+        "trabajo":  [
+            "Empleado/a de comercio"
+        ],
+        "superiores_anteriores":  [
+            "Medicina"
         ]
     },
     {
@@ -507,8 +558,9 @@
             }
         ],
         "superiores":  [
-                           "Educación Física FaHCE"
-                       ],
+            "Humanidades (UNLP)",
+            "Educación Física FaHCE"
+        ],
         "militancia":  [
             "JP",
             "JUP"
@@ -522,14 +574,15 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1977",
+        "victima":  "1977 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
         "formo_parte_de":  [
             "Club de Rugby Los Tilos (Rugby)",
             "Club Estudiantes de La Plata (Voley)"
-        ]
+        ],
+        "trabajo":  []
     },
     {
         "id":  "carrera-tomatti-ricardo-raul",
@@ -566,12 +619,15 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "ASESINADO 1975",
+        "victima":  "1975 - Asesinato",
         "gimnasia":  [
             "Hincha"
         ],
         "formo_parte_de":  [
             "Club de Rugby Los Tilos (Rugby)"
+        ],
+        "trabajo":  [
+            "Empleado de la construcción"
         ]
     },
     {
@@ -595,8 +651,8 @@
             }
         ],
         "superiores":  [
-                           "Ingeniería UNLP"
-                       ],
+            "Ingenieria (UNLP)"
+        ],
         "militancia":  [
             "PCML"
         ],
@@ -609,12 +665,16 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "ASESINADO 1977",
+        "victima":  "1977 - Asesinato",
         "gimnasia":  [
             "Hincha",
             "Deportista - Fútbol"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Dirección de Vialidad (PBA)",
+            "Empleado de la construcción"
+        ]
     },
     {
         "id":  "cena-campanaro-jorge-nestor",
@@ -652,12 +712,15 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "ASESINADO 1976",
+        "victima":  "1976 - Asesinato",
         "gimnasia":  [
             "Socio/a",
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "SIAP (La Plata)"
+        ]
     },
     {
         "id":  "corsiglia-daniele-hugo-arnaldo",
@@ -675,8 +738,8 @@
             }
         ],
         "superiores":  [
-                           "Arquitectura FAU"
-                       ],
+            "Arquitectura (UNLP)"
+        ],
         "militancia":  [
             "FAL22",
             "OCPO"
@@ -690,13 +753,17 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1977",
+        "victima":  "1977 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
         "formo_parte_de":  [
             "Club Union Vecinal (Basquet)",
             "Club Universitario de La Plata (Basquet)"
+        ],
+        "trabajo":  [
+            "Ministerio de Economía (PBA)",
+            "Dibujante"
         ]
     },
     {
@@ -720,8 +787,8 @@
             }
         ],
         "superiores":  [
-                           "Arquitectura FAU"
-                       ],
+            "Arquitectura (UNLP)"
+        ],
         "militancia":  [
             "Montoneros"
         ],
@@ -732,13 +799,18 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "ASESINADO 1976",
+        "victima":  "1976 - Asesinato",
         "gimnasia":  [
             "Socio/a",
             "Hincha"
         ],
         "formo_parte_de":  [
             "Club Atlético Estrella de Berisso"
+        ],
+        "trabajo":  [
+            "Fábrica Militar de Ácido Sulfúrico (Berisso)",
+            "Direccion de Menores (PBA)",
+            "UNLP"
         ]
     },
     {
@@ -762,9 +834,10 @@
             }
         ],
         "superiores":  [
-                           "Economía FCE",
-                           "Cinematografía FDA"
-                       ],
+            "Artes (UNLP)",
+            "Económicas (UNLP)",
+            "Cinematografía FDA"
+        ],
         "militancia":  [
             "JP",
             "Montoneros"
@@ -776,13 +849,16 @@
 
                                     ],
         "genero":  "femenino",
-        "victima":  "DESAPARECIDO 1977",
+        "victima":  "1977 - Desaparición",
         "gimnasia":  [
             "Socio/a",
             "Hincha",
             "Deportista - Voley"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Ministerio de Obras Públicas (PBA)"
+        ]
     },
     {
         "id":  "de-marco-busciacco-ambrosio-francisco",
@@ -805,8 +881,8 @@
             }
         ],
         "superiores":  [
-                           "Medicina FCM"
-                       ],
+            "Medicina (UNLP)"
+        ],
         "militancia":  [
             "JP"
         ],
@@ -820,11 +896,14 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1976",
+        "victima":  "1976 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Viajante de comercio"
+        ]
     },
     {
         "id":  "del-buono-alba-rosa-estela",
@@ -851,8 +930,8 @@
             }
         ],
         "superiores":  [
-                           "Psicología FaHCE"
-                       ],
+            "Psicología (UNLP)"
+        ],
         "militancia":  [
             "JP",
             "Montoneros"
@@ -864,12 +943,15 @@
 
                                     ],
         "genero":  "femenino",
-        "victima":  "DESAPARECIDO 1976",
+        "victima":  "1976 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
         "formo_parte_de":  [
             "Club Castelli de La Plata"
+        ],
+        "trabajo":  [
+            "Concejo Deliberante de La Plata"
         ]
     },
     {
@@ -893,8 +975,9 @@
             }
         ],
         "superiores":  [
-                           "Arquitectura FAU"
-                       ],
+            "Magisterio (Normal N°1 “Mary O. Graham”)",
+            "Arquitectura (UNLP)"
+        ],
         "militancia":  [
             "PRT"
         ],
@@ -908,11 +991,15 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1977",
+        "victima":  "1977 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Docencia (PBA)",
+            "Ministerio de Obras Públicas (PBA)"
+        ]
     },
     {
         "id":  "di-giacinti-torrillas-julio-cesar",
@@ -935,8 +1022,8 @@
             }
         ],
         "superiores":  [
-                           "Arquitectura FAU"
-                       ],
+            "Arquitectura (UNLP)"
+        ],
         "militancia":  [
             "JUP",
             "Montoneros"
@@ -948,13 +1035,14 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "ASESINADO 1978",
+        "victima":  "1978 - Asesinato",
         "gimnasia":  [
             "Socio/a",
             "Socio/a patrimonial",
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  []
     },
     {
         "id":  "disalvo-di-francesco-pedro-alfredo",
@@ -977,8 +1065,8 @@
             }
         ],
         "superiores":  [
-                           "Medicina FCM"
-                       ],
+            "Medicina (UNLP)"
+        ],
         "militancia":  [
             "PST"
         ],
@@ -992,14 +1080,15 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1977",
+        "victima":  "1977 - Desaparición",
         "gimnasia":  [
             "Deportista - Voley"
         ],
         "formo_parte_de":  [
             "Club Atlético Platense (La Plata) (Voley)",
             "Club Estudiantes de La Plata (Voley)"
-        ]
+        ],
+        "trabajo":  []
     },
     {
         "id":  "falcone-mendez-maria-claudia",
@@ -1037,11 +1126,12 @@
 
                                     ],
         "genero":  "femenino",
-        "victima":  "DESAPARECIDO 1976",
+        "victima":  "1976 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  []
     },
     {
         "id":  "fonseca-cuenca-nestor-narciso",
@@ -1059,9 +1149,10 @@
             }
         ],
         "superiores":  [
-                           "Abogacía FCJyS",
-                           "Cinematografía FDA"
-                       ],
+            "Artes (UNLP)",
+            "Derecho (UNLP)",
+            "Cinematografía FDA"
+        ],
         "militancia":  [
             "FURN",
             "ATE",
@@ -1076,11 +1167,16 @@
                                         "Cine Peronista"
                                     ],
         "genero":  "masculino",
-        "victima":  "ASESINADO 1978",
+        "victima":  "1978 - Asesinato",
         "gimnasia":  [
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Astillero Río Santiago (Ensenada)",
+            "Petroquimica \"Sudamericana\" (La Plata)",
+            "Frigorífico \"Swift\" (Berisso)"
+        ]
     },
     {
         "id":  "fueyo-pedraza-roberto-rene",
@@ -1111,8 +1207,9 @@
             }
         ],
         "superiores":  [
-                           "Historia FaHCE"
-                       ],
+            "Humanidades (UNLP)",
+            "Historia FaHCE"
+        ],
         "militancia":  [
             "JP",
             "JUP"
@@ -1126,12 +1223,16 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1976",
+        "victima":  "1976 - Desaparición",
         "gimnasia":  [
             "Socio/a",
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Docencia (PBA)",
+            "UNLP"
+        ]
     },
     {
         "id":  "giglio-valli-carlos-alberto",
@@ -1154,8 +1255,8 @@
             }
         ],
         "superiores":  [
-                           "Arquitectura FAU"
-                       ],
+            "Arquitectura (UNLP)"
+        ],
         "militancia":  [
             "PCML"
         ],
@@ -1168,11 +1269,14 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1976",
+        "victima":  "1976 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Arquitecto"
+        ]
     },
     {
         "id":  "guadix-vignau-gervasio-martin",
@@ -1199,8 +1303,8 @@
             }
         ],
         "superiores":  [
-                           "Arquitectura FAU"
-                       ],
+            "Arquitectura (UNLP)"
+        ],
         "militancia":  [
             "JUP",
             "Montoneros"
@@ -1214,13 +1318,14 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "ASESINADO 1980",
+        "victima":  "1980 - Asesinato",
         "gimnasia":  [
             "Socio/a",
             "Socio/a patrimonial",
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  []
     },
     {
         "id":  "guzner-lorenzo-ana-maria",
@@ -1243,8 +1348,9 @@
             }
         ],
         "superiores":  [
-                           "Técnica Bibliotecaria FaHCE"
-                       ],
+            "Humanidades (UNLP)",
+            "Técnica Bibliotecaria FaHCE"
+        ],
         "militancia":  [
             "ATULP",
             "PST"
@@ -1256,14 +1362,19 @@
 
                                     ],
         "genero":  "femenino",
-        "victima":  "ASESINADO 1975",
+        "victima":  "1975 - Asesinato",
         "gimnasia":  [
             "Socio/a",
             "Socio/a patrimonial",
             "Hincha",
             "Actividad - Coro"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "UNLP",
+            "Consejo Profesional de Contadores"
+        ],
+        "nacimiento_planilla":  "Ensenada"
     },
     {
         "id":  "itzigsohn-naymark-matilde",
@@ -1286,9 +1397,11 @@
             }
         ],
         "superiores":  [
-                           "Doctorado en Física",
-                           "Filosofía FaHCE"
-                       ],
+            "Exactas (UNLP)",
+            "Humanidades (UNLP)",
+            "Doctorado en Física",
+            "Filosofía FaHCE"
+        ],
         "militancia":  [
             "FJC",
             "PCR",
@@ -1305,12 +1418,15 @@
 
                                     ],
         "genero":  "femenino",
-        "victima":  "DESAPARECIDO 1977",
+        "victima":  "1977 - Desaparición",
         "gimnasia":  [
             "Socio/a",
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Astillero Río Santiago (Ensenada)"
+        ]
     },
     {
         "id":  "jauregui-juan-martin",
@@ -1336,11 +1452,16 @@
                                         "FRP"
                                     ],
         "genero":  "masculino",
-        "victima":  "ASESINADO 1975",
+        "victima":  "1975 - Asesinato",
         "gimnasia":  [
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Dirección de Vialidad (PBA)",
+            "Jornalero"
+        ],
+        "nacimiento_planilla":  "General Paz"
     },
     {
         "id":  "lara-perez-guillermo-antonio",
@@ -1363,9 +1484,11 @@
             }
         ],
         "superiores":  [
-                           "Sociología UBA",
-                           "FaHCE"
-                       ],
+            "Filosofía y Letras (UBA)",
+            "Academia Pitman",
+            "Sociología UBA",
+            "Humanidades (UNLP)"
+        ],
         "militancia":  [
             "PCML"
         ],
@@ -1376,13 +1499,16 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "ASESINADO 1976",
+        "victima":  "1976 - Asesinato",
         "gimnasia":  [
             "Socio/a",
             "Hincha",
             "Deportista - Esgrima"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Policia (PBA)"
+        ]
     },
     {
         "id":  "larcamon-garcia-amelia-ercilia",
@@ -1413,9 +1539,9 @@
             }
         ],
         "superiores":  [
-                           "Medicina FCM",
-                           "FaHCE"
-                       ],
+            "Medicina (UNLP)",
+            "Humanidades (UNLP)"
+        ],
         "militancia":  [
             "PCML"
         ],
@@ -1429,12 +1555,13 @@
 
                                     ],
         "genero":  "femenino",
-        "victima":  "DESAPARECIDO 1977",
+        "victima":  "1977 - Desaparición",
         "gimnasia":  [
             "Socio/a",
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  []
     },
     {
         "id":  "logiurato-alvarez-haroldo-santos",
@@ -1447,8 +1574,8 @@
         "primarios":  [],
         "secundarios":  [],
         "superiores":  [
-                           "Economía FCE"
-                       ],
+            "Económicas (UNLP)"
+        ],
         "militancia":  [
             "ATE",
             "JP",
@@ -1462,12 +1589,16 @@
                                         "CADHU"
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1977",
+        "victima":  "1977 - Desaparición",
         "gimnasia":  [
             "Socio/a",
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Ministerio de Salud (PBA)"
+        ],
+        "nacimiento_planilla":  "Azul"
     },
     {
         "id":  "logiurato-alvarez-luis-maria",
@@ -1498,11 +1629,14 @@
                                         "Resistencia Peronista"
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1977",
+        "victima":  "1977 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Empleado/a de comercio"
+        ]
     },
     {
         "id":  "logiurato-diaz-fabian-haroldo",
@@ -1537,11 +1671,12 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1977",
+        "victima":  "1977 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  []
     },
     {
         "id":  "lopez-muntaner-francisco-bartolome",
@@ -1583,13 +1718,14 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1976",
+        "victima":  "1976 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
         "formo_parte_de":  [
             "Club Universitario de La Plata (Rugby)"
-        ]
+        ],
+        "trabajo":  []
     },
     {
         "id":  "loyola-gonzalez-de-paz-luisa-mabel",
@@ -1619,11 +1755,14 @@
 
                                     ],
         "genero":  "femenino",
-        "victima":  "DESAPARECIDO 1977",
+        "victima":  "1977 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Empleada fabril"
+        ]
     },
     {
         "id":  "matamoros-lopez-julio-alberto",
@@ -1646,9 +1785,9 @@
             }
         ],
         "superiores":  [
-                           "Medicina FCM",
-                           "Derecho FCJyS"
-                       ],
+            "Medicina (UNLP)",
+            "Derecho (UNLP)"
+        ],
         "militancia":  [
             "PST"
         ],
@@ -1661,7 +1800,7 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "ASESINADO 1977",
+        "victima":  "1977 - Asesinato",
         "gimnasia":  [
             "Socio/a",
             "Socio/a patrimonial",
@@ -1669,6 +1808,9 @@
         ],
         "formo_parte_de":  [
             "Club de Rugby Los Tilos (Rugby)"
+        ],
+        "trabajo":  [
+            "Banco de Crédito Comercial de La Plata"
         ]
     },
     {
@@ -1696,8 +1838,8 @@
             }
         ],
         "superiores":  [
-                           "Arquitectura FAU"
-                       ],
+            "Arquitectura (UNLP)"
+        ],
         "militancia":  [
             "JTP",
             "Montoneros"
@@ -1709,12 +1851,15 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1976",
+        "victima":  "1976 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
         "formo_parte_de":  [
             "Club de Rugby Los Tilos (Rugby)"
+        ],
+        "trabajo":  [
+            "Ministerio de Economía (PBA)"
         ]
     },
     {
@@ -1738,9 +1883,11 @@
             }
         ],
         "superiores":  [
-                           "Educación FaHCE",
-                           "Ciencias de la Educación UBA"
-                       ],
+            "Humanidades (UNLP)",
+            "Filosofía y Letras (UBA)",
+            "Educación FaHCE",
+            "Ciencias de la Educación UBA"
+        ],
         "militancia":  [],
         "ccdd":  [
             "El Banco (La Matanza)"
@@ -1751,14 +1898,17 @@
 
                                     ],
         "genero":  "femenino",
-        "victima":  "DESAPARECIDO 1978",
+        "victima":  "1978 - Desaparición",
         "gimnasia":  [
             "Socio/a",
             "Socio/a patrimonial",
             "Hincha",
             "Deportista - Voley"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Municipalidad de Buenos Aires (CABA)"
+        ]
     },
     {
         "id":  "munitis-orione-luis",
@@ -1781,8 +1931,8 @@
             }
         ],
         "superiores":  [
-                           "Medicina FCM"
-                       ],
+            "Medicina (UNLP)"
+        ],
         "militancia":  [
             "PRT",
             "ERP"
@@ -1796,12 +1946,16 @@
                                         "ERP"
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1977",
+        "victima":  "1977 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
         "formo_parte_de":  [
             "La Plata Rugby Club (Rugby)"
+        ],
+        "trabajo":  [
+            "Instituto Biológico \"Dr. Tomás Perón\" (La Plata)",
+            "Tribunales (PBA)"
         ]
     },
     {
@@ -1824,8 +1978,9 @@
             }
         ],
         "superiores":  [
-                           "Antropología Cultural FCNyM"
-                       ],
+            "Naturales (UNLP)",
+            "Antropología Cultural FCNyM"
+        ],
         "militancia":  [
             "MAS",
             "JP",
@@ -1839,13 +1994,17 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "ASESINADO 1975",
+        "victima":  "1975 - Asesinato",
         "gimnasia":  [
             "Socio/a",
-            "Socio patrimonial",
+            "Socio/a patrimonial",
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Astillero Río Santiago (Ensenada)"
+        ],
+        "nacimiento_planilla":  "Santa Fe"
     },
     {
         "id":  "ogando-gibello-gustavo-ruben",
@@ -1868,8 +2027,8 @@
             }
         ],
         "superiores":  [
-                           "Medicina FCM"
-                       ],
+            "Medicina (UNLP)"
+        ],
         "militancia":  [
             "PRT",
             "ERP"
@@ -1882,13 +2041,16 @@
                                         "ERP"
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1977",
+        "victima":  "1977 - Desaparición",
         "gimnasia":  [
             "Hincha",
             "Deportista - Basquet",
             "Deportista - Voley"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Astillero Río Santiago (Ensenada)"
+        ]
     },
     {
         "id":  "pascua-cruz-otilio-julio",
@@ -1911,8 +2073,8 @@
             }
         ],
         "superiores":  [
-                           "Arquitectura FAU"
-                       ],
+            "Arquitectura (UNLP)"
+        ],
         "militancia":  [
             "PCML"
         ],
@@ -1927,7 +2089,7 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "ASESINADO 1978",
+        "victima":  "1978 - Asesinato",
         "gimnasia":  [
             "Socio/a",
             "Hincha"
@@ -1935,6 +2097,9 @@
         "formo_parte_de":  [
             "Club Universitario de La Plata (Rugby)",
             "La Plata Rugby Club (Rugby)"
+        ],
+        "trabajo":  [
+            "Municipalidad de La Plata"
         ]
     },
     {
@@ -1958,8 +2123,9 @@
             }
         ],
         "superiores":  [
-                           "Derecho FCJyS"
-                       ],
+            "Filosofía y Letras (UBA)",
+            "Derecho (UNLP)"
+        ],
         "militancia":  [
             "FAR",
             "JP",
@@ -1972,13 +2138,14 @@
                                         "IMP"
                                     ],
         "genero":  "masculino",
-        "victima":  "ASESINADO 1983",
+        "victima":  "1983 - Asesinato",
         "gimnasia":  [
             "Hincha"
         ],
         "formo_parte_de":  [
             "Club Meridiano V° (Basquet)"
-        ]
+        ],
+        "trabajo":  []
     },
     {
         "id":  "piovoso-mengarelli-antonio-enrique",
@@ -2001,8 +2168,8 @@
             }
         ],
         "superiores":  [
-                           "Arquitectura FAU"
-                       ],
+            "Arquitectura (UNLP)"
+        ],
         "militancia":  [],
         "ccdd":  [
             "La Cacha (La Plata)"
@@ -2013,7 +2180,7 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1977",
+        "victima":  "1977 - Desaparición",
         "gimnasia":  [
             "Deportista - Fútbol"
         ],
@@ -2025,6 +2192,9 @@
             "Azul Athletic Club (Azul) (Fútbol)",
             "Club Atlético Nacional de Mar del Plata (Fútbol)",
             "UNLP (Fútbol)"
+        ],
+        "trabajo":  [
+            "Dibujante"
         ]
     },
     {
@@ -2063,11 +2233,13 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1976",
+        "victima":  "1976 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [],
+        "nacimiento_planilla":  "Coronel Rosales"
     },
     {
         "id":  "rave-rivas-ricardo-arturo",
@@ -2108,11 +2280,12 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "ASESINADO 1975",
+        "victima":  "1975 - Asesinato",
         "gimnasia":  [
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  []
     },
     {
         "id":  "raverta-gorostiague-maria-ines",
@@ -2151,13 +2324,17 @@
 
                                     ],
         "genero":  "femenino",
-        "victima":  "DESAPARECIDO 1980",
+        "victima":  "1980 - Desaparición",
         "gimnasia":  [
             "Hincha",
             "Socio/a",
             "Deportista - Voley"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "UNLP",
+            "Empleado/a de comercio"
+        ]
     },
     {
         "id":  "revoledo-mario-horacio",
@@ -2195,12 +2372,15 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1977",
+        "victima":  "1977 - Desaparición",
         "gimnasia":  [
             "Socio/a",
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "YPF"
+        ]
     },
     {
         "id":  "rivelli-branda-horacio-omar",
@@ -2223,9 +2403,10 @@
             }
         ],
         "superiores":  [
-                           "Abogacía FCJyS",
-                           "Sociología FaHCE"
-                       ],
+            "Humanidades (UNLP)",
+            "Derecho (UNLP)",
+            "Sociología FaHCE"
+        ],
         "militancia":  [
             "FEP",
             "FURN",
@@ -2239,13 +2420,16 @@
                                         "FEP"
                                     ],
         "genero":  "masculino",
-        "victima":  "ASESINADO 1976",
+        "victima":  "1976 - Asesinato",
         "gimnasia":  [
             "Socio/a",
             "Hincha"
         ],
         "formo_parte_de":  [
             "Club de Rugby Los Tilos (Rugby)"
+        ],
+        "trabajo":  [
+            "Chapista"
         ]
     },
     {
@@ -2269,9 +2453,9 @@
             }
         ],
         "superiores":  [
-                           "Arquitectura FAU",
-                           "Odontología FOLP"
-                       ],
+            "Arquitectura (UNLP)",
+            "Odontología (UNLP)"
+        ],
         "militancia":  [
             "FAS"
         ],
@@ -2282,11 +2466,14 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1976",
+        "victima":  "1976 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Hipodromo de La Plata"
+        ]
     },
     {
         "id":  "rocamora-perilli-roberto-antonio",
@@ -2309,8 +2496,9 @@
             }
         ],
         "superiores":  [
-                           "Ecología FCNyM"
-                       ],
+            "Naturales (UNLP)",
+            "Ecología FCNyM"
+        ],
         "militancia":  [
             "GRESS",
             "GUS",
@@ -2324,12 +2512,15 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "ASESINADO 1975",
+        "victima":  "1975 - Asesinato",
         "gimnasia":  [
             "Socio/a",
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Empleado/a de comercio"
+        ]
     },
     {
         "id":  "rodriguez-ceballos-justo-gregorio",
@@ -2359,11 +2550,15 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1977",
+        "victima":  "1977 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Chapista"
+        ],
+        "nacimiento_planilla":  "San Luis"
     },
     {
         "id":  "rusconi-lencina-enrique-oscar",
@@ -2386,8 +2581,9 @@
             }
         ],
         "superiores":  [
-                           "Historia FaHCE"
-                       ],
+            "Humanidades (UNLP)",
+            "Historia FaHCE"
+        ],
         "militancia":  [
             "FJC",
             "PCR",
@@ -2401,12 +2597,16 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "ASESINADO 1974",
+        "victima":  "1974 - Asesinato",
         "gimnasia":  [
             "Hincha"
         ],
         "formo_parte_de":  [
             "Teatro \"La Lechuza\" (La Plata)"
+        ],
+        "trabajo":  [
+            "UNLP",
+            "Ferrocarriles Argentinos"
         ]
     },
     {
@@ -2444,13 +2644,18 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1978",
+        "victima":  "1978 - Desaparición",
         "gimnasia":  [
             "Deportista - Fútbol"
         ],
         "formo_parte_de":  [
             "Club Atlético Independiente (Atletismo)"
-        ]
+        ],
+        "trabajo":  [
+            "Banco de la Provincia de Buenos Aires",
+            "Empleado/a de comercio"
+        ],
+        "nacimiento_planilla":  "Tucumán"
     },
     {
         "id":  "scaccheri-butler-jose-alberto",
@@ -2488,11 +2693,14 @@
                                         "Sectores maoístas"
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1977",
+        "victima":  "1977 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "SIAP (La Plata)"
+        ]
     },
     {
         "id":  "tello-biscayart-pablo-daniel",
@@ -2515,8 +2723,9 @@
             }
         ],
         "superiores":  [
-                           "Arquitectura FAU"
-                       ],
+            "Ingenieria (UNLP)",
+            "Arquitectura (UNLP)"
+        ],
         "militancia":  [
             "FULP",
             "GRA",
@@ -2531,12 +2740,17 @@
                                         "GRA"
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1978",
+        "victima":  "1978 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
         "formo_parte_de":  [
             "La Plata Rugby Club (Rugby)"
+        ],
+        "trabajo":  [
+            "Astillero Río Santiago (Ensenada)",
+            "Astillero Quarton (San Fernando)",
+            "Carpinteria"
         ]
     },
     {
@@ -2560,9 +2774,11 @@
             }
         ],
         "superiores":  [
-                           "Antropología Social FCNyM",
-                           "Filosofía FaHCE"
-                       ],
+            "Naturales (UNLP)",
+            "Humanidades (UNLP)",
+            "Antropología Social FCNyM",
+            "Filosofía FaHCE"
+        ],
         "militancia":  [
             "RL"
         ],
@@ -2575,12 +2791,16 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1978",
+        "victima":  "1978 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
         "formo_parte_de":  [
             "La Plata Rugby Club (Rugby)"
+        ],
+        "trabajo":  [
+            "Astillero Quarton (San Fernando)",
+            "Carpinteria"
         ]
     },
     {
@@ -2604,8 +2824,9 @@
             }
         ],
         "superiores":  [
-                           "Derecho FCJyS"
-                       ],
+            "Humanidades (UNLP)",
+            "Derecho (UNLP)"
+        ],
         "militancia":  [
             "FAEP",
             "JUP",
@@ -2618,13 +2839,16 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "ASESINADO 1976",
+        "victima":  "1976 - Asesinato",
         "gimnasia":  [
             "Socio/a",
-            "Socio patrimonial",
+            "Socio/a patrimonial",
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Tribunales Federales (La Plata)"
+        ]
     },
     {
         "id":  "torres-ferrer-millan-luis-eduardo",
@@ -2657,11 +2881,14 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1977",
+        "victima":  "1977 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Empleado/a de comercio"
+        ]
     },
     {
         "id":  "zuppa-rapacini-nestor-oscar",
@@ -2684,10 +2911,13 @@
             }
         ],
         "superiores":  [
-                           "Química FCQyF",
-                           "Botánica y Geología FCNyM",
-                           "Filosofía FaHCE"
-                       ],
+            "Exactas (UNLP)",
+            "Naturales (UNLP)",
+            "Humanidades (UNLP)",
+            "Química FCQyF",
+            "Botánica y Geología FCNyM",
+            "Filosofía FaHCE"
+        ],
         "militancia":  [
             "ATULP",
             "PCML"
@@ -2699,12 +2929,15 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "ASESINADO 1976",
+        "victima":  "1976 - Asesinato",
         "gimnasia":  [
             "Hincha",
             "Deportista - Fútbol"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "UNLP"
+        ]
     },
     {
         "id":  "cameira-perez-delgado-ana-maria",
@@ -2722,8 +2955,8 @@
             }
         ],
         "superiores":  [
-                           "Trabajo Social Escuela de Técnicos en Bienestar Social"
-                       ],
+            "Trabajo Social (Escuela de Técnicos en Bienestar Social)"
+        ],
         "militancia":  [
             "PCR"
         ],
@@ -2733,11 +2966,14 @@
 
                                     ],
         "genero":  "femenino",
-        "victima":  "ASESINADO 1975",
+        "victima":  "1975 - Asesinato",
         "gimnasia":  [
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Municipalidad de La Plata"
+        ]
     },
     {
         "id":  "fiora-chiodo-ruben-hector",
@@ -2760,8 +2996,8 @@
             }
         ],
         "superiores":  [
-                           "Medicina FCM UNLP"
-                       ],
+            "Medicina (UNLP)"
+        ],
         "militancia":  [
             "LES",
             "JUP",
@@ -2773,13 +3009,17 @@
                                         "LES"
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1976",
+        "victima":  "1976 - Desaparición",
         "gimnasia":  [
             "Hincha",
             "Socio/a",
             "Deportista -  Judo"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Ministerio de Obras Públicas (PBA)",
+            "Dibujante"
+        ]
     },
     {
         "id":  "herrera-paneci-ramon-alberto",
@@ -2814,11 +3054,14 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1978",
+        "victima":  "1978 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Frigorífico \"Swift\" (Berisso)"
+        ]
     },
     {
         "id":  "lavalle-casamiquela-hugo-anibal",
@@ -2845,8 +3088,8 @@
             }
         ],
         "superiores":  [
-                           "Arquitectura FAU UNLP"
-                       ],
+            "Arquitectura (UNLP)"
+        ],
         "militancia":  [
             "PRT",
             "ERP"
@@ -2857,13 +3100,14 @@
                                         "ERP"
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1975",
+        "victima":  "1975 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
         "formo_parte_de":  [
             "La Plata Rugby Club (Rugby)"
-        ]
+        ],
+        "trabajo":  []
     },
     {
         "id":  "lopez-comendador-molina-luis-ignacio",
@@ -2886,9 +3130,10 @@
             }
         ],
         "superiores":  [
-                           "Cine FDA UNLP",
-                           "Ciencias Veterinarias FCV UNLP"
-                       ],
+            "Artes (UNLP)",
+            "Cine FDA UNLP",
+            "Veterinaria (UNLP)"
+        ],
         "militancia":  [
             "UES",
             "JUP"
@@ -2899,12 +3144,16 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1977",
+        "victima":  "1977 - Desaparición",
         "gimnasia":  [
             "Hincha",
             "Actividad - Coro"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Vendedor de diarios",
+            "Empleado/a de comercio"
+        ]
     },
     {
         "id":  "lopez-mateos-carlos-alberto",
@@ -2917,8 +3166,8 @@
         "primarios":  [],
         "secundarios":  [],
         "superiores":  [
-                           "Derecho FCJyS UNLP"
-                       ],
+            "Derecho (UNLP)"
+        ],
         "militancia":  [
             "JUP",
             "Montoneros"
@@ -2929,11 +3178,14 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1976",
+        "victima":  "1976 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Patronato de liberados (PBA)"
+        ]
     },
     {
         "id":  "lopez-mateos-elsa-noemi",
@@ -2946,8 +3198,9 @@
         "primarios":  [],
         "secundarios":  [],
         "superiores":  [
-                           "Bibliotecología FaHCE UNLP"
-                       ],
+            "Humanidades (UNLP)",
+            "Bibliotecología FaHCE UNLP"
+        ],
         "militancia":  [
             "CTERA"
         ],
@@ -2957,11 +3210,14 @@
 
                                     ],
         "genero":  "femenino",
-        "victima":  "DESAPARECIDO 1976",
+        "victima":  "1976 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Docencia (PBA)"
+        ]
     },
     {
         "id":  "mateos-isabel-nelly",
@@ -2983,11 +3239,14 @@
 
                                     ],
         "genero":  "femenino",
-        "victima":  "DESAPARECIDO 1976",
+        "victima":  "1976 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Ministerio de Salud (PBA)"
+        ]
     },
     {
         "id":  "rapaccini-castellini-omar-aldo",
@@ -3011,12 +3270,18 @@
                                         "Peronismo"
                                     ],
         "genero":  "masculino",
-        "victima":  "ASESINADO 1976",
+        "victima":  "1976 - Asesinato",
         "gimnasia":  [
             "Hincha",
             "Socio/a"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Municipalidad de La Plata",
+            "YPF (Ensenada)",
+            "Ministerio de Asuntos Agrarios (PBA)",
+            "Línea 275 \"Fuerte Barragán\"/Chofer de Micros?"
+        ]
     },
     {
         "id":  "salerno-hernandez-mario-enrique",
@@ -3039,8 +3304,8 @@
             }
         ],
         "superiores":  [
-                           "Arquitectura FAU UNLP"
-                       ],
+            "Arquitectura (UNLP)"
+        ],
         "militancia":  [
             "FURN",
             "JUP",
@@ -3056,11 +3321,15 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1976",
+        "victima":  "1976 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Diario \"Nueva Era\" (Tandil)",
+            "Ministerio de Obras Públicas (PBA)"
+        ]
     },
     {
         "id":  "vega-ferretti-edda-elba",
@@ -3088,11 +3357,14 @@
 
                                     ],
         "genero":  "femenino",
-        "victima":  "DESAPARECIDO 1977",
+        "victima":  "1977 - Desaparición",
         "gimnasia":  [
             "Hincha"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Frigorífico \"Swift\" (Berisso)"
+        ]
     },
     {
         "id":  "vega-ferretti-ricardo-osvaldo",
@@ -3110,8 +3382,8 @@
             }
         ],
         "superiores":  [
-                           "Medicina FCM UNLP"
-                       ],
+            "Medicina (UNLP)"
+        ],
         "militancia":  [
             "PCML"
         ],
@@ -3123,11 +3395,14 @@
 
                                     ],
         "genero":  "masculino",
-        "victima":  "DESAPARECIDO 1978",
+        "victima":  "1978 - Desaparición",
         "gimnasia":  [
             "Hincha",
             "Socio/a"
         ],
-        "formo_parte_de":  []
+        "formo_parte_de":  [],
+        "trabajo":  [
+            "Instituto Biológico \"Dr. Tomás Perón\" (La Plata)"
+        ]
     }
 ]

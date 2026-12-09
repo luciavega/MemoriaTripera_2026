@@ -25,27 +25,10 @@
     </div>
 </div>
 
+<div class="controles-filtros">
 <details class="filtros-avanzados" id="filtros-avanzados">
     <summary>Ver más filtros</summary>
     <div class="filtros-avanzados-contenido">
-        <div class="bloque-filtro">
-            <label for="filtro-nacimiento-trigger">Lugar de nacimiento</label>
-            <div class="multiselect" id="filtro-nacimiento" data-filter-key="nacimiento">
-                <div class="multiselect-trigger" id="filtro-nacimiento-trigger" role="button" tabindex="0" aria-haspopup="listbox" aria-expanded="false" aria-label="Filtrar por lugar de nacimiento">
-                    <div class="multiselect-trigger-content">
-                        <span class="multiselect-placeholder">-- Todos --</span>
-                        <span class="multiselect-arrow" aria-hidden="true"></span>
-                    </div>
-                </div>
-                <div class="multiselect-panel" role="listbox" aria-label="Opciones de lugar de nacimiento" hidden>
-                    <div class="multiselect-search">
-                        <input type="search" placeholder="Buscar lugar…" aria-label="Buscar lugar de nacimiento">
-                    </div>
-                    <ul class="multiselect-options" id="filtro-nacimiento-options"></ul>
-                </div>
-            </div>
-        </div>
-
         <div class="bloque-filtro">
             <label for="filtro-ano-trigger">Año de nacimiento</label>
             <div class="multiselect" id="filtro-ano" data-filter-key="ano">
@@ -65,7 +48,25 @@
         </div>
 
         <div class="bloque-filtro">
-            <label for="filtro-primarios-trigger">Colegios primarios</label>
+            <label for="filtro-nacimiento-trigger">Lugar de nacimiento</label>
+            <div class="multiselect" id="filtro-nacimiento" data-filter-key="nacimiento">
+                <div class="multiselect-trigger" id="filtro-nacimiento-trigger" role="button" tabindex="0" aria-haspopup="listbox" aria-expanded="false" aria-label="Filtrar por lugar de nacimiento">
+                    <div class="multiselect-trigger-content">
+                        <span class="multiselect-placeholder">-- Todos --</span>
+                        <span class="multiselect-arrow" aria-hidden="true"></span>
+                    </div>
+                </div>
+                <div class="multiselect-panel" role="listbox" aria-label="Opciones de lugar de nacimiento" hidden>
+                    <div class="multiselect-search">
+                        <input type="search" placeholder="Buscar lugar…" aria-label="Buscar lugar de nacimiento">
+                    </div>
+                    <ul class="multiselect-options" id="filtro-nacimiento-options"></ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="bloque-filtro">
+            <label for="filtro-primarios-trigger">Primarios</label>
             <div class="multiselect" id="filtro-primarios" data-filter-key="primarios">
                 <div class="multiselect-trigger" id="filtro-primarios-trigger" role="button" tabindex="0" aria-haspopup="listbox" aria-expanded="false" aria-label="Filtrar por estudios primarios">
                     <div class="multiselect-trigger-content">
@@ -83,7 +84,7 @@
         </div>
 
         <div class="bloque-filtro">
-            <label for="filtro-secundarios-trigger">Colegios secundarios</label>
+            <label for="filtro-secundarios-trigger">Secundario</label>
             <div class="multiselect" id="filtro-secundarios" data-filter-key="secundarios">
                 <div class="multiselect-trigger" id="filtro-secundarios-trigger" role="button" tabindex="0" aria-haspopup="listbox" aria-expanded="false" aria-label="Filtrar por estudios secundarios">
                     <div class="multiselect-trigger-content">
@@ -101,7 +102,7 @@
         </div>
 
         <div class="bloque-filtro">
-            <label for="filtro-superiores-trigger">Estudios superiores</label>
+            <label for="filtro-superiores-trigger">Superiores</label>
             <div class="multiselect" id="filtro-superiores" data-filter-key="superiores">
                 <div class="multiselect-trigger" id="filtro-superiores-trigger" role="button" tabindex="0" aria-haspopup="listbox" aria-expanded="false" aria-label="Filtrar por estudios superiores">
                     <div class="multiselect-trigger-content">
@@ -119,25 +120,25 @@
         </div>
 
         <div class="bloque-filtro">
-            <label for="filtro-militancia-trigger">MILITANCIA</label>
-            <div class="multiselect" id="filtro-militancia" data-filter-key="militancia">
-                <div class="multiselect-trigger" id="filtro-militancia-trigger" role="button" tabindex="0" aria-haspopup="listbox" aria-expanded="false" aria-label="Filtrar por militancia">
+            <label for="filtro-trabajo-trigger">Trabajo</label>
+            <div class="multiselect" id="filtro-trabajo" data-filter-key="trabajo">
+                <div class="multiselect-trigger" id="filtro-trabajo-trigger" role="button" tabindex="0" aria-haspopup="listbox" aria-expanded="false" aria-label="Filtrar por trabajo">
                     <div class="multiselect-trigger-content">
                         <span class="multiselect-placeholder">-- Todos --</span>
                         <span class="multiselect-arrow" aria-hidden="true"></span>
                     </div>
                 </div>
-                <div class="multiselect-panel" role="listbox" aria-label="Opciones de militancia" hidden>
+                <div class="multiselect-panel" role="listbox" aria-label="Opciones de trabajo" hidden>
                     <div class="multiselect-search">
-                        <input type="search" placeholder="Buscar organización…" aria-label="Buscar militancia">
+                        <input type="search" placeholder="Buscar trabajo…" aria-label="Buscar trabajo">
                     </div>
-                    <ul class="multiselect-options" id="filtro-militancia-options"></ul>
+                    <ul class="multiselect-options" id="filtro-trabajo-options"></ul>
                 </div>
             </div>
         </div>
 
         <div class="bloque-filtro">
-            <label for="filtro-gimnasia-trigger">GIMNASIA</label>
+            <label for="filtro-gimnasia-trigger">Gimnasia</label>
             <div class="multiselect" id="filtro-gimnasia" data-filter-key="gimnasia">
                 <div class="multiselect-trigger" id="filtro-gimnasia-trigger" role="button" tabindex="0" aria-haspopup="listbox" aria-expanded="false" aria-label="Filtrar por gimnasia">
                     <div class="multiselect-trigger-content">
@@ -155,7 +156,7 @@
         </div>
 
         <div class="bloque-filtro">
-            <label for="filtro-formo_parte_de-trigger">FORMO PARTE DE</label>
+            <label for="filtro-formo_parte_de-trigger">Formo parte</label>
             <div class="multiselect" id="filtro-formo_parte_de" data-filter-key="formo_parte_de">
                 <div class="multiselect-trigger" id="filtro-formo_parte_de-trigger" role="button" tabindex="0" aria-haspopup="listbox" aria-expanded="false" aria-label="Filtrar por participación en otras instituciones">
                     <div class="multiselect-trigger-content">
@@ -173,7 +174,25 @@
         </div>
 
         <div class="bloque-filtro">
-            <label for="filtro-ccdd-trigger">Centros Clandestinos de Detención</label>
+            <label for="filtro-militancia-trigger">Militancia</label>
+            <div class="multiselect" id="filtro-militancia" data-filter-key="militancia">
+                <div class="multiselect-trigger" id="filtro-militancia-trigger" role="button" tabindex="0" aria-haspopup="listbox" aria-expanded="false" aria-label="Filtrar por militancia">
+                    <div class="multiselect-trigger-content">
+                        <span class="multiselect-placeholder">-- Todos --</span>
+                        <span class="multiselect-arrow" aria-hidden="true"></span>
+                    </div>
+                </div>
+                <div class="multiselect-panel" role="listbox" aria-label="Opciones de militancia" hidden>
+                    <div class="multiselect-search">
+                        <input type="search" placeholder="Buscar organización…" aria-label="Buscar militancia">
+                    </div>
+                    <ul class="multiselect-options" id="filtro-militancia-options"></ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="bloque-filtro">
+            <label for="filtro-ccdd-trigger">CCD</label>
             <div class="multiselect" id="filtro-ccdd" data-filter-key="ccdd">
                 <div class="multiselect-trigger" id="filtro-ccdd-trigger" role="button" tabindex="0" aria-haspopup="listbox" aria-expanded="false" aria-label="Filtrar por centros clandestinos de detención">
                     <div class="multiselect-trigger-content">
@@ -191,7 +210,7 @@
         </div>
 
         <div class="bloque-filtro">
-            <label for="filtro-victima-trigger">Condición de víctima</label>
+            <label for="filtro-victima-trigger">Estado</label>
             <div class="multiselect" id="filtro-victima" data-filter-key="victima">
                 <div class="multiselect-trigger" id="filtro-victima-trigger" role="button" tabindex="0" aria-haspopup="listbox" aria-expanded="false" aria-label="Filtrar por condición de víctima">
                     <div class="multiselect-trigger-content">
@@ -208,6 +227,10 @@
             </div>
         </div>
 
-        <button class="btn-reset" type="button">Resetear filtros</button>
     </div>
 </details>
+    <div class="acciones-filtros">
+        <button class="boton-contacto btn-buscar" type="button" aria-controls="grid">Buscar</button>
+        <button class="btn-reset" type="button">Resetear filtros</button>
+    </div>
+</div>

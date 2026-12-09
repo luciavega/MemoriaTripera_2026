@@ -39,6 +39,15 @@
 
         #detalle-container .bio-text-flow > p {
             margin: 0 0 1em;
+            text-align: justify;
+            white-space: pre-wrap;
+        }
+
+        #detalle-container .bio-texto-word > p {
+            margin: 0;
+        }
+
+        #detalle-container .bio-subtitulo-word {
             white-space: pre-wrap;
         }
 
@@ -95,7 +104,6 @@
         #bio-texto {
             margin-top: 2rem;
             white-space: pre-wrap;
-            text-align: justify;
             width: 100%;
             font-family: 'The Seasons', Georgia, serif;
             font-size: 1.1rem;
@@ -110,6 +118,10 @@
             display: block;
             box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
             border-radius: 10px;
+        }
+
+        #detalle-container .playlist-section .youtube-facade-embed {
+            margin: 0;
         }
 
         .bio-nav {
@@ -472,10 +484,16 @@ const videosPorId = {
         src: 'https://www.youtube.com/embed/h7OxfCxyf8s?si=mLlYWNanKyH4ddqr',
         title: 'Ana Maria Guzner Lorenzo | Socia Honorario de Gimnasia'
     },
-    'itzigsohn-naymark-matilde': {
-        src: 'https://www.youtube.com/embed/3y3_pv318VI?si=hNpCJNTKi1dlT-co',
-        title: 'Matilde Itzigsohn Naymark | Socia Honorario de Gimnasia'
-    },
+    'itzigsohn-naymark-matilde': [
+        {
+            src: 'https://www.youtube.com/embed/3y3_pv318VI?si=hNpCJNTKi1dlT-co',
+            title: 'Matilde Itzigsohn Naymark | Socia Honorario de Gimnasia'
+        },
+        {
+            src: 'https://www.youtube.com/embed/LTeKdffpSZQ',
+            title: 'Matilde Itzigsohn Naymark | Segunda entrevista'
+        }
+    ],
      'jauregui-juan-martin': {
         src: 'https://www.youtube.com/embed/or7fRhbUMoQ?si=j6PdUOlHy54ZcF7H',
         title: 'Juan Martin Jauregui | Socio Honorario de Gimnasia'
@@ -500,10 +518,16 @@ const videosPorId = {
         src: 'https://www.youtube.com/embed/JDOEP2T9hZE?si=eK0v3g568eWN6Cdh',
         title: 'Fabian Haroldo Logiurato Diaz | Socio Honorario de Gimnasia'
     },
-     'lopez-muntaner-francisco-bartolome': {
-        src: 'https://www.youtube.com/embed/Mw7jTzaEyAI?si=E3ffi3eyCSRt2vlF',
-        title: 'Francisco Bartolome Lopez Muntaner | Socio Honorario de Gimnasia'
-    },
+    'lopez-muntaner-francisco-bartolome': [
+        {
+            src: 'https://www.youtube.com/embed/Mw7jTzaEyAI?si=E3ffi3eyCSRt2vlF',
+            title: 'Francisco Bartolome Lopez Muntaner | Socio Honorario de Gimnasia'
+        },
+        {
+            src: 'https://www.youtube.com/embed/iBDjeyDc2nw',
+            title: 'Entrevista sobre Francisco Bartolomé López Muntaner'
+        }
+    ],
      'loyola-gonzalez-de-paz-luisa-mabel': {
         src: 'https://www.youtube.com/embed/fF5_OorID5w?si=yQNbIg311E4Shnrv',
         title: 'Luisa Mabel Loyola Gonzalez de Paz | Socia Honorario de Gimnasia'
@@ -580,10 +604,16 @@ const videosPorId = {
         src: 'https://www.youtube.com/embed/PXr98wXYZAs?si=TRQ7ojjg1qzJCbmu',
         title: 'Enrique Oscar Rusconi Lencina | Socio Honorario de Gimnasia'
     },
-    'sanchez-santillan-miguel-benancio': {
-        src: 'https://www.youtube.com/embed/yD83Tfmb4AA?si=tiXOHbGEuPu7pH0b',
-        title: 'Miguel Benancio Sanchez Santillan | Socio Honorario de Gimnasia'
-    },
+    'sanchez-santillan-miguel-benancio': [
+        {
+            src: 'https://www.youtube.com/embed/yD83Tfmb4AA?si=tiXOHbGEuPu7pH0b',
+            title: 'Miguel Benancio Sanchez Santillan | Socio Honorario de Gimnasia'
+        },
+        {
+            src: 'https://www.youtube.com/embed/qcQLDq841qI',
+            title: 'Entrevista sobre Miguel Benancio Sánchez Santillán'
+        }
+    ],
      'scaccheri-butler-jose-alberto': {
         src: 'https://www.youtube.com/embed/5m7bAa0r0bo?si=bgd3TqKQapyIDJrD',
         title: 'Jose Alberto Scaccheri Butler | Socio Honorario de Gimnasia'
@@ -653,10 +683,13 @@ Promise.all([
             </nav>
         `;
 
-    const video = videosPorId[p.id];
-    const videoHtml = video && video.src
+    const entradaVideos = videosPorId[p.id];
+    const videos = Array.isArray(entradaVideos) ? entradaVideos : entradaVideos ? [entradaVideos] : [];
+    const videoHtml = videos.length
             ? `<section class="playlist-section">
-                    <div class="youtube-facade" data-youtube-url="${escaparHTML(video.src)}" data-youtube-title="${escaparHTML(video.title || p.nombre)}"></div>
+                    ${videos.map(video =>
+                        `<div class="youtube-facade" data-youtube-url="${escaparHTML(video.src)}" data-youtube-title="${escaparHTML(video.title || p.nombre)}"></div>`
+                    ).join('')}
                 </section>`
             : '';
 
@@ -722,21 +755,32 @@ Promise.all([
           <button class="bio-carousel-next" type="button" aria-label="Fotografía siguiente"${fotos.length === 1 ? ' disabled' : ''}>Siguiente</button>
         </div>
       </section>`;
-    const construirTextoConFotos = (texto, fotos) => {
-      const parrafos = texto.trim().split(/(?:\s*<br\s*\/?>){2,}|\r?\n[ \t]*\r?\n+/i).filter(Boolean);
-      const posicion = Math.ceil(parrafos.length / 2);
+    const construirTextoConFotos = (texto, fotos, formatoWord) => {
+      const parrafos = formatoWord
+        ? texto.split('\n\n')
+        : texto.trim().split(/(?:\s*<br\s*\/?>){2,}|\r?\n[ \t]*\r?\n+/i).filter(Boolean);
+      const cantidad = parrafos.filter(parrafo => parrafo.trim()).length;
+      const posicion = Math.ceil(cantidad / 2);
       const galeria = fotos.length === 0 ? '' : fotos.length === 1
         ? construirFiguraAdicional(fotos[0])
         : construirCarrusel(fotos);
 
+      let numeroParrafo = 0;
       const textoConParrafos = parrafos
-        .map((parrafo, indice) => {
-          const destacado = parrafo.replace(/<strong>([^<]+)<\/strong>/gi, '<strong><mark>$1</mark></strong>');
-          return `<p>${destacado}</p>${indice + 1 === posicion ? galeria : ''}`;
+        .map(parrafo => {
+          if (!parrafo.trim()) return `<p>${parrafo}<br></p>`;
+          numeroParrafo++;
+          const contenido = formatoWord ? parrafo
+            : parrafo.replace(/<strong>([^<]+)<\/strong>/gi, '<strong><mark>$1</mark></strong>');
+          return `<p>${contenido}</p>${numeroParrafo === posicion ? galeria : ''}`;
         })
         .join('\n\n');
-      return `<div class="bio-text-flow">${textoConParrafos}</div>`;
+      return `<div class="bio-text-flow${formatoWord ? ' bio-texto-word' : ''}">${textoConParrafos}</div>`;
     };
+    const titulo = document.createElement('template');
+    titulo.innerHTML = p.titulo_bio ?? escaparHTML(p.nombre);
+    const nombreVisible = titulo.content.textContent.replace(/^\s*\d+\)\s*/, '').trim();
+
     document.title = `${p.nombre} | Memoria Tripera`;
     const descripcion = `${p.nombre}${p.subtitulo ? `: ${p.subtitulo}` : ''} | Memoria Tripera`;
     document.querySelector('meta[name="description"]').content = descripcion;
@@ -756,11 +800,11 @@ Promise.all([
             <img src="${escaparHTML(fotoGrande)}" alt="Retrato de ${escaparHTML(p.nombre)}" class="bio-img${p.retrato_completo ? ' bio-retrato-completo' : ''}" decoding="async">
           </button>
           <div class="bio-info">
-            <h1 id="bio-id">${escaparHTML(p.nombre)}</h1>
-            <div id="bio-subtitulo">${escaparHTML(p.subtitulo || '')}</div>
+            <h1 id="bio-id">${escaparHTML(nombreVisible)}</h1>
+            <div id="bio-subtitulo"${p.titulo_bio ? ' class="bio-subtitulo-word"' : ''}>${p.subtitulo_bio ?? escaparHTML(p.subtitulo || '')}</div>
           </div>
         </div>
-        <div id="bio-texto">${construirTextoConFotos(p.texto, fotosAdicionales)}</div>
+        <div id="bio-texto">${construirTextoConFotos(p.texto, fotosAdicionales, Boolean(p.titulo_bio))}</div>
                 ${videoHtml}
         <section class="bio-share-editorial" aria-labelledby="bio-share-heading">
           <h2 id="bio-share-heading">La memoria se construye colectivamente.</h2>

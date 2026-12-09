@@ -2,18 +2,20 @@ let personas = [];
 const crearFiltros = () => ({
   persona: '',
   genero: [],
-  nacimiento: [],
   ano: [],
+  nacimiento: [],
   primarios: [],
   secundarios: [],
   superiores: [],
-  militancia: [],
+  trabajo: [],
   gimnasia: [],
   formo_parte_de: [],
+  militancia: [],
   ccdd: [],
   victima: []
 });
 let filtros = crearFiltros();
+let filtrosAplicados = crearFiltros();
 
 const mapProvincias = {
   'buenos-aires': 'Buenos Aires',
@@ -29,16 +31,41 @@ const camposArray = [
   'primarios',
   'secundarios',
   'superiores',
+  'trabajo',
   'militancia',
   'gimnasia',
   'formo_parte_de',
   'ccdd'
 ];
 
+const superioresRenombrados = new Map([
+  ['Medicina FCM', 'Medicina (UNLP)'],
+  ['Medicina FCM UNLP', 'Medicina (UNLP)'],
+  ['Arquitectura FAU', 'Arquitectura (UNLP)'],
+  ['Arquitectura FAU UNLP', 'Arquitectura (UNLP)'],
+  ['Abogacía FCJyS', 'Derecho (UNLP)'],
+  ['Derecho FCJyS', 'Derecho (UNLP)'],
+  ['Derecho FCJyS UNLP', 'Derecho (UNLP)'],
+  ['Psicología UNLP', 'Psicología (UNLP)'],
+  ['Psicología FaHCE', 'Psicología (UNLP)'],
+  ['Economía FCE', 'Económicas (UNLP)'],
+  ['FaHCE', 'Humanidades (UNLP)'],
+  ['Odontología FOLP', 'Odontología (UNLP)'],
+  ['Ciencias Veterinarias FCV UNLP', 'Veterinaria (UNLP)'],
+  ['Abadía de San Benito', 'Abadia de San Benito (CABA)'],
+  ['Conservatorio Gilardo Gilardi', 'Conservatorio de Música "Gilardo Gilardi" (La Plata)']
+]);
+
 const grid = document.getElementById('grid');
 const sidebar = document.querySelector('[data-filtros-biografias]');
 const estadoResultados = document.getElementById('estado-resultados');
 const enDetalle = grid.classList.contains('bio-resultados-laterales');
+const resumenFiltros = document.createElement('section');
+resumenFiltros.className = 'resumen-filtros';
+resumenFiltros.hidden = true;
+resumenFiltros.setAttribute('aria-label', 'Filtros aplicados');
+resumenFiltros.innerHTML = '<p><strong>Filtros aplicados</strong></p><ul></ul>';
+grid.before(resumenFiltros);
 
 function activarFiltrosAvanzados() {
   const filtrosAvanzados = document.getElementById('filtros-avanzados');
@@ -102,6 +129,7 @@ function combinarMetadatosFiltros(data = [], filtrosMeta = []) {
     fusionada.genero = meta.genero || '';
     fusionada.provincia = typeof meta.provincia === 'string' ? meta.provincia.trim() : '';
     fusionada.nacimiento = typeof meta.nacimiento === 'string' ? meta.nacimiento.trim() : '';
+    fusionada.nacimiento_planilla = meta.nacimiento_planilla || '';
     fusionada.ano = meta.ano === null || meta.ano === undefined ? '' : String(meta.ano).trim();
 
     return fusionada;
@@ -127,7 +155,8 @@ function coincideNacimiento(persona, valoresFiltro) {
   return valoresFiltro.some(lugar => {
     try {
       const [provincia, nacimiento] = JSON.parse(lugar);
-      return persona.provincia === provincia && persona.nacimiento === nacimiento;
+      return persona.provincia === provincia &&
+        (!nacimiento || persona.nacimiento === nacimiento || persona.nacimiento_planilla === nacimiento);
     } catch {
       return false;
     }
@@ -164,6 +193,7 @@ Promise.all([
   .then(([data, filtrosMeta, controles]) => {
     sidebar.insertAdjacentHTML('afterbegin', controles);
     activarFiltrosAvanzados();
+    sidebar.querySelector('.btn-buscar').addEventListener('click', aplicarFiltros);
     sidebar.querySelector('.btn-reset').addEventListener('click', resetearFiltros);
     personas = combinarMetadatosFiltros(data, filtrosMeta);
     inicializarFiltros(filtrosMeta, personas);
@@ -203,23 +233,28 @@ function inicializarFiltros(explicitData = [], personasConDatos = []) {
   const localidadesPorProvincia = new Map();
   metadatos.forEach(item => {
     const provincia = typeof item.provincia === 'string' ? item.provincia.trim() : '';
-    const nacimiento = typeof item.nacimiento === 'string' ? item.nacimiento.trim() : '';
-    if (!mapProvincias[provincia] || !nacimiento) return;
+    if (!mapProvincias[provincia]) return;
     if (!localidadesPorProvincia.has(provincia)) {
       localidadesPorProvincia.set(provincia, new Map());
     }
     const localidades = localidadesPorProvincia.get(provincia);
-    const value = JSON.stringify([provincia, nacimiento]);
-    if (!localidades.has(value)) {
-      localidades.set(value, { value, label: nacimiento, provincia });
+    for (const nacimiento of [item.nacimiento, item.nacimiento_planilla]) {
+      if (!nacimiento || (provincia !== 'caba' && nacimiento === mapProvincias[provincia])) continue;
+      const value = JSON.stringify([provincia, nacimiento]);
+      localidades.set(value, { value, label: nacimiento });
     }
   });
   const lugares = [];
   ordenProvincias.forEach(provincia => {
-    const localidades = Array.from(localidadesPorProvincia.get(provincia)?.values() || [])
-      .sort((a, b) => compararEnEspanol(a.label, b.label));
+    const opciones = localidadesPorProvincia.get(provincia);
+    if (!opciones) return;
+    const group = mapProvincias[provincia];
+    if (provincia !== 'caba') {
+      lugares.push({ value: JSON.stringify([provincia, '']), label: group, group });
+    }
+    const localidades = [...opciones.values()].sort((a, b) => compararEnEspanol(a.label, b.label));
     localidades.forEach(localidad => {
-      lugares.push({ ...localidad, group: mapProvincias[provincia] });
+      lugares.push({ ...localidad, group });
     });
   });
   poblarMultiselect('filtro-nacimiento', lugares, 'nacimiento');
@@ -284,7 +319,6 @@ function poblarSelectPersona(personasConDatos) {
 
   select.addEventListener('change', () => {
     filtros.persona = select.value;
-    aplicarFiltros();
   });
 }
 
@@ -457,7 +491,6 @@ function poblarMultiselect(multiselectId, opciones, filterKey, comparador = null
       }
 
       updateTriggerDisplay(multiselect, filterKey);
-      aplicarFiltros();
     }
   });
 
@@ -522,7 +555,7 @@ function updateTriggerDisplay(multiselect, filterKey) {
 
 function serializarFiltros() {
   const parametros = new URLSearchParams();
-  Object.entries(filtros).forEach(([key, value]) => {
+  Object.entries(filtrosAplicados).forEach(([key, value]) => {
     if (Array.isArray(value)) {
       if (value.length > 0) {
         value.forEach(v => parametros.append(key, v));
@@ -558,7 +591,8 @@ function restaurarFiltrosDesdeUrl() {
       const multiselect = document.getElementById(`filtro-${key}`);
       if (multiselect) {
         const optionsList = multiselect.querySelector('.multiselect-options');
-        valores.forEach(valor => {
+        valores.forEach(seleccion => {
+          const valor = actualizarValorGuardado(key, seleccion);
           const option = optionsList.querySelector(`[data-value="${CSS.escape(valor)}"]`);
           if (option) {
             const checkbox = option.querySelector('input[type="checkbox"]');
@@ -573,6 +607,16 @@ function restaurarFiltrosDesdeUrl() {
       }
     }
   });
+}
+
+function actualizarValorGuardado(campo, valor) {
+  if (campo === 'gimnasia' && valor === 'Socio patrimonial') return 'Socio/a patrimonial';
+  if (campo === 'superiores') return superioresRenombrados.get(valor) || valor;
+  if (campo === 'victima') {
+    const antes = valor.match(/^(ASESINADO|DESAPARECIDO) (\d{4})$/);
+    if (antes) return `${antes[2]} - ${antes[1] === 'ASESINADO' ? 'Asesinato' : 'Desaparición'}`;
+  }
+  return valor;
 }
 
 function actualizarUrlFiltros() {
@@ -632,11 +676,12 @@ function render(lista) {
     const link = card.querySelector('.card-click');
     const fotoOriginal = p.foto.replace(/\\/g, '/');
     const esWebP = /\.webp$/i.test(fotoOriginal);
-    const fotoMiniatura = esWebP
+    const fotoMiniatura = p.foto_miniatura || (esWebP
       ? fotoOriginal
-      : `fotos/optimizadas/${p.id}-600.jpg`;
+      : `fotos/optimizadas/${p.id}-600.jpg`);
 
     img.src = fotoMiniatura;
+    if (p.retrato_completo) img.classList.add('card-retrato-completo');
     img.loading = index < 4 ? 'eager' : 'lazy';
     img.decoding = 'async';
     img.width = 600;
@@ -654,11 +699,11 @@ function render(lista) {
 
 function filtrarPersonas(campoExcluido) {
   const camposActivos = Object.keys(coincidencias).filter(campo =>
-    campo !== campoExcluido && filtros[campo].length > 0
+    campo !== campoExcluido && filtrosAplicados[campo].length > 0
   );
   return personas.filter(persona =>
-    (!filtros.persona || persona.id === filtros.persona) &&
-    camposActivos.every(campo => coincidencias[campo](persona, filtros[campo]))
+    (!filtrosAplicados.persona || persona.id === filtrosAplicados.persona) &&
+    camposActivos.every(campo => coincidencias[campo](persona, filtrosAplicados[campo]))
   );
 }
 
@@ -674,7 +719,43 @@ function actualizarConteosDeOpciones() {
   });
 }
 
+function mostrarFiltrosAplicados() {
+  const lista = resumenFiltros.querySelector('ul');
+  lista.replaceChildren();
+
+  for (const [campo, seleccion] of Object.entries(filtrosAplicados)) {
+    if (!seleccion.length) continue;
+    const control = document.getElementById(`filtro-${campo}`);
+    let categoria = 'Biografía';
+    let valores;
+
+    if (campo === 'persona') {
+      valores = [control.selectedOptions[0].textContent];
+    } else {
+      categoria = control.closest('.bloque-filtro').querySelector('label').textContent;
+      valores = seleccion.map(valor => {
+        const opcion = control.querySelector(`[data-value="${CSS.escape(valor)}"]`);
+        const grupo = opcion.closest('.multiselect-optgroup')?.firstElementChild.textContent;
+        return grupo && grupo !== opcion.dataset.label
+          ? `${opcion.dataset.label} (${grupo})`
+          : opcion.dataset.label;
+      });
+    }
+
+    const item = document.createElement('li');
+    const etiqueta = document.createElement('strong');
+    etiqueta.textContent = categoria;
+    item.append(etiqueta, ` · ${valores.join(', ')}`);
+    lista.appendChild(item);
+  }
+  resumenFiltros.hidden = !lista.childElementCount;
+}
+
 function aplicarFiltros() {
+  filtrosAplicados = Object.fromEntries(Object.entries(filtros).map(([campo, seleccion]) =>
+    [campo, Array.isArray(seleccion) ? [...seleccion] : seleccion]
+  ));
+  mostrarFiltrosAplicados();
   render(filtrarPersonas());
   actualizarConteosDeOpciones();
   actualizarUrlFiltros();

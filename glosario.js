@@ -60,17 +60,32 @@ const glosario = {
   "YPF": "Yacimientos Petrolíferos Fiscales"
 };
 
+const glosarioSubtitulos = {
+  ...glosario,
+  "CTERA": "Confederación de Trabajadores de la Educación de la República Argentina",
+  "FAL": "Fuerzas Armadas de Liberación",
+  "FAL 22": glosario.FAL22,
+  "FR17": "Frente Revolucionario 17 de Octubre",
+  "PROA": "Partido Revolucionario de los Obreros Argentinos",
+  "UPCN": "Unión del Personal Civil de la Nación"
+};
+
+function regexSiglas(entradas) {
+    const claves = Object.keys(entradas)
+        .sort((a, b) => b.length - a.length)
+        .map(clave => clave.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+    return new RegExp(`\\b(${claves.join('|')})\\b`, 'g');
+}
+
 function aplicarGlosario() {
     const body = document.body;
     let identificadorTooltip = 0;
-    const clavesGlosario = Object.keys(glosario)
-        .sort((a, b) => b.length - a.length)
-        .map(clave => clave.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
-    const regexGlosario = new RegExp(`\\b(${clavesGlosario.join('|')})\\b`, 'g');
+    const regexGlosario = regexSiglas(glosario);
+    const regexSubtitulos = regexSiglas(glosarioSubtitulos);
 
-    function crearExplicacion(sigla) {
+    function crearExplicacion(sigla, nombre) {
         const tooltipId = `sigla-explicacion-${identificadorTooltip++}`;
-        return `<button class="sigla-tooltip" type="button" aria-controls="${tooltipId}" aria-describedby="${tooltipId}" aria-expanded="false"><abbr>${sigla}</abbr><span class="tooltiptext" id="${tooltipId}" role="tooltip" hidden>${glosario[sigla]}</span></button>`;
+        return `<button class="sigla-tooltip" type="button" aria-controls="${tooltipId}" aria-describedby="${tooltipId}" aria-expanded="false"><abbr>${sigla}</abbr><span class="tooltiptext" id="${tooltipId}" role="tooltip" hidden>${nombre}</span></button>`;
     }
 
     function recorrerNodo(nodo) {
@@ -79,14 +94,18 @@ function aplicarGlosario() {
                 return;
             }
 
-            const coincidencias = [...nodo.nodeValue.matchAll(regexGlosario)];
+            const enSubtitulo = nodo.parentElement?.closest('#bio-subtitulo');
+            const entradas = enSubtitulo ? glosarioSubtitulos : glosario;
+            const regex = enSubtitulo ? regexSubtitulos : regexGlosario;
+            const coincidencias = [...nodo.nodeValue.matchAll(regex)];
             if (coincidencias.length) {
                 const fragmento = document.createDocumentFragment();
                 let inicio = 0;
                 coincidencias.forEach(coincidencia => {
                     fragmento.append(nodo.ownerDocument.createTextNode(nodo.nodeValue.slice(inicio, coincidencia.index)));
                     const plantilla = document.createElement('template');
-                    plantilla.innerHTML = crearExplicacion(coincidencia[0]);
+                    const sigla = coincidencia[0];
+                    plantilla.innerHTML = crearExplicacion(sigla, entradas[sigla]);
                     fragmento.append(plantilla.content);
                     inicio = coincidencia.index + coincidencia[0].length;
                 });
@@ -127,11 +146,44 @@ function aplicarGlosario() {
             cerrarExplicacion(sigla);
         }
     });
+
+    function actualizarExplicaciones() {
+        if (!window.matchMedia('(max-width: 600px)').matches) return;
+        body.querySelectorAll('#detalle-container .sigla-tooltip[aria-expanded="true"]').forEach(posicionarExplicacion);
+    }
+
+    window.addEventListener('scroll', actualizarExplicaciones, { passive: true });
+    window.addEventListener('resize', actualizarExplicaciones);
 }
 
 function abrirExplicacion(sigla) {
     sigla.setAttribute('aria-expanded', 'true');
     sigla.querySelector('.tooltiptext').hidden = false;
+    if (sigla.closest('#detalle-container') && window.matchMedia('(max-width: 600px)').matches) {
+        posicionarExplicacion(sigla);
+    }
+}
+
+function posicionarExplicacion(sigla) {
+    const tooltip = sigla.querySelector('.tooltiptext');
+    const palabra = sigla.querySelector('abbr').getBoundingClientRect();
+    const panel = tooltip.getBoundingClientRect();
+    const margen = 16;
+    const separacion = 8;
+    const ancho = document.documentElement.clientWidth;
+    const espacioAbajo = window.innerHeight - palabra.bottom - margen;
+    const arriba = espacioAbajo < panel.height + separacion && palabra.top - margen > espacioAbajo;
+    const x = Math.max(margen, Math.min(
+        palabra.left + (palabra.width - panel.width) / 2,
+        ancho - panel.width - margen
+    ));
+    const y = arriba ? palabra.top - panel.height - separacion : palabra.bottom + separacion;
+
+    // El panel puede estar dentro de un contenedor transformado.
+    const baseX = panel.left - (parseFloat(tooltip.style.getPropertyValue('--tooltip-x')) || 0);
+    const baseY = panel.top - (parseFloat(tooltip.style.getPropertyValue('--tooltip-y')) || 0);
+    tooltip.style.setProperty('--tooltip-x', `${x - baseX}px`);
+    tooltip.style.setProperty('--tooltip-y', `${y - baseY}px`);
 }
 
 function cerrarExplicacion(sigla) {

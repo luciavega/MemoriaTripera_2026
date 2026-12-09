@@ -107,6 +107,22 @@
                           "alt":  "Fotografía de archivo asociada a la biografía de Attademo, Abigail Armando.",
                           "ancho":  600,
                           "miniatura":  "fotos/optimizadas/archivo/attademo-abigail-armando/foto-004-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/attademo-abigail-armando/verificada-01-1200.jpg",
+                          "alto":  400,
+                          "origen":  "Biografias/Attademo, Abigail Armando/archivo-revisado/Foto Attademo.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Attademo, Abigail Armando.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/attademo-abigail-armando/verificada-01-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/attademo-abigail-armando-1200.jpg",
+                          "alto":  446,
+                          "origen":  "fotos/3) Attademo, Abigail Armando.jpeg",
+                          "alt":  "Retrato anterior de Attademo, Abigail Armando conservado como fotografía de archivo.",
+                          "ancho":  315,
+                          "miniatura":  "fotos/optimizadas/attademo-abigail-armando-600.jpg"
                       }
                   ]
     },
@@ -263,38 +279,6 @@
                           "miniatura":  "fotos/optimizadas/archivo/bacchini-gomila-hector-federico/foto-014-600.jpg"
                       },
                       {
-                          "detalle":  "fotos/optimizadas/archivo/bacchini-gomila-hector-federico/foto-015-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Bacchini, Héctor Federico/FBacchini.jpeg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Bacchini Gomila, Héctor Federico.",
-                          "ancho":  389,
-                          "miniatura":  "fotos/optimizadas/archivo/bacchini-gomila-hector-federico/foto-015-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/bacchini-gomila-hector-federico/foto-016-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Bacchini, Héctor Federico/IMG-20250820-WA0017.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Bacchini Gomila, Héctor Federico.",
-                          "ancho":  337,
-                          "miniatura":  "fotos/optimizadas/archivo/bacchini-gomila-hector-federico/foto-016-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/bacchini-gomila-hector-federico/foto-017-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Bacchini, Héctor Federico/IMG-20250820-WA0018.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Bacchini Gomila, Héctor Federico.",
-                          "ancho":  337,
-                          "miniatura":  "fotos/optimizadas/archivo/bacchini-gomila-hector-federico/foto-017-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/bacchini-gomila-hector-federico/foto-018-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Bacchini, Héctor Federico/IMG-20250820-WA0019.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Bacchini Gomila, Héctor Federico.",
-                          "ancho":  337,
-                          "miniatura":  "fotos/optimizadas/archivo/bacchini-gomila-hector-federico/foto-018-600.jpg"
-                      },
-                      {
                           "detalle":  "fotos/optimizadas/archivo/bacchini-gomila-hector-federico/foto-019-1200.jpg",
                           "alto":  842,
                           "origen":  "Biografias/Bacchini, Héctor Federico/z-PDF-convertidos/Escanear_13_06_2021_21_11_55.jpg",
@@ -369,28 +353,12 @@
                           "miniatura":  "fotos/optimizadas/archivo/benitez-reguera-julio-fabian/foto-002-600.jpg"
                       },
                       {
-                          "detalle":  "fotos/optimizadas/archivo/benitez-reguera-julio-fabian/foto-003-1200.jpg",
-                          "alto":  338,
-                          "origen":  "Biografias/Benitez, Julio/benitez 11.jpeg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Benítez Reguera, Julio Fabián.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/benitez-reguera-julio-fabian/foto-003-600.jpg"
-                      },
-                      {
                           "detalle":  "fotos/optimizadas/archivo/benitez-reguera-julio-fabian/foto-004-1200.jpg",
                           "alto":  393,
                           "origen":  "Biografias/Benitez, Julio/benitez 12.jpeg",
                           "alt":  "Fotografía de archivo asociada a la biografía de Benítez Reguera, Julio Fabián.",
                           "ancho":  600,
                           "miniatura":  "fotos/optimizadas/archivo/benitez-reguera-julio-fabian/foto-004-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/benitez-reguera-julio-fabian/foto-005-1200.jpg",
-                          "alto":  338,
-                          "origen":  "Biografias/Benitez, Julio/benitez 13.jpeg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Benítez Reguera, Julio Fabián.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/benitez-reguera-julio-fabian/foto-005-600.jpg"
                       },
                       {
                           "detalle":  "fotos/optimizadas/archivo/benitez-reguera-julio-fabian/foto-006-1200.jpg",
@@ -409,14 +377,6 @@
                           "miniatura":  "fotos/optimizadas/archivo/benitez-reguera-julio-fabian/foto-007-600.jpg"
                       },
                       {
-                          "detalle":  "fotos/optimizadas/archivo/benitez-reguera-julio-fabian/foto-008-1200.jpg",
-                          "alto":  427,
-                          "origen":  "Biografias/Benitez, Julio/benitez 2.jpeg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Benítez Reguera, Julio Fabián.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/benitez-reguera-julio-fabian/foto-008-600.jpg"
-                      },
-                      {
                           "detalle":  "fotos/optimizadas/archivo/benitez-reguera-julio-fabian/foto-009-1200.jpg",
                           "alto":  439,
                           "origen":  "Biografias/Benitez, Julio/benitez 3.jpeg",
@@ -431,14 +391,6 @@
                           "alt":  "Fotografía de archivo asociada a la biografía de Benítez Reguera, Julio Fabián.",
                           "ancho":  600,
                           "miniatura":  "fotos/optimizadas/archivo/benitez-reguera-julio-fabian/foto-010-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/benitez-reguera-julio-fabian/foto-011-1200.jpg",
-                          "alto":  450,
-                          "origen":  "Biografias/Benitez, Julio/benitez 5.jpeg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Benítez Reguera, Julio Fabián.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/benitez-reguera-julio-fabian/foto-011-600.jpg"
                       },
                       {
                           "detalle":  "fotos/optimizadas/archivo/benitez-reguera-julio-fabian/foto-012-1200.jpg",
@@ -465,12 +417,12 @@
                           "miniatura":  "fotos/optimizadas/archivo/benitez-reguera-julio-fabian/foto-014-600.jpg"
                       },
                       {
-                          "detalle":  "fotos/optimizadas/archivo/benitez-reguera-julio-fabian/foto-015-1200.jpg",
-                          "alto":  338,
-                          "origen":  "Biografias/Benitez, Julio/benitez 9.jpeg",
+                          "detalle":  "fotos/optimizadas/archivo/benitez-reguera-julio-fabian/foto-revision-001-1200.jpg",
+                          "alto":  600,
+                          "origen":  "fotos/Foto Benitez.jpg",
                           "alt":  "Fotografía de archivo asociada a la biografía de Benítez Reguera, Julio Fabián.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/benitez-reguera-julio-fabian/foto-015-600.jpg"
+                          "ancho":  396,
+                          "miniatura":  "fotos/optimizadas/archivo/benitez-reguera-julio-fabian/foto-revision-001-600.jpg"
                       }
                   ]
     },
@@ -678,17 +630,17 @@
                           "detalle":  "fotos/optimizadas/archivo/brawerman-zeff-alfredo-oscar/foto-001-1200.jpg",
                           "alto":  600,
                           "origen":  "Biografias/Brawerman, Alfredo/IMG_20240909_175023_083.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Brawerman Zeff, Alfredo Oscar.",
+                          "alt":  "Ficha de socio de Alfredo Oscar Brawerman Zeff.",
                           "ancho":  450,
                           "miniatura":  "fotos/optimizadas/archivo/brawerman-zeff-alfredo-oscar/foto-001-600.jpg"
                       },
                       {
-                          "detalle":  "fotos/optimizadas/archivo/brawerman-zeff-alfredo-oscar/foto-002-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Brawerman, Alfredo/IMG-20250217-WA0017.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Brawerman Zeff, Alfredo Oscar.",
-                          "ancho":  486,
-                          "miniatura":  "fotos/optimizadas/archivo/brawerman-zeff-alfredo-oscar/foto-002-600.jpg"
+                          "detalle":  "fotos/optimizadas/archivo/brawerman-zeff-alfredo-oscar/retrato-de-archivo-verificado-1200.jpg",
+                          "alto":  399,
+                          "origen":  "Biografias/Brawerman, Alfredo/archivo-revisado/foto brawerman.jpg",
+                          "alt":  "Retrato de archivo de Alfredo Oscar Brawerman Zeff.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/brawerman-zeff-alfredo-oscar/retrato-de-archivo-verificado-600.jpg"
                       }
                   ]
     },
@@ -763,6 +715,14 @@
                           "alt":  "Fotografía de archivo asociada a la biografía de Cena Campañaro, Jorge Néstor.",
                           "ancho":  600,
                           "miniatura":  "fotos/optimizadas/archivo/cena-campanaro-jorge-nestor/foto-002-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/cena-campanaro-jorge-nestor/foto-revision-006-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Cena, Jorge Néstor/archivo-revisado/foto cena.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Cena Campañaro, Jorge Néstor.",
+                          "ancho":  450,
+                          "miniatura":  "fotos/optimizadas/archivo/cena-campanaro-jorge-nestor/foto-revision-006-600.jpg"
                       }
                   ]
     },
@@ -770,44 +730,12 @@
         "id":  "de-livano-jorge-corina",
         "fotos":  [
                       {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-001-1200.jpg",
-                          "alto":  400,
-                          "origen":  "Biografias/De Livano, Corina/Bariiloche.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-001-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-002-1200.jpg",
-                          "alto":  400,
-                          "origen":  "Biografias/De Livano, Corina/Bariiloche2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-002-600.jpg"
-                      },
-                      {
                           "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-003-1200.jpg",
                           "alto":  400,
                           "origen":  "Biografias/De Livano, Corina/bariloche 3.jpg",
                           "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
                           "ancho":  600,
                           "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-003-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-004-1200.jpg",
-                          "alto":  400,
-                          "origen":  "Biografias/De Livano, Corina/bariloche 4.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-004-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-005-1200.jpg",
-                          "alto":  400,
-                          "origen":  "Biografias/De Livano, Corina/Bariloche 5.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-005-600.jpg"
                       },
                       {
                           "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-006-1200.jpg",
@@ -842,50 +770,10 @@
                           "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-009-600.jpg"
                       },
                       {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-020-1200.jpg",
-                          "alto":  400,
-                          "origen":  "Biografias/De Livano, Corina/DSC_0054.JPG",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-020-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-021-1200.jpg",
-                          "alto":  400,
-                          "origen":  "Biografias/De Livano, Corina/DSC_0061.JPG",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-021-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-022-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/De Livano, Corina/DSC_0078.JPG",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  400,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-022-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-023-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/De Livano, Corina/DSC_0083.JPG",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  462,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-023-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-024-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/De Livano, Corina/DSC_0092.JPG",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
-                          "ancho":  400,
-                          "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-024-600.jpg"
-                      },
-                      {
                           "detalle":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-025-1200.jpg",
                           "alto":  600,
                           "origen":  "Biografias/De Livano, Corina/Ficha de livano.jpeg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
+                          "alt":  "Ficha de socia de Corina De Livano Jorge.",
                           "ancho":  385,
                           "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-025-600.jpg"
                       },
@@ -912,51 +800,6 @@
                           "alt":  "Fotografía de archivo asociada a la biografía de De Livano Jorge, Corina.",
                           "ancho":  600,
                           "miniatura":  "fotos/optimizadas/archivo/de-livano-jorge-corina/foto-028-600.jpg"
-                      }
-                  ]
-    },
-    {
-        "id":  "di-bastiano-curcio-guillermo-ruben",
-        "fotos":  [
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/di-bastiano-curcio-guillermo-ruben/foto-001-1200.jpg",
-                          "alto":  490,
-                          "origen":  "Biografias/Di Bastiano, Guillermo/IMG_20250103_093528_590~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Di Bastiano Curcio, Guillermo Rubén.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/di-bastiano-curcio-guillermo-ruben/foto-001-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/di-bastiano-curcio-guillermo-ruben/foto-002-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Di Bastiano, Guillermo/IMG_20250103_093602_189.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Di Bastiano Curcio, Guillermo Rubén.",
-                          "ancho":  450,
-                          "miniatura":  "fotos/optimizadas/archivo/di-bastiano-curcio-guillermo-ruben/foto-002-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/di-bastiano-curcio-guillermo-ruben/foto-003-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Di Bastiano, Guillermo/IMG_20250103_093613_215.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Di Bastiano Curcio, Guillermo Rubén.",
-                          "ancho":  450,
-                          "miniatura":  "fotos/optimizadas/archivo/di-bastiano-curcio-guillermo-ruben/foto-003-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/di-bastiano-curcio-guillermo-ruben/foto-004-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Di Bastiano, Guillermo/IMG_20250103_093638_148.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Di Bastiano Curcio, Guillermo Rubén.",
-                          "ancho":  450,
-                          "miniatura":  "fotos/optimizadas/archivo/di-bastiano-curcio-guillermo-ruben/foto-004-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/di-bastiano-curcio-guillermo-ruben/foto-005-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Di Bastiano, Guillermo/IMG-20250128-WA0004.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Di Bastiano Curcio, Guillermo Rubén.",
-                          "ancho":  337,
-                          "miniatura":  "fotos/optimizadas/archivo/di-bastiano-curcio-guillermo-ruben/foto-005-600.jpg"
                       }
                   ]
     },
@@ -1006,19 +849,6 @@
                   ]
     },
     {
-        "id":  "fonseca-cuenca-nestor-narciso",
-        "fotos":  [
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/fonseca-cuenca-nestor-narciso/foto-001-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Fonseca, Néstor/IMG-20250128-WA0013.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Fonseca Cuenca, Néstor Narciso.",
-                          "ancho":  488,
-                          "miniatura":  "fotos/optimizadas/archivo/fonseca-cuenca-nestor-narciso/foto-001-600.jpg"
-                      }
-                  ]
-    },
-    {
         "id":  "giglio-valli-carlos-alberto",
         "fotos":  [
                       {
@@ -1028,6 +858,14 @@
                           "alt":  "Fotografía de archivo asociada a la biografía de Giglio Valli, Carlos Alberto.",
                           "ancho":  600,
                           "miniatura":  "fotos/optimizadas/archivo/giglio-valli-carlos-alberto/foto-001-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/giglio-valli-carlos-alberto/foto-revision-004-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Giglio, Carlos/archivo-revisado/foto giglio.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Giglio Valli, Carlos Alberto.",
+                          "ancho":  418,
+                          "miniatura":  "fotos/optimizadas/archivo/giglio-valli-carlos-alberto/foto-revision-004-600.jpg"
                       }
                   ]
     },
@@ -1203,14 +1041,6 @@
                           "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-024-600.jpg"
                       },
                       {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-025-1200.jpg",
-                          "alto":  450,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102531248.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-025-600.jpg"
-                      },
-                      {
                           "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-026-1200.jpg",
                           "alto":  450,
                           "origen":  "Biografias/Guadix, Martin Gervasio/IMG_20201023_102840303~2.jpg",
@@ -1241,14 +1071,6 @@
                           "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
                           "ancho":  600,
                           "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-029-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-030-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/img183.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  431,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-030-600.jpg"
                       },
                       {
                           "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-031-1200.jpg",
@@ -1321,14 +1143,6 @@
                           "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
                           "ancho":  600,
                           "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-041-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-042-1200.jpg",
-                          "alto":  384,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20240919-WA0088.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-042-600.jpg"
                       },
                       {
                           "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-043-1200.jpg",
@@ -1427,14 +1241,6 @@
                           "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-054-600.jpg"
                       },
                       {
-                          "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-055-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20241109-WA0044.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Guadix Vignau, Gervasio Martín.",
-                          "ancho":  450,
-                          "miniatura":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-055-600.jpg"
-                      },
-                      {
                           "detalle":  "fotos/optimizadas/archivo/guadix-vignau-gervasio-martin/foto-056-1200.jpg",
                           "alto":  600,
                           "origen":  "Biografias/Guadix, Martin Gervasio/IMG-20241109-WA0045.jpg",
@@ -1507,20 +1313,76 @@
                           "alt":  "Fotografía de archivo asociada a la biografía de Itzigsohn Naymark, Matilde.",
                           "ancho":  600,
                           "miniatura":  "fotos/optimizadas/archivo/itzigsohn-naymark-matilde/foto-001-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/itzigsohn-naymark-matilde/foto-revision-001-1200.jpg",
+                          "alto":  600,
+                          "origen":  "fotos/Foto Itzigsohn_.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Itzigsohn Naymark, Matilde.",
+                          "ancho":  394,
+                          "miniatura":  "fotos/optimizadas/archivo/itzigsohn-naymark-matilde/foto-revision-001-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/itzigsohn-naymark-matilde/foto-revision-005-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Itzigsohn, Matilde/archivo-revisado/Itzig 1.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Itzigsohn Naymark, Matilde.",
+                          "ancho":  523,
+                          "miniatura":  "fotos/optimizadas/archivo/itzigsohn-naymark-matilde/foto-revision-005-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/itzigsohn-naymark-matilde/foto-revision-006-600.jpg",
+                          "alto":  533,
+                          "origen":  "Biografias/Itzigsohn, Matilde/archivo-revisado/itzig 2.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Itzigsohn Naymark, Matilde.",
+                          "ancho":  533,
+                          "miniatura":  "fotos/optimizadas/archivo/itzigsohn-naymark-matilde/foto-revision-006-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/itzigsohn-naymark-matilde/foto-revision-007-1200.jpg",
+                          "alto":  398,
+                          "origen":  "Biografias/Itzigsohn, Matilde/archivo-revisado/itzig 3.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Itzigsohn Naymark, Matilde.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/itzigsohn-naymark-matilde/foto-revision-007-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/itzigsohn-naymark-matilde/foto-revision-008-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Itzigsohn, Matilde/archivo-revisado/itzig 4.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Itzigsohn Naymark, Matilde.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/itzigsohn-naymark-matilde/foto-revision-008-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/itzigsohn-naymark-matilde/foto-revision-009-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Itzigsohn, Matilde/archivo-revisado/itzig 5.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Itzigsohn Naymark, Matilde.",
+                          "ancho":  501,
+                          "miniatura":  "fotos/optimizadas/archivo/itzigsohn-naymark-matilde/foto-revision-009-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/itzigsohn-naymark-matilde/foto-revision-010-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Itzigsohn, Matilde/archivo-revisado/itzig 6.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Itzigsohn Naymark, Matilde.",
+                          "ancho":  359,
+                          "miniatura":  "fotos/optimizadas/archivo/itzigsohn-naymark-matilde/foto-revision-010-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/itzigsohn-naymark-matilde/foto-revision-011-1200.jpg",
+                          "alto":  405,
+                          "origen":  "Biografias/Itzigsohn, Matilde/archivo-revisado/itzig 7.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Itzigsohn Naymark, Matilde.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/itzigsohn-naymark-matilde/foto-revision-011-600.jpg"
                       }
                   ]
     },
     {
         "id":  "lopez-muntaner-francisco-bartolome",
         "fotos":  [
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-001-1200.jpg",
-                          "alto":  338,
-                          "origen":  "Biografias/López Muntaner, Francisco Bartolomé/1.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de López Muntaner, Francisco Bartolomé.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-001-600.jpg"
-                      },
                       {
                           "detalle":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-002-1200.jpg",
                           "alto":  338,
@@ -1530,36 +1392,12 @@
                           "miniatura":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-002-600.jpg"
                       },
                       {
-                          "detalle":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-003-1200.jpg",
-                          "alto":  338,
-                          "origen":  "Biografias/López Muntaner, Francisco Bartolomé/IMG_20220910_151934229_HDR.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de López Muntaner, Francisco Bartolomé.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-003-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-004-1200.jpg",
-                          "alto":  338,
-                          "origen":  "Biografias/López Muntaner, Francisco Bartolomé/IMG_20220910_151943707_HDR.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de López Muntaner, Francisco Bartolomé.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-004-600.jpg"
-                      },
-                      {
                           "detalle":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-005-1200.jpg",
                           "alto":  338,
                           "origen":  "Biografias/López Muntaner, Francisco Bartolomé/IMG_20220910_152028065_HDR.jpg",
                           "alt":  "Fotografía de archivo asociada a la biografía de López Muntaner, Francisco Bartolomé.",
                           "ancho":  600,
                           "miniatura":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-005-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-006-1200.jpg",
-                          "alto":  338,
-                          "origen":  "Biografias/López Muntaner, Francisco Bartolomé/IMG_20220910_153256886.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de López Muntaner, Francisco Bartolomé.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-006-600.jpg"
                       },
                       {
                           "detalle":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-007-1200.jpg",
@@ -1616,14 +1454,6 @@
                           "alt":  "Fotografía de archivo asociada a la biografía de López Muntaner, Francisco Bartolomé.",
                           "ancho":  600,
                           "miniatura":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-013-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-014-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/López Muntaner, Francisco Bartolomé/WhatsApp Image 2022-08-14 at 12.55.06 PM.jpeg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de López Muntaner, Francisco Bartolomé.",
-                          "ancho":  450,
-                          "miniatura":  "fotos/optimizadas/archivo/lopez-muntaner-francisco-bartolome/foto-014-600.jpg"
                       }
                   ]
     },
@@ -1647,7 +1477,7 @@
                           "detalle":  "fotos/optimizadas/archivo/matamoros-lopez-julio-alberto/foto-001-1200.jpg",
                           "alto":  600,
                           "origen":  "Biografias/Matamoros, Julio/Screenshot_20230811-104251~2.png",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Matamoros López, Julio Alberto.",
+                          "alt":  "Ficha patrimonial 1 de Julio Alberto Matamoros López.",
                           "ancho":  371,
                           "miniatura":  "fotos/optimizadas/archivo/matamoros-lopez-julio-alberto/foto-001-600.jpg"
                       },
@@ -1655,7 +1485,7 @@
                           "detalle":  "fotos/optimizadas/archivo/matamoros-lopez-julio-alberto/foto-002-1200.jpg",
                           "alto":  600,
                           "origen":  "Biografias/Matamoros, Julio/Screenshot_20230811-104300~2.png",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Matamoros López, Julio Alberto.",
+                          "alt":  "Ficha patrimonial 2 de Julio Alberto Matamoros López.",
                           "ancho":  351,
                           "miniatura":  "fotos/optimizadas/archivo/matamoros-lopez-julio-alberto/foto-002-600.jpg"
                       }
@@ -1668,9 +1498,17 @@
                           "detalle":  "fotos/optimizadas/archivo/mucciolo-scipioni-irene-nelida/foto-001-1200.jpg",
                           "alto":  600,
                           "origen":  "Biografias/Mucciolo, Irene Nélida/Ficha Mucciolo.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Mucciolo Scipioni, Irene Nélida.",
+                          "alt":  "Ficha de Irene Nélida Mucciolo Scipioni.",
                           "ancho":  450,
                           "miniatura":  "fotos/optimizadas/archivo/mucciolo-scipioni-irene-nelida/foto-001-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/mucciolo-scipioni-irene-nelida/foto-revision-001-1200.jpg",
+                          "alto":  600,
+                          "origen":  "fotos/mucciolo.png",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Mucciolo Scipioni, Irene Nélida.",
+                          "ancho":  551,
+                          "miniatura":  "fotos/optimizadas/archivo/mucciolo-scipioni-irene-nelida/foto-revision-001-600.jpg"
                       }
                   ]
     },
@@ -1681,7 +1519,7 @@
                           "detalle":  "fotos/optimizadas/archivo/noriega-beltrame-mario-luis/foto-001-1200.jpg",
                           "alto":  600,
                           "origen":  "Biografias/Noriega, Mario Luis/Noriega socio patrimonial 1.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Noriega Beltrame, Mario Luis.",
+                          "alt":  "Ficha patrimonial 1 de Mario Luis Noriega Beltrame.",
                           "ancho":  450,
                           "miniatura":  "fotos/optimizadas/archivo/noriega-beltrame-mario-luis/foto-001-600.jpg"
                       },
@@ -1689,7 +1527,7 @@
                           "detalle":  "fotos/optimizadas/archivo/noriega-beltrame-mario-luis/foto-002-1200.jpg",
                           "alto":  600,
                           "origen":  "Biografias/Noriega, Mario Luis/Noriega socio patrimonial 2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Noriega Beltrame, Mario Luis.",
+                          "alt":  "Ficha patrimonial 2 de Mario Luis Noriega Beltrame.",
                           "ancho":  450,
                           "miniatura":  "fotos/optimizadas/archivo/noriega-beltrame-mario-luis/foto-002-600.jpg"
                       }
@@ -1705,131 +1543,14 @@
                           "alt":  "Fotografía de archivo asociada a la biografía de Ogando Gibello, Gustavo Rubén.",
                           "ancho":  600,
                           "miniatura":  "fotos/optimizadas/archivo/ogando-gibello-gustavo-ruben/foto-001-600.jpg"
-                      }
-                  ]
-    },
-    {
-        "id":  "pereira-rossi-biscayart-eduardo-daniel",
-        "fotos":  [
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-001-1200.jpg",
-                          "alto":  387,
-                          "origen":  "Biografias/Pereira Rossi, Eduardo/IMG-20250206-WA0046~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Pereira Rossi Biscayart, Eduardo Daniel.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-001-600.jpg"
                       },
                       {
-                          "detalle":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-002-1200.jpg",
-                          "alto":  338,
-                          "origen":  "Biografias/Pereira Rossi, Eduardo/Poemas de Carlon/IMG-20250206-WA0067~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Pereira Rossi Biscayart, Eduardo Daniel.",
+                          "detalle":  "fotos/optimizadas/archivo/ogando-gibello-gustavo-ruben/foto-revision-004-1200.jpg",
+                          "alto":  450,
+                          "origen":  "Biografias/Ogando, Gustavo/archivo-revisado/ogando.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Ogando Gibello, Gustavo Rubén.",
                           "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-002-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-003-1200.jpg",
-                          "alto":  338,
-                          "origen":  "Biografias/Pereira Rossi, Eduardo/Poemas de Carlon/IMG-20250206-WA0068~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Pereira Rossi Biscayart, Eduardo Daniel.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-003-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-004-1200.jpg",
-                          "alto":  338,
-                          "origen":  "Biografias/Pereira Rossi, Eduardo/Poemas de Carlon/IMG-20250206-WA0069~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Pereira Rossi Biscayart, Eduardo Daniel.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-004-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-005-1200.jpg",
-                          "alto":  338,
-                          "origen":  "Biografias/Pereira Rossi, Eduardo/Poemas de Carlon/IMG-20250206-WA0070~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Pereira Rossi Biscayart, Eduardo Daniel.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-005-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-006-1200.jpg",
-                          "alto":  338,
-                          "origen":  "Biografias/Pereira Rossi, Eduardo/Poemas de Carlon/IMG-20250206-WA0071~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Pereira Rossi Biscayart, Eduardo Daniel.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-006-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-007-1200.jpg",
-                          "alto":  338,
-                          "origen":  "Biografias/Pereira Rossi, Eduardo/Poemas de Carlon/IMG-20250206-WA0072~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Pereira Rossi Biscayart, Eduardo Daniel.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-007-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-008-1200.jpg",
-                          "alto":  338,
-                          "origen":  "Biografias/Pereira Rossi, Eduardo/Poemas de Carlon/IMG-20250206-WA0073~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Pereira Rossi Biscayart, Eduardo Daniel.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-008-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-009-1200.jpg",
-                          "alto":  338,
-                          "origen":  "Biografias/Pereira Rossi, Eduardo/Poemas de Carlon/IMG-20250206-WA0074~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Pereira Rossi Biscayart, Eduardo Daniel.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-009-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-010-1200.jpg",
-                          "alto":  338,
-                          "origen":  "Biografias/Pereira Rossi, Eduardo/Poemas de Carlon/IMG-20250206-WA0075~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Pereira Rossi Biscayart, Eduardo Daniel.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-010-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-011-1200.jpg",
-                          "alto":  338,
-                          "origen":  "Biografias/Pereira Rossi, Eduardo/Poemas de Carlon/IMG-20250206-WA0076~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Pereira Rossi Biscayart, Eduardo Daniel.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-011-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-012-1200.jpg",
-                          "alto":  338,
-                          "origen":  "Biografias/Pereira Rossi, Eduardo/Poemas de Carlon/IMG-20250206-WA0077~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Pereira Rossi Biscayart, Eduardo Daniel.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-012-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-013-1200.jpg",
-                          "alto":  338,
-                          "origen":  "Biografias/Pereira Rossi, Eduardo/Poemas de Carlon/IMG-20250206-WA0078~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Pereira Rossi Biscayart, Eduardo Daniel.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-013-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-014-1200.jpg",
-                          "alto":  338,
-                          "origen":  "Biografias/Pereira Rossi, Eduardo/Poemas de Carlon/IMG-20250206-WA0079~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Pereira Rossi Biscayart, Eduardo Daniel.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-014-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-015-1200.jpg",
-                          "alto":  338,
-                          "origen":  "Biografias/Pereira Rossi, Eduardo/Poemas de Carlon/IMG-20250206-WA0081~2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Pereira Rossi Biscayart, Eduardo Daniel.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/pereira-rossi-biscayart-eduardo-daniel/foto-015-600.jpg"
+                          "miniatura":  "fotos/optimizadas/archivo/ogando-gibello-gustavo-ruben/foto-revision-004-600.jpg"
                       }
                   ]
     },
@@ -1861,12 +1582,20 @@
                           "miniatura":  "fotos/optimizadas/archivo/piovoso-mengarelli-antonio-enrique/foto-004-600.jpg"
                       },
                       {
-                          "detalle":  "fotos/optimizadas/archivo/piovoso-mengarelli-antonio-enrique/foto-005-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Piovoso, Antonio Enrique/piovosoo.jpg",
+                          "detalle":  "fotos/optimizadas/archivo/piovoso-mengarelli-antonio-enrique/foto-revision-008-600.jpg",
+                          "alto":  533,
+                          "origen":  "Biografias/Piovoso, Antonio Enrique/archivo-revisado/foto piovoso.jpg",
                           "alt":  "Fotografía de archivo asociada a la biografía de Piovoso Mengarelli, Antonio Enrique.",
-                          "ancho":  450,
-                          "miniatura":  "fotos/optimizadas/archivo/piovoso-mengarelli-antonio-enrique/foto-005-600.jpg"
+                          "ancho":  375,
+                          "miniatura":  "fotos/optimizadas/archivo/piovoso-mengarelli-antonio-enrique/foto-revision-008-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/piovoso-mengarelli-antonio-enrique/verificada-01-600.jpg",
+                          "alto":  259,
+                          "origen":  "Biografias/Piovoso, Antonio Enrique/archivo-revisado/Piovoso y Gatti.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Piovoso Mengarelli, Antonio Enrique.",
+                          "ancho":  194,
+                          "miniatura":  "fotos/optimizadas/archivo/piovoso-mengarelli-antonio-enrique/verificada-01-600.jpg"
                       }
                   ]
     },
@@ -1906,14 +1635,6 @@
                           "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-004-600.jpg"
                       },
                       {
-                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-005-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Raverta, María Inés/En Tolosa (España) 2.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
-                          "ancho":  403,
-                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-005-600.jpg"
-                      },
-                      {
                           "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-006-1200.jpg",
                           "alto":  600,
                           "origen":  "Biografias/Raverta, María Inés/En Tolosa (España) 3.jpg",
@@ -1944,46 +1665,6 @@
                           "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
                           "ancho":  600,
                           "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-009-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-010-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Raverta, María Inés/WhatsApp Image 2025-08-28 at 8.52.51 PM (1).jpeg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
-                          "ancho":  450,
-                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-010-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-011-1200.jpg",
-                          "alto":  450,
-                          "origen":  "Biografias/Raverta, María Inés/WhatsApp Image 2025-08-28 at 8.52.51 PM (2).jpeg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-011-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-012-1200.jpg",
-                          "alto":  450,
-                          "origen":  "Biografias/Raverta, María Inés/WhatsApp Image 2025-08-28 at 8.52.51 PM (3).jpeg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-012-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-013-1200.jpg",
-                          "alto":  450,
-                          "origen":  "Biografias/Raverta, María Inés/WhatsApp Image 2025-08-28 at 8.52.51 PM.jpeg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-013-600.jpg"
-                      },
-                      {
-                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-014-1200.jpg",
-                          "alto":  410,
-                          "origen":  "Biografias/Raverta, María Inés/WhatsApp Image 2025-08-29 at 2.45.14 PM.jpeg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
-                          "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-014-600.jpg"
                       },
                       {
                           "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-015-1200.jpg",
@@ -2032,6 +1713,38 @@
                           "alt":  "Fotografía de archivo asociada a la biografía de Raverta Gorostiague, María Inés.",
                           "ancho":  600,
                           "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/foto-020-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/retrato-de-archivo-verificado-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Raverta, María Inés/archivo-revisado/Retrato de infancia de la ficha de María Inés Raverta.jpg",
+                          "alt":  "Retrato de infancia de María Inés Raverta Gorostiague conservado en su ficha de socia.",
+                          "ancho":  492,
+                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/retrato-de-archivo-verificado-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/pendiente-revisado-tolosa-02-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Raverta, María Inés/En Tolosa (España) 2.jpg",
+                          "alt":  "María Inés Raverta Gorostiague en Tolosa, España.",
+                          "ancho":  403,
+                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/pendiente-revisado-tolosa-02-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/pendiente-revisado-desaguadero-1980-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Raverta, María Inés/archivo-revisado/Raverta - Desaguadero 1980 - foto del PDF página 298.jpg",
+                          "alt":  "María Inés Raverta Gorostiague en Desaguadero, 1980. Fotografía reproducida en Muerte en el Pentagonito, página 298 del PDF.",
+                          "ancho":  249,
+                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/pendiente-revisado-desaguadero-1980-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/pendiente-revisado-retrato-en-libertad-600.jpg",
+                          "alto":  250,
+                          "origen":  "Biografias/Raverta, María Inés/archivo-revisado/Raverta - retrato en libertad - foto del PDF página 298.jpg",
+                          "alt":  "Retrato de María Inés Raverta Gorostiague en libertad. Fotografía reproducida en Muerte en el Pentagonito, página 298 del PDF.",
+                          "ancho":  206,
+                          "miniatura":  "fotos/optimizadas/archivo/raverta-gorostiague-maria-ines/pendiente-revisado-retrato-en-libertad-600.jpg"
                       }
                   ]
     },
@@ -2042,7 +1755,7 @@
                           "detalle":  "fotos/optimizadas/archivo/rivelli-branda-horacio-omar/foto-001-1200.jpg",
                           "alto":  600,
                           "origen":  "Biografias/Rivelli, Horacio/IMG_20240909_175001_724.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Rivelli Branda, Horacio Omar.",
+                          "alt":  "Solicitud de ingreso al Club de Horacio Omar Rivelli Branda.",
                           "ancho":  450,
                           "miniatura":  "fotos/optimizadas/archivo/rivelli-branda-horacio-omar/foto-001-600.jpg"
                       }
@@ -2065,33 +1778,60 @@
         "id":  "sanchez-santillan-miguel-benancio",
         "fotos":  [
                       {
-                          "detalle":  "fotos/optimizadas/archivo/sanchez-santillan-miguel-benancio/foto-001-600.jpg",
-                          "alto":  577,
-                          "origen":  "Biografias/Sánchez, Miguel Benancio/IMG-20240423-WA0011.jpg",
+                          "detalle":  "fotos/optimizadas/archivo/sanchez-santillan-miguel-benancio/verificada-02-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Sánchez, Miguel Benancio/archivo-revisado/Foto Miguel 1.jpg",
                           "alt":  "Fotografía de archivo asociada a la biografía de Sánchez Santillán, Miguel Benancio.",
-                          "ancho":  498,
-                          "miniatura":  "fotos/optimizadas/archivo/sanchez-santillan-miguel-benancio/foto-001-600.jpg"
+                          "ancho":  402,
+                          "miniatura":  "fotos/optimizadas/archivo/sanchez-santillan-miguel-benancio/verificada-02-600.jpg"
                       },
                       {
-                          "detalle":  "fotos/optimizadas/archivo/sanchez-santillan-miguel-benancio/foto-002-600.jpg",
-                          "alto":  399,
-                          "origen":  "Biografias/Sánchez, Miguel Benancio/IMG-20240423-WA0012.jpg",
+                          "detalle":  "fotos/optimizadas/archivo/sanchez-santillan-miguel-benancio/verificada-03-600.jpg",
+                          "alto":  227,
+                          "origen":  "Biografias/Sánchez, Miguel Benancio/archivo-revisado/Foto Miguel 3.jpg",
                           "alt":  "Fotografía de archivo asociada a la biografía de Sánchez Santillán, Miguel Benancio.",
-                          "ancho":  540,
-                          "miniatura":  "fotos/optimizadas/archivo/sanchez-santillan-miguel-benancio/foto-002-600.jpg"
-                      }
-                  ]
-    },
-    {
-        "id":  "scaccheri-butler-jose-alberto",
-        "fotos":  [
+                          "ancho":  419,
+                          "miniatura":  "fotos/optimizadas/archivo/sanchez-santillan-miguel-benancio/verificada-03-600.jpg"
+                      },
                       {
-                          "detalle":  "fotos/optimizadas/archivo/scaccheri-butler-jose-alberto/foto-001-1200.jpg",
-                          "alto":  600,
-                          "origen":  "Biografias/Scaccheri, José/Pepi.jpg",
-                          "alt":  "Fotografía de archivo asociada a la biografía de Scaccheri Butler, José Alberto.",
+                          "detalle":  "fotos/optimizadas/archivo/sanchez-santillan-miguel-benancio/verificada-04.webp",
+                          "alto":  675,
+                          "origen":  "Biografias/Sánchez, Miguel Benancio/archivo-revisado/Foto Miguel 4.webp",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Sánchez Santillán, Miguel Benancio.",
+                          "ancho":  1200,
+                          "miniatura":  "fotos/optimizadas/archivo/sanchez-santillan-miguel-benancio/verificada-04.webp"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/sanchez-santillan-miguel-benancio/verificada-05.webp",
+                          "alto":  434,
+                          "origen":  "Biografias/Sánchez, Miguel Benancio/archivo-revisado/Foto Miguel 5.webp",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Sánchez Santillán, Miguel Benancio.",
+                          "ancho":  800,
+                          "miniatura":  "fotos/optimizadas/archivo/sanchez-santillan-miguel-benancio/verificada-05.webp"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/sanchez-santillan-miguel-benancio/verificada-06.webp",
+                          "alto":  169,
+                          "origen":  "Biografias/Sánchez, Miguel Benancio/archivo-revisado/Foto Miguel 6.webp",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Sánchez Santillán, Miguel Benancio.",
+                          "ancho":  299,
+                          "miniatura":  "fotos/optimizadas/archivo/sanchez-santillan-miguel-benancio/verificada-06.webp"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/sanchez-santillan-miguel-benancio/verificada-07.webp",
+                          "alto":  194,
+                          "origen":  "Biografias/Sánchez, Miguel Benancio/archivo-revisado/Foto Miguel 7.webp",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Sánchez Santillán, Miguel Benancio.",
+                          "ancho":  260,
+                          "miniatura":  "fotos/optimizadas/archivo/sanchez-santillan-miguel-benancio/verificada-07.webp"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/sanchez-santillan-miguel-benancio-1200.jpg",
+                          "alto":  394,
+                          "origen":  "fotos/Foto Sánchez opción 1.jpg",
+                          "alt":  "Retrato anterior de Sánchez Santillán, Miguel Benancio conservado como fotografía de archivo.",
                           "ancho":  600,
-                          "miniatura":  "fotos/optimizadas/archivo/scaccheri-butler-jose-alberto/foto-001-600.jpg"
+                          "miniatura":  "fotos/optimizadas/sanchez-santillan-miguel-benancio-600.jpg"
                       }
                   ]
     },
@@ -2113,6 +1853,541 @@
                           "alt":  "Fotografía de archivo asociada a la biografía de Zuppa Rapacini, Néstor Oscar.",
                           "ancho":  352,
                           "miniatura":  "fotos/optimizadas/archivo/zuppa-rapacini-nestor-oscar/foto-002-600.jpg"
+                      }
+                  ]
+    },
+    {
+        "id":  "balut-gianini-pablo-alberto",
+        "fotos":  [
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/balut-gianini-pablo-alberto/foto-revision-003-1200.jpg",
+                          "alto":  406,
+                          "origen":  "Biografias/Balut, Pablo/archivo-revisado/Foto Balut 1.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Balut Gianini, Pablo Alberto.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/balut-gianini-pablo-alberto/foto-revision-003-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/balut-gianini-pablo-alberto/foto-revision-004-600.jpg",
+                          "alto":  270,
+                          "origen":  "Biografias/Balut, Pablo/archivo-revisado/Foto Balut.png",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Balut Gianini, Pablo Alberto.",
+                          "ancho":  270,
+                          "miniatura":  "fotos/optimizadas/archivo/balut-gianini-pablo-alberto/foto-revision-004-600.jpg"
+                      }
+                  ]
+    },
+    {
+        "id":  "corsiglia-daniele-hugo-arnaldo",
+        "fotos":  [
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/corsiglia-daniele-hugo-arnaldo/foto-revision-003-600.jpg",
+                          "alto":  533,
+                          "origen":  "Biografias/Corsiglia, Hugo/archivo-revisado/foto corsiglia 1.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Corsiglia Daniele, Hugo Arnaldo.",
+                          "ancho":  375,
+                          "miniatura":  "fotos/optimizadas/archivo/corsiglia-daniele-hugo-arnaldo/foto-revision-003-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/corsiglia-daniele-hugo-arnaldo/foto-revision-004-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Corsiglia, Hugo/archivo-revisado/foto corsiglia.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Corsiglia Daniele, Hugo Arnaldo.",
+                          "ancho":  418,
+                          "miniatura":  "fotos/optimizadas/archivo/corsiglia-daniele-hugo-arnaldo/foto-revision-004-600.jpg"
+                      }
+                  ]
+    },
+    {
+        "id":  "delicostas-echarri-jorge-ruben",
+        "fotos":  [
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/delicostas-echarri-jorge-ruben/foto-revision-001-1200.jpg",
+                          "alto":  600,
+                          "origen":  "fotos/Foto Delicostas-.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Delicostas Echarri, Jorge Rubén.",
+                          "ancho":  571,
+                          "miniatura":  "fotos/optimizadas/archivo/delicostas-echarri-jorge-ruben/foto-revision-001-600.jpg"
+                      }
+                  ]
+    },
+    {
+        "id":  "falcone-mendez-maria-claudia",
+        "fotos":  [
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/falcone-mendez-maria-claudia/foto-revision-004-1200.jpg",
+                          "alto":  399,
+                          "origen":  "Biografias/Falcone, María Claudia/archivo-revisado/foto falcone 1.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Falcone Méndez, María Claudia.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/falcone-mendez-maria-claudia/foto-revision-004-600.jpg"
+                      }
+                  ]
+    },
+    {
+        "id":  "fueyo-pedraza-roberto-rene",
+        "fotos":  [
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/fueyo-pedraza-roberto-rene/foto-revision-003-600.jpg",
+                          "alto":  436,
+                          "origen":  "Biografias/Fueyo, Roberto René/archivo-revisado/foto fueyo.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Fueyo Pedraza, Roberto René.",
+                          "ancho":  319,
+                          "miniatura":  "fotos/optimizadas/archivo/fueyo-pedraza-roberto-rene/foto-revision-003-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/fueyo-pedraza-roberto-rene/verificada-01-1200.jpg",
+                          "alto":  391,
+                          "origen":  "Biografias/Fueyo, Roberto René/archivo-revisado/Fueyo - retrato escolar - escaneo 1.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Fueyo Pedraza, Roberto René.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/fueyo-pedraza-roberto-rene/verificada-01-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/fueyo-pedraza-roberto-rene/verificada-02-1200.jpg",
+                          "alto":  393,
+                          "origen":  "Biografias/Fueyo, Roberto René/archivo-revisado/Fueyo - sexto grado - escaneo 2.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Fueyo Pedraza, Roberto René.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/fueyo-pedraza-roberto-rene/verificada-02-600.jpg"
+                      }
+                  ]
+    },
+    {
+        "id":  "larcamon-garcia-amelia-ercilia",
+        "fotos":  [
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/larcamon-garcia-amelia-ercilia/foto-revision-003-1200.jpg",
+                          "alto":  450,
+                          "origen":  "Biografias/Larcamón, Amelia Ercilia/archivo-revisado/ficha CGE larcamon 1.jpeg",
+                          "alt":  "Ficha de socia 1 de Amelia Ercilia Larcamón García.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/larcamon-garcia-amelia-ercilia/foto-revision-003-600.jpg"
+                      }
+                  ]
+    },
+    {
+        "id":  "logiurato-alvarez-haroldo-santos",
+        "fotos":  [
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/logiurato-alvarez-haroldo-santos/foto-revision-003-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Logiurato, Haroldo/IMG-20230207-WA0040.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Logiurato Álvarez, Haroldo Santos.",
+                          "ancho":  450,
+                          "miniatura":  "fotos/optimizadas/archivo/logiurato-alvarez-haroldo-santos/foto-revision-003-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/logiurato-alvarez-haroldo-santos/foto-revision-004-600.jpg",
+                          "alto":  407,
+                          "origen":  "Biografias/Logiurato, Haroldo/archivo-revisado/Foto Logiurato.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Logiurato Álvarez, Haroldo Santos.",
+                          "ancho":  295,
+                          "miniatura":  "fotos/optimizadas/archivo/logiurato-alvarez-haroldo-santos/foto-revision-004-600.jpg"
+                      }
+                  ]
+    },
+    {
+        "id":  "lopez-comendador-molina-luis-ignacio",
+        "fotos":  [
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-003-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Lopez Comendador, Luis/archivo-revisado/Con Paula Alvarez.jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de López Comendador Molina, Luis Ignacio.",
+                          "ancho":  397,
+                          "miniatura":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-003-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-004-600.jpg",
+                          "alto":  450,
+                          "origen":  "Biografias/Lopez Comendador, Luis/archivo-revisado/Luis y Alejandra.jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de López Comendador Molina, Luis Ignacio.",
+                          "ancho":  286,
+                          "miniatura":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-004-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-006-1200.jpg",
+                          "alto":  386,
+                          "origen":  "Biografias/Lopez Comendador, Luis/archivo-revisado/Obra de teatro Hair, de Falcone, Luis de chaleco negro.jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de López Comendador Molina, Luis Ignacio.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-006-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-007-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Lopez Comendador, Luis/archivo-revisado/WhatsApp Image 2026-06-04 at 11.36.58 AM (1).jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de López Comendador Molina, Luis Ignacio.",
+                          "ancho":  370,
+                          "miniatura":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-007-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-008-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Lopez Comendador, Luis/archivo-revisado/WhatsApp Image 2026-06-04 at 11.36.58 AM (2).jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de López Comendador Molina, Luis Ignacio.",
+                          "ancho":  400,
+                          "miniatura":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-008-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-009-1200.jpg",
+                          "alto":  379,
+                          "origen":  "Biografias/Lopez Comendador, Luis/archivo-revisado/WhatsApp Image 2026-06-04 at 11.36.58 AM.jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de López Comendador Molina, Luis Ignacio.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-009-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-010-1200.jpg",
+                          "alto":  379,
+                          "origen":  "Biografias/Lopez Comendador, Luis/archivo-revisado/WhatsApp Image 2026-06-04 at 11.36.59 AM.jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de López Comendador Molina, Luis Ignacio.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-010-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-011-1200.jpg",
+                          "alto":  395,
+                          "origen":  "Biografias/Lopez Comendador, Luis/archivo-revisado/WhatsApp Image 2026-06-04 at 11.37.50 AM (1).jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de López Comendador Molina, Luis Ignacio.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-011-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-012-1200.jpg",
+                          "alto":  428,
+                          "origen":  "Biografias/Lopez Comendador, Luis/archivo-revisado/WhatsApp Image 2026-06-04 at 11.37.50 AM (2).jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de López Comendador Molina, Luis Ignacio.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-012-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-013-1200.jpg",
+                          "alto":  411,
+                          "origen":  "Biografias/Lopez Comendador, Luis/archivo-revisado/WhatsApp Image 2026-06-04 at 11.37.50 AM.jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de López Comendador Molina, Luis Ignacio.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-013-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-014-1200.jpg",
+                          "alto":  385,
+                          "origen":  "Biografias/Lopez Comendador, Luis/archivo-revisado/WhatsApp Image 2026-06-04 at 11.37.51 AM (1).jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de López Comendador Molina, Luis Ignacio.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-014-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-015-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Lopez Comendador, Luis/archivo-revisado/WhatsApp Image 2026-06-04 at 11.37.51 AM.jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de López Comendador Molina, Luis Ignacio.",
+                          "ancho":  396,
+                          "miniatura":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-015-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-016-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Lopez Comendador, Luis/archivo-revisado/WhatsApp Image 2026-06-04 at 11.46.13 AM.jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de López Comendador Molina, Luis Ignacio.",
+                          "ancho":  420,
+                          "miniatura":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-016-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-017-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Lopez Comendador, Luis/archivo-revisado/WhatsApp Image 2026-06-04 at 11.55.07 AM.jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de López Comendador Molina, Luis Ignacio.",
+                          "ancho":  400,
+                          "miniatura":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-017-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-018-1200.jpg",
+                          "alto":  430,
+                          "origen":  "Biografias/Lopez Comendador, Luis/archivo-revisado/WhatsApp Image 2026-06-04 at 12.12.25 PM.jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de López Comendador Molina, Luis Ignacio.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-018-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-019-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Lopez Comendador, Luis/archivo-revisado/WhatsApp Image 2026-06-04 at 12.12.50 PM.jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de López Comendador Molina, Luis Ignacio.",
+                          "ancho":  398,
+                          "miniatura":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-019-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-020-1200.jpg",
+                          "alto":  428,
+                          "origen":  "Biografias/Lopez Comendador, Luis/archivo-revisado/WhatsApp Image 2026-06-04 at 12.13.24 PM.jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de López Comendador Molina, Luis Ignacio.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-020-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-021-1200.jpg",
+                          "alto":  390,
+                          "origen":  "Biografias/Lopez Comendador, Luis/archivo-revisado/WhatsApp Image 2026-06-04 at 12.17.51 PM.jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de López Comendador Molina, Luis Ignacio.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-021-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-022-1200.jpg",
+                          "alto":  484,
+                          "origen":  "Biografias/Lopez Comendador, Luis/archivo-revisado/WhatsApp Image 2026-06-04 at 12.20.40 PM.jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de López Comendador Molina, Luis Ignacio.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/lopez-comendador-molina-luis-ignacio/foto-revision-022-600.jpg"
+                      }
+                  ]
+    },
+    {
+        "id":  "lopez-mateos-carlos-alberto",
+        "fotos":  [
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/lopez-mateos-carlos-alberto/foto-revision-003-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/López Mateos, Carlos/archivo-revisado/López Mateos Carlos.jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de López Mateos, Carlos Alberto.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/lopez-mateos-carlos-alberto/foto-revision-003-600.jpg"
+                      }
+                  ]
+    },
+    {
+        "id":  "pascua-cruz-otilio-julio",
+        "fotos":  [
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/pascua-cruz-otilio-julio/foto-revision-003-600.jpg",
+                          "alto":  533,
+                          "origen":  "Biografias/Pascua, Otilio/archivo-revisado/foto Otilio.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Pascua Cruz, Otilio Julio.",
+                          "ancho":  375,
+                          "miniatura":  "fotos/optimizadas/archivo/pascua-cruz-otilio-julio/foto-revision-003-600.jpg"
+                      }
+                  ]
+    },
+    {
+        "id":  "rapaccini-castellini-omar-aldo",
+        "fotos":  [
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/rapaccini-castellini-omar-aldo/foto-revision-003-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Rapaccini, Omar/archivo-revisado/rapaccini 1.jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Rapaccini Castellini, Omar Aldo.",
+                          "ancho":  337,
+                          "miniatura":  "fotos/optimizadas/archivo/rapaccini-castellini-omar-aldo/foto-revision-003-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/rapaccini-castellini-omar-aldo/foto-revision-004-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Rapaccini, Omar/archivo-revisado/rapaccini 2.jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Rapaccini Castellini, Omar Aldo.",
+                          "ancho":  337,
+                          "miniatura":  "fotos/optimizadas/archivo/rapaccini-castellini-omar-aldo/foto-revision-004-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/rapaccini-castellini-omar-aldo/foto-revision-005-1200.jpg",
+                          "alto":  337,
+                          "origen":  "Biografias/Rapaccini, Omar/archivo-revisado/rapaccini 3.jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Rapaccini Castellini, Omar Aldo.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/rapaccini-castellini-omar-aldo/foto-revision-005-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/rapaccini-castellini-omar-aldo/foto-revision-006-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Rapaccini, Omar/archivo-revisado/rapaccini 4.jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Rapaccini Castellini, Omar Aldo.",
+                          "ancho":  337,
+                          "miniatura":  "fotos/optimizadas/archivo/rapaccini-castellini-omar-aldo/foto-revision-006-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/rapaccini-castellini-omar-aldo/foto-revision-007-1200.jpg",
+                          "alto":  337,
+                          "origen":  "Biografias/Rapaccini, Omar/archivo-revisado/rapaccini 5.jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Rapaccini Castellini, Omar Aldo.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/rapaccini-castellini-omar-aldo/foto-revision-007-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/rapaccini-castellini-omar-aldo/foto-revision-008-1200.jpg",
+                          "alto":  337,
+                          "origen":  "Biografias/Rapaccini, Omar/archivo-revisado/rapaccini 6.jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Rapaccini Castellini, Omar Aldo.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/rapaccini-castellini-omar-aldo/foto-revision-008-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/rapaccini-castellini-omar-aldo/foto-revision-009-1200.jpg",
+                          "alto":  337,
+                          "origen":  "Biografias/Rapaccini, Omar/archivo-revisado/rapaccini 7.jpeg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Rapaccini Castellini, Omar Aldo.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/rapaccini-castellini-omar-aldo/foto-revision-009-600.jpg"
+                      }
+                  ]
+    },
+    {
+        "id":  "rave-rivas-ricardo-arturo",
+        "fotos":  [
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/rave-rivas-ricardo-arturo/foto-revision-003-1200.jpg",
+                          "alto":  400,
+                          "origen":  "Biografias/Rave, Ricardo Arturo/archivo-revisado/patulo rave.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Rave Rivas, Ricardo Arturo.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/rave-rivas-ricardo-arturo/foto-revision-003-600.jpg"
+                      }
+                  ]
+    },
+    {
+        "id":  "rivelli-armendariz-roberto-abel",
+        "fotos":  [
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/rivelli-armendariz-roberto-abel/foto-revision-003-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Rivelli, Roberto/archivo-revisado/foto roberto rivelli.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Rivelli Armendariz, Roberto Abel.",
+                          "ancho":  423,
+                          "miniatura":  "fotos/optimizadas/archivo/rivelli-armendariz-roberto-abel/foto-revision-003-600.jpg"
+                      }
+                  ]
+    },
+    {
+        "id":  "salerno-hernandez-mario-enrique",
+        "fotos":  [
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/salerno-hernandez-mario-enrique/foto-revision-003-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Salerno, Mario Enrique/archivo-revisado/foto salerno.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Salerno Hernández, Mario Enrique.",
+                          "ancho":  418,
+                          "miniatura":  "fotos/optimizadas/archivo/salerno-hernandez-mario-enrique/foto-revision-003-600.jpg"
+                      }
+                  ]
+    },
+    {
+        "id":  "tello-biscayart-rafael-arnaldo",
+        "fotos":  [
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/tello-biscayart-rafael-arnaldo/foto-revision-003-600.jpg",
+                          "alto":  547,
+                          "origen":  "Biografias/Tello Biscayart, Rafael/archivo-revisado/Foto rafael tello.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Tello Biscayart, Rafael Arnaldo.",
+                          "ancho":  365,
+                          "miniatura":  "fotos/optimizadas/archivo/tello-biscayart-rafael-arnaldo/foto-revision-003-600.jpg"
+                      }
+                  ]
+    },
+    {
+        "id":  "tierno-franco-patricio-blas",
+        "fotos":  [
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/tierno-franco-patricio-blas/foto-revision-003-600.jpg",
+                          "alto":  547,
+                          "origen":  "Biografias/Tierno, Patricio/archivo-revisado/foto tierno.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Tierno Franco, Patricio Blas.",
+                          "ancho":  365,
+                          "miniatura":  "fotos/optimizadas/archivo/tierno-franco-patricio-blas/foto-revision-003-600.jpg"
+                      }
+                  ]
+    },
+    {
+        "id":  "torres-ferrer-millan-luis-eduardo",
+        "fotos":  [
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/torres-ferrer-millan-luis-eduardo/foto-revision-003-1200.jpg",
+                          "alto":  400,
+                          "origen":  "Biografias/Torres Ferrer, Luis Eduardo/archivo-revisado/foto torres ferrer.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Torres Ferrer Millán, Luis Eduardo.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/torres-ferrer-millan-luis-eduardo/foto-revision-003-600.jpg"
+                      }
+                  ]
+    },
+    {
+        "id":  "di-giacinti-torrillas-julio-cesar",
+        "fotos":  [
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/di-giacinti-torrillas-julio-cesar/verificada-01-600.jpg",
+                          "alto":  365,
+                          "origen":  "Biografias/Di Giacinti Torrillas, Julio César/archivo-revisado/di giacinti.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Di Giacinti Torrillas, Julio César.",
+                          "ancho":  547,
+                          "miniatura":  "fotos/optimizadas/archivo/di-giacinti-torrillas-julio-cesar/verificada-01-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/di-giacinti-torrillas-julio-cesar/verificada-02-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Di Giacinti Torrillas, Julio César/archivo-revisado/foto di giacinti.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Di Giacinti Torrillas, Julio César.",
+                          "ancho":  423,
+                          "miniatura":  "fotos/optimizadas/archivo/di-giacinti-torrillas-julio-cesar/verificada-02-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/di-giacinti-torrillas-julio-cesar/verificada-03-600.jpg",
+                          "alto":  400,
+                          "origen":  "Biografias/Di Giacinti Torrillas, Julio César/archivo-revisado/Julio 3grado C - esc 11 Florentino Ameghino.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Di Giacinti Torrillas, Julio César.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/di-giacinti-torrillas-julio-cesar/verificada-03-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/di-giacinti-torrillas-julio-cesar/verificada-04-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Di Giacinti Torrillas, Julio César/archivo-revisado/Julio y su hermano Daniel.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Di Giacinti Torrillas, Julio César.",
+                          "ancho":  450,
+                          "miniatura":  "fotos/optimizadas/archivo/di-giacinti-torrillas-julio-cesar/verificada-04-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/di-giacinti-torrillas-julio-cesar/verificada-05-600.jpg",
+                          "alto":  400,
+                          "origen":  "Biografias/Di Giacinti Torrillas, Julio César/archivo-revisado/Julio, Cintia y Daniel Di Giacinti.jpg",
+                          "alt":  "Fotografía de archivo asociada a la biografía de Di Giacinti Torrillas, Julio César.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/di-giacinti-torrillas-julio-cesar/verificada-05-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/di-giacinti-torrillas-julio-cesar/archivo-escolar-primer-grado-600.jpg",
+                          "alto":  400,
+                          "origen":  "Biografias/Di Giacinti Torrillas, Julio César/archivo-revisado/Julio en 1er grado esc 11.jpg",
+                          "alt":  "Julio César Di Giacinti Torrillas y sus compañeros de primer grado de la Escuela N.º 11 Florentino Ameghino.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/di-giacinti-torrillas-julio-cesar/archivo-escolar-primer-grado-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/di-giacinti-torrillas-julio-cesar/archivo-escolar-colegio-nacional-600.jpg",
+                          "alto":  400,
+                          "origen":  "Biografias/Di Giacinti Torrillas, Julio César/archivo-revisado/Julio en el Nacional.jpg",
+                          "alt":  "Julio César Di Giacinti Torrillas y sus compañeros del Colegio Nacional.",
+                          "ancho":  600,
+                          "miniatura":  "fotos/optimizadas/archivo/di-giacinti-torrillas-julio-cesar/archivo-escolar-colegio-nacional-600.jpg"
+                      }
+                  ]
+    },
+    {
+        "id":  "mendiburu-elicabe-moler-daniel-eduardo",
+        "fotos":  [
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/mendiburu-elicabe-moler-daniel-eduardo/pendiente-revisado-retrato-archivo-600.jpg",
+                          "alto":  447,
+                          "origen":  "Biografias/Mendiburu, Daniel Eduardo/archivo-revisado/Foto Mendiburu.jpg",
+                          "alt":  "Retrato de archivo de Daniel Eduardo Mendiburu Elicabe.",
+                          "ancho":  447,
+                          "miniatura":  "fotos/optimizadas/archivo/mendiburu-elicabe-moler-daniel-eduardo/pendiente-revisado-retrato-archivo-600.jpg"
+                      },
+                      {
+                          "detalle":  "fotos/optimizadas/archivo/mendiburu-elicabe-moler-daniel-eduardo/pendiente-revisado-escena-rugby-1200.jpg",
+                          "alto":  600,
+                          "origen":  "Biografias/Mendiburu, Daniel Eduardo/archivo-revisado/mendiburu rugby.jpg",
+                          "alt":  "Fotografía de rugby del archivo de Daniel Eduardo Mendiburu Elicabe.",
+                          "ancho":  480,
+                          "miniatura":  "fotos/optimizadas/archivo/mendiburu-elicabe-moler-daniel-eduardo/pendiente-revisado-escena-rugby-600.jpg"
                       }
                   ]
     }

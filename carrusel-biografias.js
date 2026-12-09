@@ -91,9 +91,9 @@
         tarjeta.href = `./detalle.html?id=${encodeURIComponent(persona.id)}`;
         tarjeta.querySelector('figcaption').textContent = persona.nombre.trim();
         const fotoOriginal = persona.foto.replace(/\\/g, '/');
-        tarjeta.querySelector('img').dataset.src = /\.webp$/i.test(fotoOriginal)
+        tarjeta.querySelector('img').dataset.src = persona.foto_miniatura || (/\.webp$/i.test(fotoOriginal)
           ? fotoOriginal
-          : `fotos/optimizadas/${persona.id}-600.jpg`;
+          : `fotos/optimizadas/${persona.id}-600.jpg`);
         tarjetas.appendChild(tarjeta);
       });
       galeria.appendChild(tarjetas);
